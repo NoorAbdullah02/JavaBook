@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2017/09/mongodb-create-database/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:24:40 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Create Database in MongoDB</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="MongoDB Create Database: A complete step by step guide to create your first database in MongoDB with the help of examples. Using use database_name command."/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Create Database in MongoDB" />
+<meta property="og:description" content="MongoDB Create Database: A complete step by step guide to create your first database in MongoDB with the help of examples. Using use database_name command." />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:section" content="MongoDB Tutorial" />
+<meta property="article:published_time" content="2017-09-16T02:54:05+00:00" />
+<meta property="article:modified_time" content="2017-09-16T15:26:41+00:00" />
+<meta property="og:updated_time" content="2017-09-16T15:26:41+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/Starting_MongoDB_Service.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/Starting_MongoDB_Service.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/Creating_Database_in_MongoDB.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/Creating_Database_in_MongoDB.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/Currently_Connected_Database_using_DB_command.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/Currently_Connected_Database_using_DB_command.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/show_dbs_command_list_all_databases.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/show_dbs_command_list_all_databases.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/database_is_created.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/database_is_created.jpg" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="MongoDB Create Database: A complete step by step guide to create your first database in MongoDB with the help of examples. Using use database_name command." />
+<meta name="twitter:title" content="Create Database in MongoDB" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2017/09/Starting_MongoDB_Service.jpg" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Create Database in MongoDB Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../index2453.html?p=7376' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed5b1b.json?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F09%2Fmongodb-create-database%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embedc508?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F09%2Fmongodb-create-database%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-7376 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-7376 post type-post status-publish format-standard category-mongodb-tutorial entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">Create Database in MongoDB</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/mongodb-tutorial/index.html" rel="category tag">MongoDB Tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>In this tutorial, we will see how to create and use a database in MongoDB.</p>
+<h2>MongoDB Create Database</h2>
+<p>Start the MongoDB service by typing this command:</p>
+<pre>net start MongoDB</pre>
+<p>You should see a message like this:</p>
+<pre>The MongoDB service is starting..
+The MongoDB service was started successfully.</pre>
+<p>Navigate to the bin directory of MongoDB as shown in the screenshot below:<br />
+<img class="aligncenter size-full wp-image-7378" src="../../../wp-content/uploads/2017/09/Starting_MongoDB_Service.jpg" alt="Starting MongoDB Service" width="526" height="282" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/Starting_MongoDB_Service.jpg 526w, https://beginnersbook.com/wp-content/uploads/2017/09/Starting_MongoDB_Service-300x161.jpg 300w" sizes="(max-width: 526px) 100vw, 526px" /></p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p>Now we should be working in the MongoDB shell. To run the MongoDB shell, type the following command:</p>
+<pre>mongo</pre>
+<p>Once you are in the MongoDB shell, create the database in MongoDB by typing this command:</p>
+<pre>use database_name</pre>
+<p>For example I am creating a database &#8220;beginnersbook&#8221; so the command should be:</p>
+<pre>use beginnersbook</pre>
+<p><strong>Note:</strong> If the database name you mentioned is already present then this command will connect you to the database. However if the database doesn&#8217;t exist then this will create the database with the given name and connect you to it.<br />
+<img class="aligncenter size-full wp-image-7379" src="../../../wp-content/uploads/2017/09/Creating_Database_in_MongoDB.jpg" alt="Creating Database in MongoDB" width="416" height="195" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/Creating_Database_in_MongoDB.jpg 416w, https://beginnersbook.com/wp-content/uploads/2017/09/Creating_Database_in_MongoDB-300x141.jpg 300w" sizes="(max-width: 416px) 100vw, 416px" /></p>
+<p>At any point if you want to check the currently connected database just type the command <strong>db</strong>. This command will show the database name to which you are currently connected. This is really helpful command when you are working with several databases so that before creating a collection or inserting a document in database, you may want to ensure that you are in the right database.</p>
+<pre>&gt; db
+beginnersbook</pre>
+<p><img class="aligncenter size-full wp-image-7380" src="../../../wp-content/uploads/2017/09/Currently_Connected_Database_using_DB_command.jpg" alt="Currently Connected Database using DB command" width="416" height="195" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/Currently_Connected_Database_using_DB_command.jpg 416w, https://beginnersbook.com/wp-content/uploads/2017/09/Currently_Connected_Database_using_DB_command-300x141.jpg 300w" sizes="(max-width: 416px) 100vw, 416px" /></p>
+<p>To list down all the databases, use the command <strong>show dbs</strong>. This command lists down all the databases and their size on the disk.</p>
+<pre>&gt; show dbs
+admin  0.000GB
+local  0.000GB</pre>
+<p><img class="aligncenter size-full wp-image-7383" src="../../../wp-content/uploads/2017/09/show_dbs_command_list_all_databases.jpg" alt="show dbs command list all databases" width="416" height="195" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/show_dbs_command_list_all_databases.jpg 416w, https://beginnersbook.com/wp-content/uploads/2017/09/show_dbs_command_list_all_databases-300x141.jpg 300w" sizes="(max-width: 416px) 100vw, 416px" /></p>
+<blockquote><p>As you can see that the database &#8220;beginnersbook&#8221; that we have created is not present in the list of all the databases. This is because a database is not created until you save a document in it</p></blockquote>
+<p>Now we are creating a collection <strong>user</strong> and inserting a document in it.</p>
+<blockquote><p>We will learn how to create collection and document in the next tutorials.</p></blockquote>
+<pre>&gt; db.user.insert({name: "Chaitanya", age: 30})
+WriteResult({ "nInserted" : 1 })
+&gt; show dbs
+admin          0.000GB
+beginnersbook  0.000GB
+local          0.000GB</pre>
+<p><img class="aligncenter size-full wp-image-7381" src="../../../wp-content/uploads/2017/09/database_is_created.jpg" alt="Database is created" width="416" height="200" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/database_is_created.jpg 416w, https://beginnersbook.com/wp-content/uploads/2017/09/database_is_created-300x144.jpg 300w" sizes="(max-width: 416px) 100vw, 416px" /><br />
+You can now see that the database &#8220;beginnersbook&#8221; is created.</p>
+<div class="bb-nav"><a class="pretut" href="../how-to-install-and-configure-mongodb-for-windows/index.html">❮ Previous</a><a class="nexttut" href="../mongodb-drop-database/index.html">Next ❯</a></div>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<footer class="entry-footer"></footer></article>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='7376' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="757b60fb31" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="39"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="custom_html-20" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h4 class="widget-title widgettitle">MongoDB Tutorial</h4>
+<div class="textwidget custom-html-widget"><ul>
+<li><a href="../mongodb-tutorial/index.html">MongoDB Tutorial</a></li>
+<li><a href="../introduction-to-nosql/index.html">NoSQL Introduction</a></li>
+<li><a href="../introduction-to-mongodb/index.html">Introduction to MongoDB</a></li>
+<li><a href="../mapping-relational-databases-to-mongodb/index.html">Mapping Relational Database to MongoDB</a></li>
+<li><a href="../how-to-install-and-configure-mongodb-for-windows/index.html">Install MongoDB</a></li>
+<li><a href="index.html">Create Database</a></li>
+<li><a href="../mongodb-drop-database/index.html">Drop Database</a></li>
+<li><a href="../mongodb-create-collection/index.html">Create Collection</a></li>
+<li><a href="../mongodb-drop-collection/index.html">Drop Collection</a></li>
+<li><a href="../mongodb-insert-document/index.html">Insert Document</a></li>
+<li><a href="../mongodb-query-document-using-find-method/index.html">Query Document</a></li>
+<li><a href="../mongodb-update-document/index.html">Update Document</a></li>
+<li><a href="../mongodb-delete-document/index.html">Delete Document</a></li>
+<li><a href="../mongodb-projection/index.html">MongoDB Projection</a></li>
+<li><a href="../mongodb-limit-and-skip-method/index.html">MongoDB limit() and skip()</a></li>
+<li><a href="../mongodb-sort-method/index.html">MongoDB sorting</a></li>
+<li><a href="../mongodb-indexing-tutorial-with-example/index.html">MongoDB Indexing</a></li>
+</ul></div></div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2017/09/mongodb-create-database/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:24:47 GMT -->
+</html>

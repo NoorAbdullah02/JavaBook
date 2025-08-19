@@ -1,0 +1,1082 @@
+HTTrack3.48-21+htsswf+htsjava launched on Tue, 05 Jun 2018 16:38:47 at https://beginnersbook.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://beginnersbook.com/ -O1 "C:\My Web Sites\websites" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+16:39:11	Error: 	"Forbidden" (403) at link https://beginnersbook.com/xmlrpc.php?rsd (from https://beginnersbook.com/)
+16:41:54	Error: 	"Not Found" (404) at link https://beginnersbook.com/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/)
+16:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/)
+16:41:56	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5211
+16:41:56	Warning: 	File has moved from https://beginnersbook.com/?p=5211 to https://beginnersbook.com/java-tutorial-for-beginners-with-examples/
+16:50:14	Warning: 	Link https://beginnersbook.com/cdn-cgi/l/email-protection not scanned (follow robots meta tag)
+16:50:14	Error: 	"Not Found" (404) at link https://beginnersbook.com/java-tutorial-for-beginners-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/java-tutorial-for-beginners-with-examples/)
+16:50:14	Error: 	"Not Found" (404) at link https://beginnersbook.com/java-tutorial-for-beginners-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/java-tutorial-for-beginners-with-examples/)
+16:50:14	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7080
+16:50:14	Warning: 	File has moved from https://beginnersbook.com/?p=7080 to https://beginnersbook.com/2017/09/java-examples/
+16:52:27	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-examples/)
+16:52:27	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-examples/)
+16:52:27	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4428
+16:52:27	Warning: 	File has moved from https://beginnersbook.com/?p=4428 to https://beginnersbook.com/java-collections-tutorials/
+16:59:45	Error: 	"Not Found" (404) at link https://beginnersbook.com/java-collections-tutorials/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/java-collections-tutorials/)
+16:59:45	Error: 	"Not Found" (404) at link https://beginnersbook.com/java-collections-tutorials/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/java-collections-tutorials/)
+16:59:45	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2302
+16:59:45	Warning: 	File has moved from https://beginnersbook.com/?p=2302 to https://beginnersbook.com/2013/05/servlet-tutorial/
+17:01:14	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/servlet-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/servlet-tutorial/)
+17:01:14	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/servlet-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/servlet-tutorial/)
+17:01:14	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4141
+17:01:14	Warning: 	File has moved from https://beginnersbook.com/?p=4141 to https://beginnersbook.com/jsp-tutorial-for-beginners/
+17:03:07	Error: 	"Not Found" (404) at link https://beginnersbook.com/jsp-tutorial-for-beginners/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/jsp-tutorial-for-beginners/)
+17:03:07	Error: 	"Not Found" (404) at link https://beginnersbook.com/jsp-tutorial-for-beginners/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/jsp-tutorial-for-beginners/)
+17:03:07	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4326
+17:03:07	Warning: 	File has moved from https://beginnersbook.com/?p=4326 to https://beginnersbook.com/jsp-jstl-tutorial-jstl-functions-and-core-tags/
+17:04:54	Error: 	"Not Found" (404) at link https://beginnersbook.com/jsp-jstl-tutorial-jstl-functions-and-core-tags/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/jsp-jstl-tutorial-jstl-functions-and-core-tags/)
+17:04:54	Error: 	"Not Found" (404) at link https://beginnersbook.com/jsp-jstl-tutorial-jstl-functions-and-core-tags/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/jsp-jstl-tutorial-jstl-functions-and-core-tags/)
+17:04:54	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5880
+17:04:54	Warning: 	File has moved from https://beginnersbook.com/?p=5880 to https://beginnersbook.com/2015/04/json-tutorial/
+17:04:56	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/04/json-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/04/json-tutorial/)
+17:04:56	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/04/json-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/04/json-tutorial/)
+17:04:56	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5166
+17:04:56	Warning: 	File has moved from https://beginnersbook.com/?p=5166 to https://beginnersbook.com/java-io-tutorial-with-examples/
+17:05:08	Error: 	"Not Found" (404) at link https://beginnersbook.com/java-io-tutorial-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/java-io-tutorial-with-examples/)
+17:05:08	Error: 	"Not Found" (404) at link https://beginnersbook.com/java-io-tutorial-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/java-io-tutorial-with-examples/)
+17:05:08	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4535
+17:05:08	Warning: 	File has moved from https://beginnersbook.com/?p=4535 to https://beginnersbook.com/2013/12/java-strings/
+17:08:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-strings/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-strings/)
+17:08:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-strings/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-strings/)
+17:08:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6062
+17:08:36	Warning: 	File has moved from https://beginnersbook.com/?p=6062 to https://beginnersbook.com/2015/06/java-awt-tutorial/
+17:08:48	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/06/java-awt-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/06/java-awt-tutorial/)
+17:08:48	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/06/java-awt-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/06/java-awt-tutorial/)
+17:08:48	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6073
+17:08:48	Warning: 	File has moved from https://beginnersbook.com/?p=6073 to https://beginnersbook.com/2015/07/java-swing-tutorial/
+17:08:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/07/java-swing-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/07/java-swing-tutorial/)
+17:08:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/07/java-swing-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/07/java-swing-tutorial/)
+17:08:59	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4949
+17:08:59	Warning: 	File has moved from https://beginnersbook.com/?p=4949 to https://beginnersbook.com/2014/01/c-tutorial-for-beginners-with-examples/
+17:11:56	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/c-tutorial-for-beginners-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/c-tutorial-for-beginners-with-examples/)
+17:11:56	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/c-tutorial-for-beginners-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/c-tutorial-for-beginners-with-examples/)
+17:11:56	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5790
+17:11:56	Warning: 	File has moved from https://beginnersbook.com/?p=5790 to https://beginnersbook.com/2015/02/simple-c-programs/
+17:15:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/02/simple-c-programs/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/02/simple-c-programs/)
+17:15:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/02/simple-c-programs/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/02/simple-c-programs/)
+17:15:44	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6673
+17:15:44	Warning: 	File has moved from https://beginnersbook.com/?p=6673 to https://beginnersbook.com/2017/08/c-plus-plus-tutorial-for-beginners/
+17:18:48	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/c-plus-plus-tutorial-for-beginners/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/c-plus-plus-tutorial-for-beginners/)
+17:18:48	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/c-plus-plus-tutorial-for-beginners/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/c-plus-plus-tutorial-for-beginners/)
+17:18:48	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5909
+17:18:48	Warning: 	File has moved from https://beginnersbook.com/?p=5909 to https://beginnersbook.com/2015/04/dbms-tutorial/
+17:22:05	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/04/dbms-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/04/dbms-tutorial/)
+17:22:05	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/04/dbms-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/04/dbms-tutorial/)
+17:22:05	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6200
+17:22:05	Warning: 	File has moved from https://beginnersbook.com/?p=6200 to https://beginnersbook.com/2017/02/perl-tutorial-for-beginners/
+17:24:11	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/02/perl-tutorial-for-beginners/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/02/perl-tutorial-for-beginners/)
+17:24:11	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/02/perl-tutorial-for-beginners/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/02/perl-tutorial-for-beginners/)
+17:24:12	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7335
+17:24:12	Warning: 	File has moved from https://beginnersbook.com/?p=7335 to https://beginnersbook.com/2017/09/mongodb-tutorial/
+17:25:54	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/mongodb-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/mongodb-tutorial/)
+17:25:54	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/mongodb-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/mongodb-tutorial/)
+17:32:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/wordpress/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/wordpress/)
+17:32:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/wordpress/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/wordpress/)
+17:33:38	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/seo/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/seo/)
+17:33:38	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/seo/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/seo/)
+17:33:38	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2132
+17:33:38	Warning: 	File has moved from https://beginnersbook.com/?p=2132 to https://beginnersbook.com/2013/04/oops-concepts/
+17:34:28	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/oops-concepts/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/oops-concepts/)
+17:34:28	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/oops-concepts/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/oops-concepts/)
+17:34:28	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2581
+17:34:28	Warning: 	File has moved from https://beginnersbook.com/?p=2581 to https://beginnersbook.com/2013/05/java-introduction/
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-introduction/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-introduction/)
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-introduction/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-introduction/)
+17:34:30	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2631
+17:34:30	Warning: 	File has moved from https://beginnersbook.com/?p=2631 to https://beginnersbook.com/2013/05/jvm/
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/jvm/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/jvm/)
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/jvm/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/jvm/)
+17:34:30	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2636
+17:34:30	Warning: 	File has moved from https://beginnersbook.com/?p=2636 to https://beginnersbook.com/2013/05/first-java-program/
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/first-java-program/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/first-java-program/)
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/first-java-program/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/first-java-program/)
+17:34:30	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6513
+17:34:30	Warning: 	File has moved from https://beginnersbook.com/?p=6513 to https://beginnersbook.com/2017/08/variables-in-java/
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/variables-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/variables-in-java/)
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/variables-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/variables-in-java/)
+17:34:30	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6523
+17:34:30	Warning: 	File has moved from https://beginnersbook.com/?p=6523 to https://beginnersbook.com/2017/08/data-types-in-java/
+17:34:30	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/data-types-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/data-types-in-java/)
+17:34:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/data-types-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/data-types-in-java/)
+17:34:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6518
+17:34:31	Warning: 	File has moved from https://beginnersbook.com/?p=6518 to https://beginnersbook.com/2017/08/operators-in-java/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/operators-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/operators-in-java/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/operators-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/operators-in-java/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6528
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=6528 to https://beginnersbook.com/2017/08/if-else-statement-in-java/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/if-else-statement-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/if-else-statement-in-java/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/if-else-statement-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/if-else-statement-in-java/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6534
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=6534 to https://beginnersbook.com/2017/08/java-switch-case/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-switch-case/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-switch-case/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-switch-case/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-switch-case/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5829
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=5829 to https://beginnersbook.com/2015/03/for-loop-in-java-with-example/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/for-loop-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/for-loop-in-java-with-example/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/for-loop-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/for-loop-in-java-with-example/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5832
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=5832 to https://beginnersbook.com/2015/03/while-loop-in-java-with-examples/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/while-loop-in-java-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/while-loop-in-java-with-examples/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/while-loop-in-java-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/while-loop-in-java-with-examples/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5834
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=5834 to https://beginnersbook.com/2015/03/do-while-loop-in-java-with-example/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/do-while-loop-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/do-while-loop-in-java-with-example/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/do-while-loop-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/do-while-loop-in-java-with-example/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6539
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=6539 to https://beginnersbook.com/2017/08/java-continue-statement/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-continue-statement/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-continue-statement/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-continue-statement/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-continue-statement/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6542
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=6542 to https://beginnersbook.com/2017/08/java-break-statement/
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-break-statement/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-break-statement/)
+17:34:36	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-break-statement/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-break-statement/)
+17:34:36	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1600
+17:34:36	Warning: 	File has moved from https://beginnersbook.com/?p=1600 to https://beginnersbook.com/2013/03/constructors-in-java/
+17:34:57	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/constructors-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/constructors-in-java/)
+17:34:57	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/constructors-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/constructors-in-java/)
+17:34:57	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2051
+17:34:57	Warning: 	File has moved from https://beginnersbook.com/?p=2051 to https://beginnersbook.com/2013/04/java-static-class-block-methods-variables/
+17:35:06	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-static-class-block-methods-variables/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-static-class-block-methods-variables/)
+17:35:07	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-static-class-block-methods-variables/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-static-class-block-methods-variables/)
+17:35:07	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1670
+17:35:07	Warning: 	File has moved from https://beginnersbook.com/?p=1670 to https://beginnersbook.com/2013/03/inheritance-in-java/
+17:35:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/inheritance-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/inheritance-in-java/)
+17:35:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/inheritance-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/inheritance-in-java/)
+17:35:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2274
+17:35:24	Warning: 	File has moved from https://beginnersbook.com/?p=2274 to https://beginnersbook.com/2013/05/java-inheritance-types/
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-inheritance-types/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-inheritance-types/)
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-inheritance-types/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-inheritance-types/)
+17:35:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2456
+17:35:34	Warning: 	File has moved from https://beginnersbook.com/?p=2456 to https://beginnersbook.com/2013/05/aggregation/
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/aggregation/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/aggregation/)
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/aggregation/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/aggregation/)
+17:35:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2450
+17:35:34	Warning: 	File has moved from https://beginnersbook.com/?p=2450 to https://beginnersbook.com/2013/05/association/
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/association/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/association/)
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/association/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/association/)
+17:35:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5390
+17:35:34	Warning: 	File has moved from https://beginnersbook.com/?p=5390 to https://beginnersbook.com/2014/07/super-keyword-in-java-with-example/
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/super-keyword-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/super-keyword-in-java-with-example/)
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/super-keyword-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/super-keyword-in-java-with-example/)
+17:35:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2780
+17:35:34	Warning: 	File has moved from https://beginnersbook.com/?p=2780 to https://beginnersbook.com/2013/05/method-overloading/
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/method-overloading/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/method-overloading/)
+17:35:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/method-overloading/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/method-overloading/)
+17:35:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4712
+17:35:34	Warning: 	File has moved from https://beginnersbook.com/?p=4712 to https://beginnersbook.com/2014/01/method-overriding-in-java-with-example/
+17:35:39	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/method-overriding-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/method-overriding-in-java-with-example/)
+17:35:39	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/method-overriding-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/method-overriding-in-java-with-example/)
+17:35:39	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4722
+17:35:39	Warning: 	File has moved from https://beginnersbook.com/?p=4722 to https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/
+17:35:39	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/)
+17:35:39	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/difference-between-method-overloading-and-overriding-in-java/)
+17:35:39	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1673
+17:35:39	Warning: 	File has moved from https://beginnersbook.com/?p=1673 to https://beginnersbook.com/2013/03/polymorphism-in-java/
+17:35:39	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/polymorphism-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/polymorphism-in-java/)
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/polymorphism-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/polymorphism-in-java/)
+17:35:40	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1834
+17:35:40	Warning: 	File has moved from https://beginnersbook.com/?p=1834 to https://beginnersbook.com/2013/04/runtime-compile-time-polymorphism/
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/runtime-compile-time-polymorphism/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/runtime-compile-time-polymorphism/)
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/runtime-compile-time-polymorphism/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/runtime-compile-time-polymorphism/)
+17:35:40	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2026
+17:35:40	Warning: 	File has moved from https://beginnersbook.com/?p=2026 to https://beginnersbook.com/2013/04/java-static-dynamic-binding/
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-static-dynamic-binding/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-static-dynamic-binding/)
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-static-dynamic-binding/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-static-dynamic-binding/)
+17:35:40	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2545
+17:35:40	Warning: 	File has moved from https://beginnersbook.com/?p=2545 to https://beginnersbook.com/2013/05/java-abstract-class-method/
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-abstract-class-method/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-abstract-class-method/)
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-abstract-class-method/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-abstract-class-method/)
+17:35:40	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4834
+17:35:40	Warning: 	File has moved from https://beginnersbook.com/?p=4834 to https://beginnersbook.com/2014/01/abstract-method-with-examples-in-java/
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/abstract-method-with-examples-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/abstract-method-with-examples-in-java/)
+17:35:40	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/abstract-method-with-examples-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/abstract-method-with-examples-in-java/)
+17:35:40	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2554
+17:35:40	Warning: 	File has moved from https://beginnersbook.com/?p=2554 to https://beginnersbook.com/2013/05/java-interface/
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-interface/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-interface/)
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-interface/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-interface/)
+17:35:49	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2472
+17:35:49	Warning: 	File has moved from https://beginnersbook.com/?p=2472 to https://beginnersbook.com/2013/05/abstract-class-vs-interface-in-java/
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/abstract-class-vs-interface-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/abstract-class-vs-interface-in-java/)
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/abstract-class-vs-interface-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/abstract-class-vs-interface-in-java/)
+17:35:49	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2443
+17:35:49	Warning: 	File has moved from https://beginnersbook.com/?p=2443 to https://beginnersbook.com/2013/05/encapsulation-in-java/
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/encapsulation-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/encapsulation-in-java/)
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/encapsulation-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/encapsulation-in-java/)
+17:35:49	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1809
+17:35:49	Warning: 	File has moved from https://beginnersbook.com/?p=1809 to https://beginnersbook.com/2013/03/packages-in-java/
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/packages-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/packages-in-java/)
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/packages-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/packages-in-java/)
+17:35:49	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2194
+17:35:49	Warning: 	File has moved from https://beginnersbook.com/?p=2194 to https://beginnersbook.com/2013/05/java-access-modifiers/
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-access-modifiers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-access-modifiers/)
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/java-access-modifiers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/java-access-modifiers/)
+17:35:49	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2186
+17:35:49	Warning: 	File has moved from https://beginnersbook.com/?p=2186 to https://beginnersbook.com/2013/04/java-garbage-collection/
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-garbage-collection/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-garbage-collection/)
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-garbage-collection/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-garbage-collection/)
+17:35:49	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5388
+17:35:49	Warning: 	File has moved from https://beginnersbook.com/?p=5388 to https://beginnersbook.com/2014/07/final-keyword-java-final-variable-method-class/
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/final-keyword-java-final-variable-method-class/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/final-keyword-java-final-variable-method-class/)
+17:35:49	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/final-keyword-java-final-variable-method-class/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/final-keyword-java-final-variable-method-class/)
+17:35:49	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1893
+17:35:49	Warning: 	File has moved from https://beginnersbook.com/?p=1893 to https://beginnersbook.com/2013/04/java-exception-handling/
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-exception-handling/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-exception-handling/)
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-exception-handling/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-exception-handling/)
+17:36:35	Warning: 	Moved Permanently for https://beginnersbook.com/?p=3867
+17:36:35	Warning: 	File has moved from https://beginnersbook.com/?p=3867 to https://beginnersbook.com/2013/04/try-catch-in-java/
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/try-catch-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/try-catch-in-java/)
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/try-catch-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/try-catch-in-java/)
+17:36:35	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1925
+17:36:35	Warning: 	File has moved from https://beginnersbook.com/?p=1925 to https://beginnersbook.com/2013/04/java-finally-block/
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-finally-block/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-finally-block/)
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/java-finally-block/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/java-finally-block/)
+17:36:35	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1932
+17:36:35	Warning: 	File has moved from https://beginnersbook.com/?p=1932 to https://beginnersbook.com/2013/04/throw-in-java/
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/throw-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/throw-in-java/)
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/throw-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/throw-in-java/)
+17:36:35	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2011
+17:36:35	Warning: 	File has moved from https://beginnersbook.com/?p=2011 to https://beginnersbook.com/2013/04/user-defined-exception-in-java/
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/user-defined-exception-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/user-defined-exception-in-java/)
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/user-defined-exception-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/user-defined-exception-in-java/)
+17:36:35	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1940
+17:36:35	Warning: 	File has moved from https://beginnersbook.com/?p=1940 to https://beginnersbook.com/2013/04/exception-handling-examples/
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/exception-handling-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/exception-handling-examples/)
+17:36:35	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/04/exception-handling-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/04/exception-handling-examples/)
+17:36:35	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4241
+17:36:35	Warning: 	File has moved from https://beginnersbook.com/?p=4241 to https://beginnersbook.com/2013/12/java-arraylist/
+17:36:37	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist/)
+17:36:37	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist/)
+17:36:37	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4332
+17:36:37	Warning: 	File has moved from https://beginnersbook.com/?p=4332 to https://beginnersbook.com/2013/12/linkedlist-in-java-with-example/
+17:36:37	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/linkedlist-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/linkedlist-in-java-with-example/)
+17:36:37	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/linkedlist-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/linkedlist-in-java-with-example/)
+17:36:37	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4381
+17:36:37	Warning: 	File has moved from https://beginnersbook.com/?p=4381 to https://beginnersbook.com/2013/12/vector-in-java/
+17:36:37	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/vector-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/vector-in-java/)
+17:36:37	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/vector-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/vector-in-java/)
+17:36:38	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4344
+17:36:38	Warning: 	File has moved from https://beginnersbook.com/?p=4344 to https://beginnersbook.com/2013/12/hashmap-in-java-with-example/
+17:36:38	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/hashmap-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/hashmap-in-java-with-example/)
+17:36:38	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/hashmap-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/hashmap-in-java-with-example/)
+17:36:38	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4347
+17:36:38	Warning: 	File has moved from https://beginnersbook.com/?p=4347 to https://beginnersbook.com/2013/12/treemap-in-java-with-example/
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/treemap-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/treemap-in-java-with-example/)
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/treemap-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/treemap-in-java-with-example/)
+17:36:51	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4433
+17:36:51	Warning: 	File has moved from https://beginnersbook.com/?p=4433 to https://beginnersbook.com/2013/12/linkedhashmap-in-java/
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/linkedhashmap-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/linkedhashmap-in-java/)
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/linkedhashmap-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/linkedhashmap-in-java/)
+17:36:51	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4436
+17:36:51	Warning: 	File has moved from https://beginnersbook.com/?p=4436 to https://beginnersbook.com/2013/12/hashset-class-in-java-with-example/
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/hashset-class-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/hashset-class-in-java-with-example/)
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/hashset-class-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/hashset-class-in-java-with-example/)
+17:36:51	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4440
+17:36:51	Warning: 	File has moved from https://beginnersbook.com/?p=4440 to https://beginnersbook.com/2013/12/treeset-class-in-java-with-example/
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/treeset-class-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/treeset-class-in-java-with-example/)
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/treeset-class-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/treeset-class-in-java-with-example/)
+17:36:51	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4442
+17:36:51	Warning: 	File has moved from https://beginnersbook.com/?p=4442 to https://beginnersbook.com/2013/12/linkedhashset-class-in-java-with-example/
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/linkedhashset-class-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/linkedhashset-class-in-java-with-example/)
+17:36:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/linkedhashset-class-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/linkedhashset-class-in-java-with-example/)
+17:36:51	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5356
+17:36:51	Warning: 	File has moved from https://beginnersbook.com/?p=5356 to https://beginnersbook.com/2014/07/hashtable-in-java-with-example/
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/hashtable-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/hashtable-in-java-with-example/)
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/hashtable-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/hashtable-in-java-with-example/)
+17:37:23	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6617
+17:37:23	Warning: 	File has moved from https://beginnersbook.com/?p=6617 to https://beginnersbook.com/2017/08/queue-interface-in-java-collections/
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/queue-interface-in-java-collections/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/queue-interface-in-java-collections/)
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/queue-interface-in-java-collections/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/queue-interface-in-java-collections/)
+17:37:23	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6623
+17:37:23	Warning: 	File has moved from https://beginnersbook.com/?p=6623 to https://beginnersbook.com/2017/08/java-collections-priorityqueue-interface/
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-collections-priorityqueue-interface/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-collections-priorityqueue-interface/)
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-collections-priorityqueue-interface/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-collections-priorityqueue-interface/)
+17:37:23	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6629
+17:37:23	Warning: 	File has moved from https://beginnersbook.com/?p=6629 to https://beginnersbook.com/2017/08/java-collections-deque-interface/
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-collections-deque-interface/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-collections-deque-interface/)
+17:37:23	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/java-collections-deque-interface/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/java-collections-deque-interface/)
+17:37:23	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6583
+17:37:23	Warning: 	File has moved from https://beginnersbook.com/?p=6583 to https://beginnersbook.com/2017/08/comparable-interface-in-java-with-example/
+17:37:27	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/comparable-interface-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/comparable-interface-in-java-with-example/)
+17:37:27	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/comparable-interface-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/comparable-interface-in-java-with-example/)
+17:37:27	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6608
+17:37:27	Warning: 	File has moved from https://beginnersbook.com/?p=6608 to https://beginnersbook.com/2017/08/comparator-interface-in-java/
+17:37:27	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/comparator-interface-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/comparator-interface-in-java/)
+17:37:27	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/08/comparator-interface-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/08/comparator-interface-in-java/)
+17:37:27	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5631
+17:37:27	Warning: 	File has moved from https://beginnersbook.com/?p=5631 to https://beginnersbook.com/2014/09/java-enum-examples/
+17:38:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/09/java-enum-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/09/java-enum-examples/)
+17:38:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/09/java-enum-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/09/java-enum-examples/)
+17:38:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5635
+17:38:24	Warning: 	File has moved from https://beginnersbook.com/?p=5635 to https://beginnersbook.com/2014/09/java-annotations/
+17:39:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/09/java-annotations/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/09/java-annotations/)
+17:39:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/09/java-annotations/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/09/java-annotations/)
+17:39:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5623
+17:39:10	Warning: 	File has moved from https://beginnersbook.com/?p=5623 to https://beginnersbook.com/2014/08/java-regex-tutorial/
+17:39:15	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-regex-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-regex-tutorial/)
+17:39:15	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-regex-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-regex-tutorial/)
+17:39:15	Warning: 	Moved Permanently for https://beginnersbook.com/?p=1659
+17:39:15	Warning: 	File has moved from https://beginnersbook.com/?p=1659 to https://beginnersbook.com/2013/03/multithreading-in-java/
+17:39:53	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/multithreading-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/multithreading-in-java/)
+17:39:53	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/03/multithreading-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/03/multithreading-in-java/)
+17:39:53	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5365
+17:39:53	Warning: 	File has moved from https://beginnersbook.com/?p=5365 to https://beginnersbook.com/2014/07/java-serialization/
+17:39:53	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-serialization/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-serialization/)
+17:39:53	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-serialization/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-serialization/)
+17:39:53	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5640
+17:39:53	Warning: 	File has moved from https://beginnersbook.com/?p=5640 to https://beginnersbook.com/2014/09/java-autoboxing-and-unboxing-with-examples/
+17:39:53	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/09/java-autoboxing-and-unboxing-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/09/java-autoboxing-and-unboxing-with-examples/)
+17:39:53	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/09/java-autoboxing-and-unboxing-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/09/java-autoboxing-and-unboxing-with-examples/)
+17:39:54	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7177
+17:39:54	Warning: 	File has moved from https://beginnersbook.com/?p=7177 to https://beginnersbook.com/2017/09/wrapper-class-in-java/
+17:39:54	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/wrapper-class-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/wrapper-class-in-java/)
+17:39:54	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/wrapper-class-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/wrapper-class-in-java/)
+17:39:54	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7873
+17:39:54	Warning: 	File has moved from https://beginnersbook.com/?p=7873 to https://beginnersbook.com/2017/10/java-8-features-with-examples/
+17:39:56	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-features-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-features-with-examples/)
+17:39:56	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-features-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-features-with-examples/)
+17:39:56	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7776
+17:39:56	Warning: 	File has moved from https://beginnersbook.com/?p=7776 to https://beginnersbook.com/2017/10/java-lambda-expressions-tutorial-with-examples/
+17:40:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-lambda-expressions-tutorial-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-lambda-expressions-tutorial-with-examples/)
+17:40:01	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-lambda-expressions-tutorial-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-lambda-expressions-tutorial-with-examples/)
+17:40:01	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7785
+17:40:01	Warning: 	File has moved from https://beginnersbook.com/?p=7785 to https://beginnersbook.com/2017/10/method-references-in-java-8/
+17:40:01	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/method-references-in-java-8/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/method-references-in-java-8/)
+17:40:01	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/method-references-in-java-8/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/method-references-in-java-8/)
+17:40:01	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7793
+17:40:01	Warning: 	File has moved from https://beginnersbook.com/?p=7793 to https://beginnersbook.com/2017/10/java-functional-interfaces/
+17:40:01	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-functional-interfaces/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-functional-interfaces/)
+17:40:01	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-functional-interfaces/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-functional-interfaces/)
+17:40:01	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7808
+17:40:01	Warning: 	File has moved from https://beginnersbook.com/?p=7808 to https://beginnersbook.com/2017/10/java-8-stream-tutorial/
+17:40:14	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stream-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stream-tutorial/)
+17:40:14	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stream-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stream-tutorial/)
+17:40:14	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7814
+17:40:14	Warning: 	File has moved from https://beginnersbook.com/?p=7814 to https://beginnersbook.com/2017/10/java-8-stream-filter/
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stream-filter/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stream-filter/)
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stream-filter/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stream-filter/)
+17:40:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7801
+17:40:24	Warning: 	File has moved from https://beginnersbook.com/?p=7801 to https://beginnersbook.com/2017/10/java-8-interface-changes-default-method-and-static-method/
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-interface-changes-default-method-and-static-method/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-interface-changes-default-method-and-static-method/)
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-interface-changes-default-method-and-static-method/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-interface-changes-default-method-and-static-method/)
+17:40:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7837
+17:40:24	Warning: 	File has moved from https://beginnersbook.com/?p=7837 to https://beginnersbook.com/2017/10/java-8-foreach/
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-foreach/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-foreach/)
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-foreach/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-foreach/)
+17:40:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7848
+17:40:24	Warning: 	File has moved from https://beginnersbook.com/?p=7848 to https://beginnersbook.com/2017/10/java-8-stream-collectors-class-with-examples/
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stream-collectors-class-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stream-collectors-class-with-examples/)
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stream-collectors-class-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stream-collectors-class-with-examples/)
+17:40:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7855
+17:40:24	Warning: 	File has moved from https://beginnersbook.com/?p=7855 to https://beginnersbook.com/2017/10/java-8-stringjoiner/
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stringjoiner/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stringjoiner/)
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-stringjoiner/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-stringjoiner/)
+17:40:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7864
+17:40:24	Warning: 	File has moved from https://beginnersbook.com/?p=7864 to https://beginnersbook.com/2017/10/java-8-optional-class/
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-optional-class/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-optional-class/)
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-optional-class/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-optional-class/)
+17:40:24	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7869
+17:40:24	Warning: 	File has moved from https://beginnersbook.com/?p=7869 to https://beginnersbook.com/2017/10/java-8-arrays-parallel-sort-with-example/
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-arrays-parallel-sort-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-arrays-parallel-sort-with-example/)
+17:40:24	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/10/java-8-arrays-parallel-sort-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/10/java-8-arrays-parallel-sort-with-example/)
+17:40:25	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4660
+17:40:25	Warning: 	File has moved from https://beginnersbook.com/?p=4660 to https://beginnersbook.com/2014/01/how-to-create-a-file-in-java/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-create-a-file-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-create-a-file-in-java/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-create-a-file-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-create-a-file-in-java/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4663
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4663 to https://beginnersbook.com/2014/01/how-to-read-file-in-java-bufferedinputstream/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-read-file-in-java-bufferedinputstream/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-read-file-in-java-bufferedinputstream/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-read-file-in-java-bufferedinputstream/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-read-file-in-java-bufferedinputstream/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4698
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4698 to https://beginnersbook.com/2014/01/how-to-write-to-a-file-in-java-using-fileoutputstream/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-write-to-a-file-in-java-using-fileoutputstream/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-write-to-a-file-in-java-using-fileoutputstream/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-write-to-a-file-in-java-using-fileoutputstream/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-write-to-a-file-in-java-using-fileoutputstream/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4757
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4757 to https://beginnersbook.com/2014/01/how-to-append-to-a-file-in-java/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-append-to-a-file-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-append-to-a-file-in-java/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-append-to-a-file-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-append-to-a-file-in-java/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4815
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4815 to https://beginnersbook.com/2014/01/how-to-delete-file-in-java-delete-method/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-delete-file-in-java-delete-method/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-delete-file-in-java-delete-method/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/how-to-delete-file-in-java-delete-method/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/how-to-delete-file-in-java-delete-method/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5370
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5370 to https://beginnersbook.com/2014/07/how-to-compress-a-file-in-gzip-format/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-compress-a-file-in-gzip-format/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-compress-a-file-in-gzip-format/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-compress-a-file-in-gzip-format/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-compress-a-file-in-gzip-format/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5169
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5169 to https://beginnersbook.com/2014/05/how-to-copy-a-file-to-another-file-in-java/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/05/how-to-copy-a-file-to-another-file-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/05/how-to-copy-a-file-to-another-file-in-java/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/05/how-to-copy-a-file-to-another-file-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/05/how-to-copy-a-file-to-another-file-in-java/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5171
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5171 to https://beginnersbook.com/2014/05/how-to-get-the-last-modified-date-of-a-file-in-java/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/05/how-to-get-the-last-modified-date-of-a-file-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/05/how-to-get-the-last-modified-date-of-a-file-in-java/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/05/how-to-get-the-last-modified-date-of-a-file-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/05/how-to-get-the-last-modified-date-of-a-file-in-java/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5175
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5175 to https://beginnersbook.com/2014/05/how-to-make-a-file-read-only-in-java/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/05/how-to-make-a-file-read-only-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/05/how-to-make-a-file-read-only-in-java/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/05/how-to-make-a-file-read-only-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/05/how-to-make-a-file-read-only-in-java/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5731
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5731 to https://beginnersbook.com/2015/01/how-to-check-if-a-file-is-hidden-in-java/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/01/how-to-check-if-a-file-is-hidden-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/01/how-to-check-if-a-file-is-hidden-in-java/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/01/how-to-check-if-a-file-is-hidden-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/01/how-to-check-if-a-file-is-hidden-in-java/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7151
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=7151 to https://beginnersbook.com/2017/09/java-program-to-display-fibonacci-series-using-loops/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-display-fibonacci-series-using-loops/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-display-fibonacci-series-using-loops/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-display-fibonacci-series-using-loops/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-display-fibonacci-series-using-loops/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7148
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=7148 to https://beginnersbook.com/2017/09/java-program-to-find-factorial-using-for-and-while-loop/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-factorial-using-for-and-while-loop/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-factorial-using-for-and-while-loop/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-factorial-using-for-and-while-loop/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-factorial-using-for-and-while-loop/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7125
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=7125 to https://beginnersbook.com/2017/09/java-program-to-swap-two-numbers-using-bitwise-xor-operator/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-swap-two-numbers-using-bitwise-xor-operator/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-swap-two-numbers-using-bitwise-xor-operator/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-swap-two-numbers-using-bitwise-xor-operator/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-swap-two-numbers-using-bitwise-xor-operator/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7112
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=7112 to https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers-using-ternary-operator/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers-using-ternary-operator/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers-using-ternary-operator/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers-using-ternary-operator/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers-using-ternary-operator/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7050
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=7050 to https://beginnersbook.com/2017/09/java-program-to-check-leap-year/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-leap-year/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-leap-year/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-leap-year/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-leap-year/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4951
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4951 to https://beginnersbook.com/2014/01/java-program-to-reverse-a-number/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-reverse-a-number/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-reverse-a-number/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-reverse-a-number/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-reverse-a-number/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4960
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4960 to https://beginnersbook.com/2014/01/java-program-to-calculate-area-and-circumference-of-circle/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-and-circumference-of-circle/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-and-circumference-of-circle/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-and-circumference-of-circle/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-and-circumference-of-circle/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4962
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4962 to https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-triangle/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-triangle/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-triangle/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-triangle/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-triangle/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4970
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4970 to https://beginnersbook.com/2014/01/java-program-to-sum-the-elements-of-an-array/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-sum-the-elements-of-an-array/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-sum-the-elements-of-an-array/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-sum-the-elements-of-an-array/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-sum-the-elements-of-an-array/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4980
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4980 to https://beginnersbook.com/2014/01/java-program-to-check-prime-number/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-check-prime-number/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-check-prime-number/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-check-prime-number/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-check-prime-number/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4991
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=4991 to https://beginnersbook.com/2014/02/java-program-to-check-even-or-odd-number/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/02/java-program-to-check-even-or-odd-number/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/02/java-program-to-check-even-or-odd-number/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/02/java-program-to-check-even-or-odd-number/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/02/java-program-to-check-even-or-odd-number/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5036
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5036 to https://beginnersbook.com/2014/04/java-program-for-linear-search-example/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-for-linear-search-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-for-linear-search-example/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-for-linear-search-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-for-linear-search-example/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5038
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5038 to https://beginnersbook.com/2014/04/java-program-to-perform-binary-search/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-to-perform-binary-search/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-to-perform-binary-search/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-to-perform-binary-search/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-to-perform-binary-search/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5040
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5040 to https://beginnersbook.com/2014/04/java-program-to-generate-random-number-example/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-to-generate-random-number-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-to-generate-random-number-example/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-to-generate-random-number-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-to-generate-random-number-example/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5402
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5402 to https://beginnersbook.com/2014/07/java-program-for-binary-to-decimal-conversion/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-for-binary-to-decimal-conversion/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-for-binary-to-decimal-conversion/)
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-for-binary-to-decimal-conversion/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-for-binary-to-decimal-conversion/)
+17:40:31	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5378
+17:40:31	Warning: 	File has moved from https://beginnersbook.com/?p=5378 to https://beginnersbook.com/2014/07/java-program-to-get-input-from-user/
+17:40:31	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-get-input-from-user/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-get-input-from-user/)
+17:40:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-get-input-from-user/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-get-input-from-user/)
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/java-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/java-examples/)
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/java-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/java-examples/)
+17:40:42	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7067
+17:40:42	Warning: 	File has moved from https://beginnersbook.com/?p=7067 to https://beginnersbook.com/2017/09/java-program-to-calculate-average-using-array/
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-calculate-average-using-array/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-calculate-average-using-array/)
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-calculate-average-using-array/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-calculate-average-using-array/)
+17:40:42	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4986
+17:40:42	Warning: 	File has moved from https://beginnersbook.com/?p=4986 to https://beginnersbook.com/2014/01/java-program-to-display-first-n-or-first-100-prime-numbers/
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-display-first-n-or-first-100-prime-numbers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-display-first-n-or-first-100-prime-numbers/)
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-display-first-n-or-first-100-prime-numbers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-display-first-n-or-first-100-prime-numbers/)
+17:40:42	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4984
+17:40:42	Warning: 	File has moved from https://beginnersbook.com/?p=4984 to https://beginnersbook.com/2014/01/java-program-to-display-prime-numbers/
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-display-prime-numbers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-display-prime-numbers/)
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-display-prime-numbers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-display-prime-numbers/)
+17:40:42	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7064
+17:40:42	Warning: 	File has moved from https://beginnersbook.com/?p=7064 to https://beginnersbook.com/2017/09/java-program-to-reverse-a-string-using-recursion/
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-reverse-a-string-using-recursion/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-reverse-a-string-using-recursion/)
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-reverse-a-string-using-recursion/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-reverse-a-string-using-recursion/)
+17:40:42	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7058
+17:40:42	Warning: 	File has moved from https://beginnersbook.com/?p=7058 to https://beginnersbook.com/2017/09/java-program-to-find-sum-of-natural-numbers/
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-sum-of-natural-numbers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-sum-of-natural-numbers/)
+17:40:42	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-sum-of-natural-numbers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-sum-of-natural-numbers/)
+17:40:42	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7053
+17:40:42	Warning: 	File has moved from https://beginnersbook.com/?p=7053 to https://beginnersbook.com/2017/09/java-program-to-check-if-number-is-positive-or-negative/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-if-number-is-positive-or-negative/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-if-number-is-positive-or-negative/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-if-number-is-positive-or-negative/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-if-number-is-positive-or-negative/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7047
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7047 to https://beginnersbook.com/2017/09/java-program-to-find-ascii-value-of-a-character/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-ascii-value-of-a-character/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-ascii-value-of-a-character/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-ascii-value-of-a-character/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-ascii-value-of-a-character/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7044
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7044 to https://beginnersbook.com/2017/09/java-program-to-multiply-two-numbers/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-multiply-two-numbers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-multiply-two-numbers/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-multiply-two-numbers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-multiply-two-numbers/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7041
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7041 to https://beginnersbook.com/2017/09/java-program-to-read-integer-value-from-the-standard-input/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-read-integer-value-from-the-standard-input/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-read-integer-value-from-the-standard-input/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-read-integer-value-from-the-standard-input/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-read-integer-value-from-the-standard-input/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7037
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7037 to https://beginnersbook.com/2017/09/java-program-to-add-two-numbers/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-add-two-numbers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-add-two-numbers/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-add-two-numbers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-add-two-numbers/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5400
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5400 to https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-hexadecimal/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-hexadecimal/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-hexadecimal/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-hexadecimal/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-hexadecimal/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5382
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5382 to https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-binary/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-binary/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-binary/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-binary/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-convert-decimal-to-binary/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5398
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5398 to https://beginnersbook.com/2014/07/java-program-for-decimal-to-octal-conversion/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-for-decimal-to-octal-conversion/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-for-decimal-to-octal-conversion/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-for-decimal-to-octal-conversion/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-for-decimal-to-octal-conversion/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5380
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5380 to https://beginnersbook.com/2014/07/java-program-to-get-ip-address/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-get-ip-address/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-get-ip-address/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-get-ip-address/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-get-ip-address/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5372
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5372 to https://beginnersbook.com/2014/07/java-program-to-find-duplicate-characters-in-a-string/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-find-duplicate-characters-in-a-string/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-find-duplicate-characters-in-a-string/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-to-find-duplicate-characters-in-a-string/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-to-find-duplicate-characters-in-a-string/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5033
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5033 to https://beginnersbook.com/2014/04/java-program-to-print-floyds-triangle-example/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-to-print-floyds-triangle-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-to-print-floyds-triangle-example/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/java-program-to-print-floyds-triangle-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/java-program-to-print-floyds-triangle-example/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4977
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=4977 to https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string-using-recursion/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string-using-recursion/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string-using-recursion/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string-using-recursion/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string-using-recursion/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4975
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=4975 to https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-check-palindrome-string/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4973
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=4973 to https://beginnersbook.com/2014/01/java-program-to-find-factorial-of-a-given-number-using-recursion/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-find-factorial-of-a-given-number-using-recursion/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-find-factorial-of-a-given-number-using-recursion/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-find-factorial-of-a-given-number-using-recursion/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-find-factorial-of-a-given-number-using-recursion/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4966
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=4966 to https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-rectangle/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-rectangle/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-rectangle/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-rectangle/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-rectangle/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4964
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=4964 to https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-square/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-square/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-square/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-square/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/01/java-program-to-calculate-area-of-square/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5384
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5384 to https://beginnersbook.com/2014/07/java-program-for-bubble-sort-in-ascending-descending-order/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-for-bubble-sort-in-ascending-descending-order/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-for-bubble-sort-in-ascending-descending-order/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-program-for-bubble-sort-in-ascending-descending-order/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-program-for-bubble-sort-in-ascending-descending-order/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5257
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5257 to https://beginnersbook.com/2014/06/how-to-convert-a-char-array-to-a-string-in-java/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-convert-a-char-array-to-a-string-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-convert-a-char-array-to-a-string-in-java/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-convert-a-char-array-to-a-string-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-convert-a-char-array-to-a-string-in-java/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5259
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=5259 to https://beginnersbook.com/2014/06/how-to-convert-char-to-string-and-a-string-to-char-in-java/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-convert-char-to-string-and-a-string-to-char-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-convert-char-to-string-and-a-string-to-char-in-java/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-convert-char-to-string-and-a-string-to-char-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-convert-char-to-string-and-a-string-to-char-in-java/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7142
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7142 to https://beginnersbook.com/2017/09/java-program-to-make-a-calculator-using-switch-case/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-make-a-calculator-using-switch-case/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-make-a-calculator-using-switch-case/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-make-a-calculator-using-switch-case/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-make-a-calculator-using-switch-case/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7138
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7138 to https://beginnersbook.com/2017/09/java-program-to-calculate-and-display-student-grades/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-calculate-and-display-student-grades/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-calculate-and-display-student-grades/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-calculate-and-display-student-grades/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-calculate-and-display-student-grades/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7135
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7135 to https://beginnersbook.com/2017/09/java-program-to-check-vowel-and-consonant-using-switch-case/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-vowel-and-consonant-using-switch-case/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-vowel-and-consonant-using-switch-case/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-vowel-and-consonant-using-switch-case/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-vowel-and-consonant-using-switch-case/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7130
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7130 to https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-largest-of-three-numbers/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7115
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7115 to https://beginnersbook.com/2017/09/java-program-to-find-the-smallest-of-three-numbers-using-ternary-operator/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-the-smallest-of-three-numbers-using-ternary-operator/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-the-smallest-of-three-numbers-using-ternary-operator/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-the-smallest-of-three-numbers-using-ternary-operator/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-the-smallest-of-three-numbers-using-ternary-operator/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7108
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7108 to https://beginnersbook.com/2017/09/java-program-to-perform-arithmetic-operation-using-method-overloading/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-perform-arithmetic-operation-using-method-overloading/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-perform-arithmetic-operation-using-method-overloading/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-perform-arithmetic-operation-using-method-overloading/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-perform-arithmetic-operation-using-method-overloading/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7104
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7104 to https://beginnersbook.com/2017/09/java-program-to-find-area-of-geometric-figures-using-method-overloading/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-area-of-geometric-figures-using-method-overloading/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-area-of-geometric-figures-using-method-overloading/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-find-area-of-geometric-figures-using-method-overloading/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-find-area-of-geometric-figures-using-method-overloading/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7350
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7350 to https://beginnersbook.com/2017/09/java-program-to-reverse-words-in-a-string/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-reverse-words-in-a-string/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-reverse-words-in-a-string/)
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-reverse-words-in-a-string/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-reverse-words-in-a-string/)
+17:40:43	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7355
+17:40:43	Warning: 	File has moved from https://beginnersbook.com/?p=7355 to https://beginnersbook.com/2017/09/java-program-to-reverse-the-array/
+17:40:43	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-reverse-the-array/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-reverse-the-array/)
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-reverse-the-array/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-reverse-the-array/)
+17:40:44	Warning: 	Moved Permanently for https://beginnersbook.com/?p=7363
+17:40:44	Warning: 	File has moved from https://beginnersbook.com/?p=7363 to https://beginnersbook.com/2017/09/java-program-to-check-armstrong-number/
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-armstrong-number/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-armstrong-number/)
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2017/09/java-program-to-check-armstrong-number/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2017/09/java-program-to-check-armstrong-number/)
+17:40:44	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4249
+17:40:44	Warning: 	File has moved from https://beginnersbook.com/?p=4249 to https://beginnersbook.com/2013/12/how-to-initialize-an-arraylist/
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-initialize-an-arraylist/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-initialize-an-arraylist/)
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-initialize-an-arraylist/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-initialize-an-arraylist/)
+17:40:44	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4258
+17:40:44	Warning: 	File has moved from https://beginnersbook.com/?p=4258 to https://beginnersbook.com/2013/12/how-to-loop-arraylist-in-java/
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-loop-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-loop-arraylist-in-java/)
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-loop-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-loop-arraylist-in-java/)
+17:40:44	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4413
+17:40:44	Warning: 	File has moved from https://beginnersbook.com/?p=4413 to https://beginnersbook.com/2013/12/how-to-find-length-of-arraylist-in-java/
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-find-length-of-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-find-length-of-arraylist-in-java/)
+17:40:44	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-find-length-of-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-find-length-of-arraylist-in-java/)
+17:40:44	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4272
+17:40:44	Warning: 	File has moved from https://beginnersbook.com/?p=4272 to https://beginnersbook.com/2013/12/how-to-sort-arraylist-in-java/
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-sort-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-sort-arraylist-in-java/)
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-sort-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-sort-arraylist-in-java/)
+17:40:59	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4274
+17:40:59	Warning: 	File has moved from https://beginnersbook.com/?p=4274 to https://beginnersbook.com/2013/12/sort-arraylist-in-descending-order-in-java/
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/sort-arraylist-in-descending-order-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/sort-arraylist-in-descending-order-in-java/)
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/sort-arraylist-in-descending-order-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/sort-arraylist-in-descending-order-in-java/)
+17:40:59	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4282
+17:40:59	Warning: 	File has moved from https://beginnersbook.com/?p=4282 to https://beginnersbook.com/2013/12/java-arraylist-of-object-sort-example-comparable-and-comparator/
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-of-object-sort-example-comparable-and-comparator/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-of-object-sort-example-comparable-and-comparator/)
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-of-object-sort-example-comparable-and-comparator/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-of-object-sort-example-comparable-and-comparator/)
+17:40:59	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4468
+17:40:59	Warning: 	File has moved from https://beginnersbook.com/?p=4468 to https://beginnersbook.com/2013/12/java-arraylist-add-method-example/
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-add-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-add-method-example/)
+17:40:59	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-add-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-add-method-example/)
+17:40:59	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4472
+17:40:59	Warning: 	File has moved from https://beginnersbook.com/?p=4472 to https://beginnersbook.com/2013/12/java-arraylist-addint-index-e-element-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-addint-index-e-element-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-addint-index-e-element-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-addint-index-e-element-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-addint-index-e-element-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4474
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4474 to https://beginnersbook.com/2013/12/java-arraylist-addallcollection-c-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-addallcollection-c-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-addallcollection-c-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-addallcollection-c-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-addallcollection-c-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4394
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4394 to https://beginnersbook.com/2013/12/how-to-copy-and-add-all-list-elements-to-arraylist-in-java/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-copy-and-add-all-list-elements-to-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-copy-and-add-all-list-elements-to-arraylist-in-java/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-copy-and-add-all-list-elements-to-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-copy-and-add-all-list-elements-to-arraylist-in-java/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4476
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4476 to https://beginnersbook.com/2013/12/java-arraylist-addall-int-index-collection-c-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-addall-int-index-collection-c-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-addall-int-index-collection-c-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-addall-int-index-collection-c-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-addall-int-index-collection-c-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4502
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4502 to https://beginnersbook.com/2013/12/java-arraylist-remove-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-remove-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-remove-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-remove-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-remove-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4505
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4505 to https://beginnersbook.com/2013/12/java-arraylist-removeobject-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-removeobject-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-removeobject-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-removeobject-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-removeobject-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4400
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4400 to https://beginnersbook.com/2013/12/how-to-get-sublist-of-an-arraylist-with-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-get-sublist-of-an-arraylist-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-get-sublist-of-an-arraylist-with-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-get-sublist-of-an-arraylist-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-get-sublist-of-an-arraylist-with-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4498
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4498 to https://beginnersbook.com/2013/12/java-arraylist-lastindexofobject-0bj-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-lastindexofobject-0bj-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-lastindexofobject-0bj-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-lastindexofobject-0bj-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-lastindexofobject-0bj-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4484
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4484 to https://beginnersbook.com/2013/12/java-arraylist-get-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-get-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-get-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-get-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-get-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4489
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4489 to https://beginnersbook.com/2013/12/java-arraylist-indexof-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-indexof-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-indexof-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-indexof-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-indexof-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4481
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4481 to https://beginnersbook.com/2013/12/java-arraylist-contains-method-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-contains-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-contains-method-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-contains-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-contains-method-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4425
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4425 to https://beginnersbook.com/2013/12/how-to-compare-two-arraylist-in-java/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-compare-two-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-compare-two-arraylist-in-java/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-compare-two-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-compare-two-arraylist-in-java/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4405
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4405 to https://beginnersbook.com/2013/12/how-to-synchronize-arraylist-in-java-with-example/
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-synchronize-arraylist-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-synchronize-arraylist-in-java-with-example/)
+17:41:00	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-synchronize-arraylist-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-synchronize-arraylist-in-java-with-example/)
+17:41:00	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4402
+17:41:00	Warning: 	File has moved from https://beginnersbook.com/?p=4402 to https://beginnersbook.com/2013/12/how-to-swap-two-elements-in-an-arraylist/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-swap-two-elements-in-an-arraylist/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-swap-two-elements-in-an-arraylist/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-swap-two-elements-in-an-arraylist/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-swap-two-elements-in-an-arraylist/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4423
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4423 to https://beginnersbook.com/2013/12/how-to-override-tostring-method-for-arraylist-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-override-tostring-method-for-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-override-tostring-method-for-arraylist-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-override-tostring-method-for-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-override-tostring-method-for-arraylist-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4420
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4420 to https://beginnersbook.com/2013/12/how-to-serialize-arraylist-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-serialize-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-serialize-arraylist-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-serialize-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-serialize-arraylist-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4415
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4415 to https://beginnersbook.com/2013/12/how-to-joincombine-two-arraylists-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-joincombine-two-arraylists-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-joincombine-two-arraylists-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-joincombine-two-arraylists-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-joincombine-two-arraylists-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4397
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4397 to https://beginnersbook.com/2013/12/how-to-clone-an-arraylist-to-another-arraylist/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-clone-an-arraylist-to-another-arraylist/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-clone-an-arraylist-to-another-arraylist/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-clone-an-arraylist-to-another-arraylist/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-clone-an-arraylist-to-another-arraylist/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4410
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4410 to https://beginnersbook.com/2013/12/how-to-empty-an-arraylist-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-empty-an-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-empty-an-arraylist-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-empty-an-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-empty-an-arraylist-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4496
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4496 to https://beginnersbook.com/2013/12/java-arraylist-isempty-method-example/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-isempty-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-isempty-method-example/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-isempty-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-isempty-method-example/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4507
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4507 to https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4510
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4510 to https://beginnersbook.com/2013/12/java-arraylist-set-method-example/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-set-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-set-method-example/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-set-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-set-method-example/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4494
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4494 to https://beginnersbook.com/2013/12/java-arraylist-ensurecapacity-method-example/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-ensurecapacity-method-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-ensurecapacity-method-example/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/java-arraylist-ensurecapacity-method-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/java-arraylist-ensurecapacity-method-example/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4263
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4263 to https://beginnersbook.com/2013/12/how-to-convert-arraylist-to-string-array-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-convert-arraylist-to-string-array-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-convert-arraylist-to-string-array-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-convert-arraylist-to-string-array-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-convert-arraylist-to-string-array-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4266
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4266 to https://beginnersbook.com/2013/12/how-to-convert-array-to-arraylist-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-convert-array-to-arraylist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-convert-array-to-arraylist-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-convert-array-to-arraylist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-convert-array-to-arraylist-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4366
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4366 to https://beginnersbook.com/2013/12/difference-between-arraylist-and-vector-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/difference-between-arraylist-and-vector-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/difference-between-arraylist-and-vector-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/difference-between-arraylist-and-vector-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/difference-between-arraylist-and-vector-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4370
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4370 to https://beginnersbook.com/2013/12/difference-between-arraylist-and-hashmap-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/difference-between-arraylist-and-hashmap-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/difference-between-arraylist-and-hashmap-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/difference-between-arraylist-and-hashmap-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/difference-between-arraylist-and-hashmap-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4368
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4368 to https://beginnersbook.com/2013/12/difference-between-arraylist-and-linkedlist-in-java/
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/difference-between-arraylist-and-linkedlist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/difference-between-arraylist-and-linkedlist-in-java/)
+17:41:10	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/difference-between-arraylist-and-linkedlist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/difference-between-arraylist-and-linkedlist-in-java/)
+17:41:10	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4340
+17:41:10	Warning: 	File has moved from https://beginnersbook.com/?p=4340 to https://beginnersbook.com/2013/12/how-to-loop-linkedlist-in-java/
+17:41:11	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-loop-linkedlist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-loop-linkedlist-in-java/)
+17:41:11	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-loop-linkedlist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-loop-linkedlist-in-java/)
+17:41:11	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5511
+17:41:11	Warning: 	File has moved from https://beginnersbook.com/?p=5511 to https://beginnersbook.com/2014/08/adding-an-element-to-linkedlist-using-adde-e-method-java/
+17:41:13	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/adding-an-element-to-linkedlist-using-adde-e-method-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/adding-an-element-to-linkedlist-using-adde-e-method-java/)
+17:41:13	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/adding-an-element-to-linkedlist-using-adde-e-method-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/adding-an-element-to-linkedlist-using-adde-e-method-java/)
+17:41:13	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5318
+17:41:13	Warning: 	File has moved from https://beginnersbook.com/?p=5318 to https://beginnersbook.com/2014/07/java-add-element-at-specific-index-in-linkedlist-example/
+17:41:13	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-add-element-at-specific-index-in-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-add-element-at-specific-index-in-linkedlist-example/)
+17:41:13	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-add-element-at-specific-index-in-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-add-element-at-specific-index-in-linkedlist-example/)
+17:41:13	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5333
+17:41:13	Warning: 	File has moved from https://beginnersbook.com/?p=5333 to https://beginnersbook.com/2014/07/java-add-elements-at-beginning-and-end-of-linkedlist-example/
+17:41:13	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-add-elements-at-beginning-and-end-of-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-add-elements-at-beginning-and-end-of-linkedlist-example/)
+17:41:13	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-add-elements-at-beginning-and-end-of-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-add-elements-at-beginning-and-end-of-linkedlist-example/)
+17:41:13	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5521
+17:41:13	Warning: 	File has moved from https://beginnersbook.com/?p=5521 to https://beginnersbook.com/2014/08/adding-element-to-front-of-linkedlist-in-java/
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/adding-element-to-front-of-linkedlist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/adding-element-to-front-of-linkedlist-in-java/)
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/adding-element-to-front-of-linkedlist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/adding-element-to-front-of-linkedlist-in-java/)
+17:41:18	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5310
+17:41:18	Warning: 	File has moved from https://beginnersbook.com/?p=5310 to https://beginnersbook.com/2014/07/java-remove-first-and-last-element-from-linkedlist-example/
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-first-and-last-element-from-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-first-and-last-element-from-linkedlist-example/)
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-first-and-last-element-from-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-first-and-last-element-from-linkedlist-example/)
+17:41:18	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5306
+17:41:18	Warning: 	File has moved from https://beginnersbook.com/?p=5306 to https://beginnersbook.com/2014/07/java-remove-element-from-a-specific-index-in-linkedlist-example/
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-element-from-a-specific-index-in-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-element-from-a-specific-index-in-linkedlist-example/)
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-element-from-a-specific-index-in-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-element-from-a-specific-index-in-linkedlist-example/)
+17:41:18	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5308
+17:41:18	Warning: 	File has moved from https://beginnersbook.com/?p=5308 to https://beginnersbook.com/2014/07/java-remove-specific-elements-from-linkedlist-example/
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-specific-elements-from-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-specific-elements-from-linkedlist-example/)
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-specific-elements-from-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-specific-elements-from-linkedlist-example/)
+17:41:18	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5312
+17:41:18	Warning: 	File has moved from https://beginnersbook.com/?p=5312 to https://beginnersbook.com/2014/07/java-remove-all-elements-from-linkedlist-example/
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-all-elements-from-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-all-elements-from-linkedlist-example/)
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-all-elements-from-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-all-elements-from-linkedlist-example/)
+17:41:18	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5505
+17:41:18	Warning: 	File has moved from https://beginnersbook.com/?p=5505 to https://beginnersbook.com/2014/08/append-all-the-elements-of-a-list-to-linkedlist-java/
+17:41:18	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/append-all-the-elements-of-a-list-to-linkedlist-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/append-all-the-elements-of-a-list-to-linkedlist-java/)
+17:41:19	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/append-all-the-elements-of-a-list-to-linkedlist-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/append-all-the-elements-of-a-list-to-linkedlist-java/)
+17:41:19	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5323
+17:41:19	Warning: 	File has moved from https://beginnersbook.com/?p=5323 to https://beginnersbook.com/2014/07/java-get-first-and-last-elements-from-linkedlist-example/
+17:41:19	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-first-and-last-elements-from-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-first-and-last-elements-from-linkedlist-example/)
+17:41:19	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-first-and-last-elements-from-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-first-and-last-elements-from-linkedlist-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5337
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5337 to https://beginnersbook.com/2014/07/java-get-element-from-specific-index-of-linkedlist-example/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-element-from-specific-index-of-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-element-from-specific-index-of-linkedlist-example/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-element-from-specific-index-of-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-element-from-specific-index-of-linkedlist-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5302
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5302 to https://beginnersbook.com/2014/07/java-search-elements-in-linkedlist-example/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-search-elements-in-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-search-elements-in-linkedlist-example/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-search-elements-in-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-search-elements-in-linkedlist-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5320
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5320 to https://beginnersbook.com/2014/07/java-get-sub-list-from-linkedlist-example/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-sub-list-from-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-sub-list-from-linkedlist-example/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-sub-list-from-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-sub-list-from-linkedlist-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5316
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5316 to https://beginnersbook.com/2014/07/java-linkedlist-iterator-example/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-linkedlist-iterator-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-linkedlist-iterator-example/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-linkedlist-iterator-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-linkedlist-iterator-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5314
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5314 to https://beginnersbook.com/2014/07/java-linkedlist-listiterator-example/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-linkedlist-listiterator-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-linkedlist-listiterator-example/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-linkedlist-listiterator-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-linkedlist-listiterator-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5517
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5517 to https://beginnersbook.com/2014/08/iterate-a-linkedlist-in-reverse-sequential-order-java/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/iterate-a-linkedlist-in-reverse-sequential-order-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/iterate-a-linkedlist-in-reverse-sequential-order-java/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/iterate-a-linkedlist-in-reverse-sequential-order-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/iterate-a-linkedlist-in-reverse-sequential-order-java/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5304
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5304 to https://beginnersbook.com/2014/07/java-replace-element-in-a-linkedlist-example/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-replace-element-in-a-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-replace-element-in-a-linkedlist-example/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-replace-element-in-a-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-replace-element-in-a-linkedlist-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5335
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5335 to https://beginnersbook.com/2014/07/java-check-if-a-particular-element-exists-in-linkedlist-example/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-check-if-a-particular-element-exists-in-linkedlist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-check-if-a-particular-element-exists-in-linkedlist-example/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-check-if-a-particular-element-exists-in-linkedlist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-check-if-a-particular-element-exists-in-linkedlist-example/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5514
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5514 to https://beginnersbook.com/2014/08/clone-a-generic-linkedlist-in-java/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/clone-a-generic-linkedlist-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/clone-a-generic-linkedlist-in-java/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/clone-a-generic-linkedlist-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/clone-a-generic-linkedlist-in-java/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5519
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5519 to https://beginnersbook.com/2014/08/java-get-the-index-of-last-occurrence-of-an-element-in-linkedlist/
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-get-the-index-of-last-occurrence-of-an-element-in-linkedlist/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-get-the-index-of-last-occurrence-of-an-element-in-linkedlist/)
+17:41:20	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-get-the-index-of-last-occurrence-of-an-element-in-linkedlist/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-get-the-index-of-last-occurrence-of-an-element-in-linkedlist/)
+17:41:20	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5524
+17:41:20	Warning: 	File has moved from https://beginnersbook.com/?p=5524 to https://beginnersbook.com/2014/08/linkedlist-push-and-pop-methods-java/
+17:41:21	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/linkedlist-push-and-pop-methods-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/linkedlist-push-and-pop-methods-java/)
+17:41:21	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/linkedlist-push-and-pop-methods-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/linkedlist-push-and-pop-methods-java/)
+17:41:21	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5527
+17:41:21	Warning: 	File has moved from https://beginnersbook.com/?p=5527 to https://beginnersbook.com/2014/08/java-linkedlist-poll-pollfirst-and-polllast-methods/
+17:41:25	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-linkedlist-poll-pollfirst-and-polllast-methods/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-linkedlist-poll-pollfirst-and-polllast-methods/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-linkedlist-poll-pollfirst-and-polllast-methods/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-linkedlist-poll-pollfirst-and-polllast-methods/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5529
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5529 to https://beginnersbook.com/2014/08/java-linkedlist-peek-peekfirst-and-peeklast-methods/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-linkedlist-peek-peekfirst-and-peeklast-methods/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-linkedlist-peek-peekfirst-and-peeklast-methods/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-linkedlist-peek-peekfirst-and-peeklast-methods/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-linkedlist-peek-peekfirst-and-peeklast-methods/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5327
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5327 to https://beginnersbook.com/2014/07/java-convert-a-linkedlist-to-arraylist/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-convert-a-linkedlist-to-arraylist/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-convert-a-linkedlist-to-arraylist/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-convert-a-linkedlist-to-arraylist/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-convert-a-linkedlist-to-arraylist/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5331
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5331 to https://beginnersbook.com/2014/07/how-to-convert-linkedlist-to-array-using-toarray-in-java/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-convert-linkedlist-to-array-using-toarray-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-convert-linkedlist-to-array-using-toarray-in-java/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-convert-linkedlist-to-array-using-toarray-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-convert-linkedlist-to-array-using-toarray-in-java/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5289
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5289 to https://beginnersbook.com/2014/06/how-to-get-sub-list-of-vector-example-in-java/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-get-sub-list-of-vector-example-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-get-sub-list-of-vector-example-in-java/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-get-sub-list-of-vector-example-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-get-sub-list-of-vector-example-in-java/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5267
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5267 to https://beginnersbook.com/2014/06/how-to-sort-vector-using-collections-sort-in-java-example/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-sort-vector-using-collections-sort-in-java-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-sort-vector-using-collections-sort-in-java-example/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-sort-vector-using-collections-sort-in-java-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-sort-vector-using-collections-sort-in-java-example/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5271
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5271 to https://beginnersbook.com/2014/06/search-elements-in-vector-using-index-java-example/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/search-elements-in-vector-using-index-java-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/search-elements-in-vector-using-index-java-example/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/search-elements-in-vector-using-index-java-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/search-elements-in-vector-using-index-java-example/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4523
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=4523 to https://beginnersbook.com/2013/12/copy-all-the-elements-of-one-vector-to-another-vector-example/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/copy-all-the-elements-of-one-vector-to-another-vector-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/copy-all-the-elements-of-one-vector-to-another-vector-example/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/copy-all-the-elements-of-one-vector-to-another-vector-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/copy-all-the-elements-of-one-vector-to-another-vector-example/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5277
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5277 to https://beginnersbook.com/2014/06/remove-vector-element-java-example/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/remove-vector-element-java-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/remove-vector-element-java-example/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/remove-vector-element-java-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/remove-vector-element-java-example/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5279
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5279 to https://beginnersbook.com/2014/06/how-to-remove-vector-elements-using-index-in-java-example/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-remove-vector-elements-using-index-in-java-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-remove-vector-elements-using-index-in-java-example/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-remove-vector-elements-using-index-in-java-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-remove-vector-elements-using-index-in-java-example/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5281
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5281 to https://beginnersbook.com/2014/06/remove-all-elements-from-vector-in-java-example/
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/remove-all-elements-from-vector-in-java-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/remove-all-elements-from-vector-in-java-example/)
+17:41:26	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/remove-all-elements-from-vector-in-java-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/remove-all-elements-from-vector-in-java-example/)
+17:41:26	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5275
+17:41:26	Warning: 	File has moved from https://beginnersbook.com/?p=5275 to https://beginnersbook.com/2014/06/replace-vector-elements-using-index-java-example/
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/replace-vector-elements-using-index-java-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/replace-vector-elements-using-index-java-example/)
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/replace-vector-elements-using-index-java-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/replace-vector-elements-using-index-java-example/)
+17:41:32	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5269
+17:41:32	Warning: 	File has moved from https://beginnersbook.com/?p=5269 to https://beginnersbook.com/2014/06/how-to-set-vector-size-example/
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-set-vector-size-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-set-vector-size-example/)
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/how-to-set-vector-size-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/how-to-set-vector-size-example/)
+17:41:32	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5263
+17:41:32	Warning: 	File has moved from https://beginnersbook.com/?p=5263 to https://beginnersbook.com/2014/06/vector-enumeration-example-in-java/
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/vector-enumeration-example-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/vector-enumeration-example-in-java/)
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/vector-enumeration-example-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/vector-enumeration-example-in-java/)
+17:41:32	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5287
+17:41:32	Warning: 	File has moved from https://beginnersbook.com/?p=5287 to https://beginnersbook.com/2014/06/vector-iterator-example-in-java/
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/vector-iterator-example-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/vector-iterator-example-in-java/)
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/vector-iterator-example-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/vector-iterator-example-in-java/)
+17:41:32	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5283
+17:41:32	Warning: 	File has moved from https://beginnersbook.com/?p=5283 to https://beginnersbook.com/2014/06/vector-listiterator-example-in-java/
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/vector-listiterator-example-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/vector-listiterator-example-in-java/)
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/vector-listiterator-example-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/vector-listiterator-example-in-java/)
+17:41:32	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5298
+17:41:32	Warning: 	File has moved from https://beginnersbook.com/?p=5298 to https://beginnersbook.com/2014/07/java-convert-vector-to-list-example/
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-convert-vector-to-list-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-convert-vector-to-list-example/)
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-convert-vector-to-list-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-convert-vector-to-list-example/)
+17:41:32	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5296
+17:41:32	Warning: 	File has moved from https://beginnersbook.com/?p=5296 to https://beginnersbook.com/2014/07/java-convert-vector-to-arraylist-example/
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-convert-vector-to-arraylist-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-convert-vector-to-arraylist-example/)
+17:41:32	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-convert-vector-to-arraylist-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-convert-vector-to-arraylist-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5293
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5293 to https://beginnersbook.com/2014/07/how-to-convert-vector-to-string-array-in-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-convert-vector-to-string-array-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-convert-vector-to-string-array-in-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-convert-vector-to-string-array-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-convert-vector-to-string-array-in-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5558
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5558 to https://beginnersbook.com/2014/08/delete-all-the-elements-from-hashset/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/delete-all-the-elements-from-hashset/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/delete-all-the-elements-from-hashset/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/delete-all-the-elements-from-hashset/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/delete-all-the-elements-from-hashset/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5554
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5554 to https://beginnersbook.com/2014/08/how-to-iterate-over-a-sethashset/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-iterate-over-a-sethashset/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-iterate-over-a-sethashset/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-iterate-over-a-sethashset/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-iterate-over-a-sethashset/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5564
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5564 to https://beginnersbook.com/2014/08/converting-a-hashset-to-an-array/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/converting-a-hashset-to-an-array/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/converting-a-hashset-to-an-array/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/converting-a-hashset-to-an-array/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/converting-a-hashset-to-an-array/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5566
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5566 to https://beginnersbook.com/2014/08/how-to-convert-a-hashset-to-a-treeset/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-convert-a-hashset-to-a-treeset/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-convert-a-hashset-to-a-treeset/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-convert-a-hashset-to-a-treeset/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-convert-a-hashset-to-a-treeset/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5562
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5562 to https://beginnersbook.com/2014/08/convert-hashset-to-a-list-arraylist/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/convert-hashset-to-a-list-arraylist/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/convert-hashset-to-a-list-arraylist/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/convert-hashset-to-a-list-arraylist/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/convert-hashset-to-a-list-arraylist/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5571
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5571 to https://beginnersbook.com/2014/08/hashset-vs-hashmap-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/hashset-vs-hashmap-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/hashset-vs-hashmap-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/hashset-vs-hashmap-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/hashset-vs-hashmap-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4372
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=4372 to https://beginnersbook.com/2014/07/difference-between-list-and-set-in-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/difference-between-list-and-set-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/difference-between-list-and-set-in-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/difference-between-list-and-set-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/difference-between-list-and-set-in-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5569
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5569 to https://beginnersbook.com/2014/08/difference-between-hashset-and-treeset/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/difference-between-hashset-and-treeset/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/difference-between-hashset-and-treeset/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/difference-between-hashset-and-treeset/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/difference-between-hashset-and-treeset/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4462
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=4462 to https://beginnersbook.com/2013/12/how-to-loop-hashmap-in-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-loop-hashmap-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-loop-hashmap-in-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-loop-hashmap-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-loop-hashmap-in-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4451
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=4451 to https://beginnersbook.com/2013/12/how-to-sort-hashmap-in-java-by-keys-and-values/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-sort-hashmap-in-java-by-keys-and-values/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-sort-hashmap-in-java-by-keys-and-values/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-sort-hashmap-in-java-by-keys-and-values/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-sort-hashmap-in-java-by-keys-and-values/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5346
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5346 to https://beginnersbook.com/2014/07/java-get-size-of-hashmap-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-size-of-hashmap-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-size-of-hashmap-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-get-size-of-hashmap-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-get-size-of-hashmap-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5340
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5340 to https://beginnersbook.com/2014/07/java-remove-mapping-from-hashmap-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-mapping-from-hashmap-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-mapping-from-hashmap-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-mapping-from-hashmap-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-mapping-from-hashmap-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5342
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5342 to https://beginnersbook.com/2014/07/java-remove-all-mappings-from-hashmap-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-all-mappings-from-hashmap-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-all-mappings-from-hashmap-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-remove-all-mappings-from-hashmap-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-remove-all-mappings-from-hashmap-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5534
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5534 to https://beginnersbook.com/2014/08/how-to-check-if-a-hashmap-is-empty-or-not/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-check-if-a-hashmap-is-empty-or-not/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-check-if-a-hashmap-is-empty-or-not/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-check-if-a-hashmap-is-empty-or-not/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-check-if-a-hashmap-is-empty-or-not/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5350
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5350 to https://beginnersbook.com/2014/07/java-check-if-a-particular-key-exists-in-hashmap-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-check-if-a-particular-key-exists-in-hashmap-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-check-if-a-particular-key-exists-in-hashmap-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-check-if-a-particular-key-exists-in-hashmap-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-check-if-a-particular-key-exists-in-hashmap-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5348
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5348 to https://beginnersbook.com/2014/07/java-check-if-a-particular-value-exists-in-hashmap-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-check-if-a-particular-value-exists-in-hashmap-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-check-if-a-particular-value-exists-in-hashmap-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-check-if-a-particular-value-exists-in-hashmap-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-check-if-a-particular-value-exists-in-hashmap-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4458
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=4458 to https://beginnersbook.com/2013/12/how-to-serialize-hashmap-in-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-serialize-hashmap-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-serialize-hashmap-in-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-serialize-hashmap-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-serialize-hashmap-in-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4445
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=4445 to https://beginnersbook.com/2013/12/how-to-synchronize-hashmap-in-java-with-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-synchronize-hashmap-in-java-with-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-synchronize-hashmap-in-java-with-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/12/how-to-synchronize-hashmap-in-java-with-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/12/how-to-synchronize-hashmap-in-java-with-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=4376
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=4376 to https://beginnersbook.com/2014/06/difference-between-hashmap-and-hashtable/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/difference-between-hashmap-and-hashtable/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/difference-between-hashmap-and-hashtable/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/difference-between-hashmap-and-hashtable/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/difference-between-hashmap-and-hashtable/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5344
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5344 to https://beginnersbook.com/2014/07/java-hashmap-iterator-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-hashmap-iterator-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-hashmap-iterator-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/java-hashmap-iterator-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/java-hashmap-iterator-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5589
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5589 to https://beginnersbook.com/2014/08/how-to-copy-one-hashmap-content-to-another-hashmap/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-copy-one-hashmap-content-to-another-hashmap/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-copy-one-hashmap-content-to-another-hashmap/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/how-to-copy-one-hashmap-content-to-another-hashmap/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/how-to-copy-one-hashmap-content-to-another-hashmap/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5587
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5587 to https://beginnersbook.com/2014/08/hashmap-get-value-from-key-example/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/hashmap-get-value-from-key-example/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/hashmap-get-value-from-key-example/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/hashmap-get-value-from-key-example/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/hashmap-get-value-from-key-example/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5536
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5536 to https://beginnersbook.com/2014/08/java-get-set-view-of-keys-from-hashmap/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-get-set-view-of-keys-from-hashmap/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-get-set-view-of-keys-from-hashmap/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/java-get-set-view-of-keys-from-hashmap/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/java-get-set-view-of-keys-from-hashmap/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5532
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5532 to https://beginnersbook.com/2014/08/clone-a-hashmap-in-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/clone-a-hashmap-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/clone-a-hashmap-in-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/08/clone-a-hashmap-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/08/clone-a-hashmap-in-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5396
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5396 to https://beginnersbook.com/2014/07/treemap-iterator-example-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/treemap-iterator-example-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/treemap-iterator-example-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/treemap-iterator-example-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/treemap-iterator-example-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5406
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5406 to https://beginnersbook.com/2014/07/how-to-sort-a-treemap-by-value-in-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-sort-a-treemap-by-value-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-sort-a-treemap-by-value-in-java/)
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-sort-a-treemap-by-value-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-sort-a-treemap-by-value-in-java/)
+17:41:33	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5410
+17:41:33	Warning: 	File has moved from https://beginnersbook.com/?p=5410 to https://beginnersbook.com/2014/07/how-to-iterate-treemap-in-reverse-order-in-java/
+17:41:33	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-iterate-treemap-in-reverse-order-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-iterate-treemap-in-reverse-order-in-java/)
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-iterate-treemap-in-reverse-order-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-iterate-treemap-in-reverse-order-in-java/)
+17:41:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5412
+17:41:34	Warning: 	File has moved from https://beginnersbook.com/?p=5412 to https://beginnersbook.com/2014/07/how-to-get-the-sub-map-from-treemap-example-java/
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-get-the-sub-map-from-treemap-example-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-get-the-sub-map-from-treemap-example-java/)
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/07/how-to-get-the-sub-map-from-treemap-example-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/07/how-to-get-the-sub-map-from-treemap-example-java/)
+17:41:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5253
+17:41:34	Warning: 	File has moved from https://beginnersbook.com/?p=5253 to https://beginnersbook.com/2014/06/difference-between-iterator-and-listiterator-in-java/
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/difference-between-iterator-and-listiterator-in-java/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/difference-between-iterator-and-listiterator-in-java/)
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/difference-between-iterator-and-listiterator-in-java/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/difference-between-iterator-and-listiterator-in-java/)
+17:41:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5249
+17:41:34	Warning: 	File has moved from https://beginnersbook.com/?p=5249 to https://beginnersbook.com/2014/06/java-iterator-with-examples/
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/java-iterator-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/java-iterator-with-examples/)
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/java-iterator-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/java-iterator-with-examples/)
+17:41:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5251
+17:41:34	Warning: 	File has moved from https://beginnersbook.com/?p=5251 to https://beginnersbook.com/2014/06/listiterator-in-java-with-examples/
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/listiterator-in-java-with-examples/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/listiterator-in-java-with-examples/)
+17:41:34	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/06/listiterator-in-java-with-examples/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/06/listiterator-in-java-with-examples/)
+17:41:34	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5856
+17:41:34	Warning: 	File has moved from https://beginnersbook.com/?p=5856 to https://beginnersbook.com/2015/03/java-collections-interview-questions-and-answers/
+17:41:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/java-collections-interview-questions-and-answers/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/java-collections-interview-questions-and-answers/)
+17:41:51	Error: 	"Not Found" (404) at link https://beginnersbook.com/2015/03/java-collections-interview-questions-and-answers/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2015/03/java-collections-interview-questions-and-answers/)
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/technology/java-servlet-tutorial/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/technology/java-servlet-tutorial/)
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/category/technology/java-servlet-tutorial/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/category/technology/java-servlet-tutorial/)
+17:41:55	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2661
+17:41:55	Warning: 	File has moved from https://beginnersbook.com/?p=2661 to https://beginnersbook.com/2013/05/servlet-api/
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/servlet-api/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/servlet-api/)
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/servlet-api/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/servlet-api/)
+17:41:55	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5069
+17:41:55	Warning: 	File has moved from https://beginnersbook.com/?p=5069 to https://beginnersbook.com/2014/04/servlet-interface/
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/servlet-interface/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/servlet-interface/)
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/servlet-interface/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/servlet-interface/)
+17:41:55	Warning: 	Moved Permanently for https://beginnersbook.com/?p=5071
+17:41:55	Warning: 	File has moved from https://beginnersbook.com/?p=5071 to https://beginnersbook.com/2014/04/genericservlet-class/
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/genericservlet-class/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/genericservlet-class/)
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2014/04/genericservlet-class/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2014/04/genericservlet-class/)
+17:41:55	Warning: 	Moved Permanently for https://beginnersbook.com/?p=2656
+17:41:55	Warning: 	File has moved from https://beginnersbook.com/?p=2656 to https://beginnersbook.com/2013/05/http-servlet/
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/http-servlet/cdn2.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/http-servlet/)
+17:41:55	Error: 	"Not Found" (404) at link https://beginnersbook.com/2013/05/http-servlet/cdn1.DeveloperMedia.com/a.min.js (from https://beginnersbook.com/2013/05/http-servlet/)
+17:41:55	Warning: 	Moved Permanently for https://beginnersbook.com/?p=6428
+17:41:55	Warning: 	File has moved from https://beginnersbook.com/?p=6428 to https://beginnersbook.com/2017/07/how-to-create-and-run-servlet-in-eclipse-ide/

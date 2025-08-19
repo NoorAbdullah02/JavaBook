@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/05/jsp-tutorial-introduction/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:01:14 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Introduction to Java Server Pages - JSP Tutorial</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="JSP is a server side technology that does all the processing at server. It is used for creating dynamic web applications, using java as programming language. Basically, any html file can be converted to JSP file by just changing the file extension from &quot;.html&quot; to &quot;.jsp&quot;, it would run just fine. What differentiates"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Introduction to Java Server Pages - JSP Tutorial" />
+<meta property="og:description" content="JSP is a server side technology that does all the processing at server. It is used for creating dynamic web applications, using java as programming language. Basically, any html file can be converted to JSP file by just changing the file extension from &quot;.html&quot; to &quot;.jsp&quot;, it would run just fine. What differentiates" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="JSP" />
+<meta property="article:tag" content="MVC" />
+<meta property="article:tag" content="tutorial" />
+<meta property="article:section" content="JSP tutorial" />
+<meta property="article:published_time" content="2013-05-25T21:18:41+00:00" />
+<meta property="article:modified_time" content="2017-01-28T10:55:20+00:00" />
+<meta property="og:updated_time" content="2017-01-28T10:55:20+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/01/JSP_architecture_Model1.png.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/01/JSP_architecture_Model1.png.png" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/01/JSP_architecture_Model2.png.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/01/JSP_architecture_Model2.png.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="JSP is a server side technology that does all the processing at server. It is used for creating dynamic web applications, using java as programming language. Basically, any html file can be converted to JSP file by just changing the file extension from &quot;.html&quot; to &quot;.jsp&quot;, it would run just fine. What differentiates" />
+<meta name="twitter:title" content="Introduction to Java Server Pages - JSP Tutorial" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2017/01/JSP_architecture_Model1.png.png" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Introduction to Java Server Pages &#8211; JSP Tutorial Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexe423.html?p=2728' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed2f5d.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F05%2Fjsp-tutorial-introduction%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed24ee?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F05%2Fjsp-tutorial-introduction%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-2728 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-2728 post type-post status-publish format-standard category-jsp-tutorial tag-jsp tag-mvc tag-tutorial entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">Introduction to Java Server Pages &#8211; JSP Tutorial</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/jsp-tutorial/index.html" rel="category tag">JSP tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p><strong>JSP</strong> is a server side technology that does all the processing at server. It is used for creating dynamic web applications, using java as programming language.</p>
+<p>Basically, any html file can be converted to JSP file by just changing the file extension from &#8220;.html&#8221; to &#8220;.jsp&#8221;, it would run just fine. What differentiates JSP from HTML is the ability to use java code inside HTML. In JSP, you can embed Java code in HTML using JSP tags. for e.g. run the code below, every time you run this, it would display the current time. That is what makes this code dynamic.</p>
+<pre>&lt;HTML&gt;
+&lt;BODY&gt;
+Hello BeginnersBook Readers! 
+Current time is: &lt;%= new java.util.Date() %&gt;
+&lt;/BODY&gt;
+&lt;/HTML&gt;</pre>
+<h2>Your First JSP</h2>
+<p>Let&#8217;s start learning JSP with a <strong>simple JSP</strong>.</p>
+<pre>&lt;%-- JSP comment --%&gt;
+&lt;HTML&gt;
+&lt;HEAD&gt;
+&lt;TITLE&gt;MESSAGE&lt;/TITLE&gt;
+&lt;/HEAD&gt;
+&lt;BODY&gt;
+&lt;%out.print("Hello, Sample JSP code");%&gt;
+&lt;/BODY&gt;
+&lt;/HTML&gt;</pre>
+<p>The above JSP generates the following output:<br />
+<strong>Hello, Sample JSP code</strong>.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p><strong>Explanation of above code</strong><br />
+1) The line <strong>&lt;%&#8211;JSP Comment&#8211;%&gt;</strong> represents the JSP element called JSP Comment, While adding comments to a JSP page you can use this tag, we will discuss this in detail in coming posts.<br />
+<strong>Note:</strong> JSP Comments must starts with a tag <strong>&lt;%&#8211;</strong> and ends with <strong>&#8211;%&gt;</strong></p>
+<p><strong>2) Head, Title and Body tags are HTML tags</strong> &#8211; They are HTML tags, frequently used for static web pages. Whatever content they have is delivered to client(Web browser) as such.</p>
+<p>3) <strong>&lt;%out.print(“ Hello, Sample JSP code ”);%&gt;</strong> is a JSP element, which is known as Scriptlet. Scriptlets can contain Java codes.  <strong>syntax of scriptlet is:</strong> &lt;%Executable java code%&gt;. As the code in Scriptlets is java statement, they must end with a semicolon(;). out.print(“ Hello, Sample JSP code ”) is a java statement, which prints“ Hello, Sample JSP code”.</p>
+<p>As discussed, JSP is used for creating dynamic webpages. Dynamic webpages are usually a mix of static &amp; dynamic content.</p>
+<p>The <strong>static content</strong> can have text-based formats such as HTML,  XML etc and the <strong>dynamic content</strong> is generated by JSP tags using java code inside HTML .</p>
+<h2>Servlet Vs JSP</h2>
+<p>Like JSP, Servlets are also used for generating dynamic webpages. Here is the comparison between them.</p>
+<p>The major difference between them is that servlet adds HTML code inside java while JSP adds java code inside HTML. There are few other noticeable points that are as follows:<br />
+<strong>Servlets</strong> &#8211;</p>
+<ol>
+<li>Servlet is a Java program which supports HTML tags too.</li>
+<li>Generally used for developing business layer(the complex computational code) of an enterprise application.</li>
+<li>Servlets are created and maintained by Java developers.</li>
+</ol>
+<p><strong>JSP</strong> &#8211;</p>
+<ol>
+<li>JSP program is a HTML code which supports java statements too.To be more precise, JSP embed java in html using JSP tags.</li>
+<li>Used for developing  presentation layer of an enterprise application</li>
+<li>Frequently used for designing websites and used by web developers.</li>
+</ol>
+<h2>Advantages of JSP</h2>
+<ol>
+<li>JSP has all the advantages of servlet,  like: Better performance than CGI Built in session features,  it also inherits the the features of java technology like &#8211; multithreading, exception handling, Database connectivity,etc.</li>
+<li>JSP Enables the separation of content generation from content presentation. Which makes it more flexible.</li>
+<li>With the JSP, it is now easy for web designers to show case the information what is needed.</li>
+<li>Web Application Programmers can concentrate on how to process/build the information.</li>
+</ol>
+<h2>Architecture of a JSP Application</h2>
+<p>Before we start developing web application, we should have a basic idea of architectures. Based on the location where request processing happens (Servlet OR JSP(java server pages)) there are two architectures for JSP. They are &#8211; Model1 Architecture &amp; Model2 Architecture.<br />
+<strong>1) Model1 Architecture</strong>: In this Model, JSP plays a key role and it is responsible for of processing the request made by client. Client (Web browser) makes a request, JSP then creates a bean object which then fulfils the request and pass the response to JSP. JSP then sends the response back to client. Unlike Model2 architecture, in this Model most of the processing is done by JSP itself.</p>
+<p><img class="aligncenter size-full wp-image-6197" src="../../../wp-content/uploads/2017/01/JSP_architecture_Model1.png.png" alt="JSP Architecture Model 1" width="400" height="250" srcset="https://beginnersbook.com/wp-content/uploads/2017/01/JSP_architecture_Model1.png.png 400w, https://beginnersbook.com/wp-content/uploads/2017/01/JSP_architecture_Model1.png-300x188.png 300w" sizes="(max-width: 400px) 100vw, 400px" /></p>
+<p><strong>2) Model2 Architecture</strong>: In this Model, Servlet plays a major role and it is responsible for processing the client&#8217;s(web browser) request. Presentation part (GUI part) will be handled by JSP and it is done with the help of  bean as shown in image below. The servlet acts as controller and in charge of request processing. It creates the bean objects if required by the jsp page and calls the respective jsp page. The jsp handles the presentation part by using the bean object. In this Model, JSP doesn&#8217;t do any processing, Servlet creates the bean Object and calls the JSP program as per the request made by client.</p>
+<p><img class="aligncenter size-full wp-image-6198" src="../../../wp-content/uploads/2017/01/JSP_architecture_Model2.png.png" alt="JSP Architecture Model 2" width="400" height="250" srcset="https://beginnersbook.com/wp-content/uploads/2017/01/JSP_architecture_Model2.png.png 400w, https://beginnersbook.com/wp-content/uploads/2017/01/JSP_architecture_Model2.png-300x188.png 300w" sizes="(max-width: 400px) 100vw, 400px" /></p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../../../2017/06/superclass-javax-servlet-http-httpservlet-was-not-found-eclipse-ide/index.html" rel="bookmark" title="Link to Solution &#8211; The superclass “javax.servlet.http.HttpServlet” was not found on the Java Build Path">Solution &#8211; The superclass “javax.servlet.http.HttpServlet” was not found on the Java Build Path</a></li><li><a href="../../11/jsp-usebean-setproperty-getproperty-action-tags/index.html" rel="bookmark" title="Link to jsp:useBean, jsp:setProperty and jsp:getProperty Action Tags">jsp:useBean, jsp:setProperty and jsp:getProperty Action Tags</a></li><li><a href="../../11/jsp-implicit-object-exception-with-examples/index.html" rel="bookmark" title="Link to Exception Implicit Object in JSP with examples">Exception Implicit Object in JSP with examples</a></li><li><a href="../../../2017/06/jsp-in-eclipse-ide-apache-tomcat-server/index.html" rel="bookmark" title="Link to How to run JSP in Eclipse IDE using Apache Tomcat Server">How to run JSP in Eclipse IDE using Apache Tomcat Server</a></li><li><a href="../../11/jsp-exception-handling/index.html" rel="bookmark" title="Link to Exception handling in JSP">Exception handling in JSP</a></li><li><a href="../../12/jsp-include-with-parameter-example/index.html" rel="bookmark" title="Link to JSP include action with parameter example">JSP include action with parameter example</a></li></ol></div><footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-8531">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/0a0f5524f8710b3d5ff176ec228b3537?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/0a0f5524f8710b3d5ff176ec228b3537?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">zoyeb</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-10-15T03:31:15+00:00" itemprop="datePublished"><a href="index.html#comment-8531" class="comment-time-link" itemprop="url">October 15, 2014 at 3:31 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>thanks I find your website better than my book, its easy to learn and understand . Each point is clear, great work admin. I have following three questions with respect to JSP. Could you please provide me the answers?<br />
+1) Can we implement an interface in a JSP?<br />
+2) Difference between ServletContext and ServletConfig?<br />
+3) How to disable session in JSP?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-8531' onclick='return addComment.moveForm( "comment-8531", "8531", "respond", "2728" )' aria-label='Reply to zoyeb'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment byuser comment-author-cpsingh bypostauthor odd alt depth-2" id="comment-16588">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Chaitanya Singh</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-11-16T04:59:43+00:00" itemprop="datePublished"><a href="index.html#comment-16588" class="comment-time-link" itemprop="url">November 16, 2014 at 4:59 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hey Zoyeb,</p>
+<p>Thanks for stopping by. Here are the answers:<br />
+1) No we cannot implement an interface in a JSP page. We are only allowed to extend a class in JSP using extends attribute of page directive < %@ page extends="somePackage.SomeClass" %><br />
+2) The major two differences between ServletContext and ServletConfig are as follows:<br />
+a) ServletConfig gets created every time during creation of a Servlet while ServletContext gets created only once per web application.<br />
+b) ServletConfig is used to access the ServletContext while ServletContext is used to access the server information.<br />
+3) This is how you can disable the session on a JSP page:<br />
+< %@ page session="false" %><br />
+Setting up the session attribute of page directive to false. I have already covered this in the page directive section of this tutorial.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-16588' onclick='return addComment.moveForm( "comment-16588", "16588", "respond", "2728" )' aria-label='Reply to Chaitanya Singh'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment even thread-odd thread-alt depth-1" id="comment-31880">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/f4f4509f17b1364df11a276a96d78613?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/f4f4509f17b1364df11a276a96d78613?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Abhinav</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-08-06T18:45:39+00:00" itemprop="datePublished"><a href="index.html#comment-31880" class="comment-time-link" itemprop="url">August 6, 2015 at 6:45 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi Chaitanya,<br />
+I am confused after watching request handling architecture here . As per my understanding request from browser first handled by jsp container which converted jsp into servlet and then compiled servlet class executed and send back response to client through web container. So jsp must be on second step of architecture. Please clarify soon.</p>
+<p>Thanks<br />
+Abhinav</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-31880' onclick='return addComment.moveForm( "comment-31880", "31880", "respond", "2728" )' aria-label='Reply to Abhinav'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-even depth-1" id="comment-40051">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/42deffa336fd32345728169d32e6ab8e?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/42deffa336fd32345728169d32e6ab8e?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Abhinav</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-10-26T08:48:24+00:00" itemprop="datePublished"><a href="index.html#comment-40051" class="comment-time-link" itemprop="url">October 26, 2015 at 8:48 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hello Abhinav the use of bean classes is only to set and get the values by using setter and getter methods&#8230; We can use this terminology in every Java technology</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-40051' onclick='return addComment.moveForm( "comment-40051", "40051", "respond", "2728" )' aria-label='Reply to Abhinav'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='2728' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="e572f30c6d" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="44"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-12" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">JSP Tutorial</h4>
+			<div class="textwidget"><ul>
+<li><a href="index.html">Basics of JSP</a></li>
+<li><a href="../jsp-tutorial-life-cycle/index.html">Life cycle of JSP</a></li>
+<li><a href="../../../2017/06/jsp-in-eclipse-ide-apache-tomcat-server/index.html">JSP in Eclipse IDE</a></li>
+<li><a href="../../11/jsp-declaration-tag/index.html">Declaration tag</a></li>
+<li><a href="../../11/jsp-expression-tag/index.html">Expression tag</a></li>
+<li><a href="../jsp-tutorial-scriptlets/index.html">Scriptlets</a></li>
+<li><a href="../jsp-tutorial-directives/index.html">Directives</a></li>
+<li><a href="../../11/jsp-include-directive/index.html">Include Directive</a></li>
+<li><a href="../../12/jsp-include-directive-with-parameters-example/index.html">Param Directive</a></li>
+<li><a href="../../11/jsp-exception-handling/index.html">Exception handling</a></li>
+<li><a href="../../06/jsp-tutorial-actions/index.html">Action tags</a></li>
+<li><a href="../../11/jsp-include-action-tag/index.html">Include action </a></li>
+<li><a href="../../11/jsp-forward-action-tag/index.html">Forward action</a></li>
+<li><a href="../../11/jsp-usebean-setproperty-getproperty-action-tags/index.html">useBean, setProperty & getProperty</a></li>
+<li><a href="../../11/jsp-implicit-objects/index.html">Implicit Objects</a></li>
+<li><a href="../../11/jsp-implicit-object-session-with-examples/index.html">Session implicit object</a></li>
+<li><a href="../../12/how-to-validate-and-invalidate-session-in-jsp/index.html">Validate session</a></li>
+<li><a href="../../11/jsp-implicit-object-request-with-examples/index.html">Request implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-response-with-examples/index.html">Response implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-out-with-examples/index.html">Out implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-application-with-examples/index.html">Application implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-config-with-examples/index.html">Config implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-pagecontext-with-examples/index.html">pageContext implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-exception-with-examples/index.html">Exception implicit object</a></li>
+<li><a href="../../11/jsp-expression-language-el/index.html">Expression language</a></li>
+<li><a href="../../../2014/01/jsp-custom-tags-with-example-jsp-tutorial/index.html">Custom Tags</a></li>
+<li><a href="../../../2014/01/how-to-access-body-of-custom-tags-in-jsp-tutorial/index.html">Custom tag example</a></li>
+<li><a href="../../../2015/03/jsp-interview-questions-and-answers/index.html">JSP Interview Q</a></li>
+</ul></div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/05/jsp-tutorial-introduction/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:01:18 GMT -->
+</html>

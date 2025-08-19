@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/12/fncontains-jstl-function/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:03:55 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>fn:contains() - JSTL Function</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="fn:contains() function checks whether the given string is present in the input as sub-string. It does a case sensitive check, which means it considers the case while checking for the sub-string. Syntax: boolean fn:contains(String inputstring, String checkstring) The return type of this function is boolean. It returns"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="fn:contains() - JSTL Function" />
+<meta property="og:description" content="fn:contains() function checks whether the given string is present in the input as sub-string. It does a case sensitive check, which means it considers the case while checking for the sub-string. Syntax: boolean fn:contains(String inputstring, String checkstring) The return type of this function is boolean. It returns" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:section" content="JSTL" />
+<meta property="article:published_time" content="2013-12-01T09:39:11+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/12/fn-contains-example.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/12/fn-contains-example.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="fn:contains() function checks whether the given string is present in the input as sub-string. It does a case sensitive check, which means it considers the case while checking for the sub-string. Syntax: boolean fn:contains(String inputstring, String checkstring) The return type of this function is boolean. It returns" />
+<meta name="twitter:title" content="fn:contains() - JSTL Function" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2013/12/fn-contains-example.png" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; fn:contains() &#8211; JSTL Function Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexfc82.html?p=4184' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed0afe.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F12%2Ffncontains-jstl-function%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed3715?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F12%2Ffncontains-jstl-function%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-4184 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-4184 post type-post status-publish format-standard has-post-thumbnail category-jstl entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">fn:contains() &#8211; JSTL Function</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/jsp-tutorial/jstl/index.html" rel="category tag">JSTL</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p><strong>fn:contains() function</strong> checks whether the given string is present in the input as sub-string. It does a case sensitive check, which means it considers the case while checking for the sub-string.</p>
+<h4>Syntax:</h4>
+<pre>boolean fn:contains(String inputstring, String checkstring)</pre>
+<p>The return type of this function is boolean. It returns true when the <strong>checkstring</strong> is present in <strong>inputstring</strong> else it returns false. It has two string arguments &#8211; first one has input string and second argument has the string which needs to be checked in input string.</p>
+<h4>Example of fn:contains()</h4>
+<p>In this example we are checking whether the new password contains old password as a sub-string, if it does then we are displaying a message to the user.</p>
+<pre>&lt;%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %&gt;
+&lt;%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;fn:contains example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;c:set var="oldPassword" value="HelloPass"/&gt;
+&lt;c:set var="newPassword" value="HelloPassNew" /&gt;
+&lt;c:if test="${fn:contains(newPassword, oldPassword)}"&gt;
+ &lt;c:out value="New Password should not contain old password as substring"/&gt;
+&lt;/c:if&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+<p><strong>Output:</strong></p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p><img class="aligncenter size-full wp-image-4186" alt="fn-contains-example" src="../../../wp-content/uploads/2013/12/fn-contains-example.png" width="478" height="163" srcset="https://beginnersbook.com/wp-content/uploads/2013/12/fn-contains-example.png 478w, https://beginnersbook.com/wp-content/uploads/2013/12/fn-contains-example-300x102.png 300w" sizes="(max-width: 478px) 100vw, 478px" /></p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../fn-endswith-jstl-function/index.html" rel="bookmark" title="Link to fn:endsWith() &#8211; JSTL Function">fn:endsWith() &#8211; JSTL Function</a></li><li><a href="../../11/jstl-curl-core-tag/index.html" rel="bookmark" title="Link to JSTL &lt;c:url&gt; Core Tag">JSTL &lt;c:url&gt; Core Tag</a></li><li><a href="../../11/jstl-cforeach-and-cfortokens-core-tags/index.html" rel="bookmark" title="Link to JSTL &lt;c:forEach&gt; and &lt;c:forTokens&gt; Core Tags">JSTL &lt;c:forEach&gt; and &lt;c:forTokens&gt; Core Tags</a></li><li><a href="../fn-touppercase-jstl-function/index.html" rel="bookmark" title="Link to fn:toUpperCase() &#8211; JSTL Function">fn:toUpperCase() &#8211; JSTL Function</a></li><li><a href="../fn-length-jstl-function/index.html" rel="bookmark" title="Link to fn:length() &#8211; JSTL Function">fn:length() &#8211; JSTL Function</a></li><li><a href="../../11/jstl-cset-core-tag/index.html" rel="bookmark" title="Link to JSTL &lt;c:set&gt; Core Tag">JSTL &lt;c:set&gt; Core Tag</a></li></ol></div><footer class="entry-footer"></footer></article>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='4184' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="b5f4b405c1" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="218"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-13" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">JSTL Core Tags</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../11/jstl-cout-core-tag/index.html" >c:out</a></li>
+<li><a href="../../11/jstl-cset-core-tag/index.html" >c:set</a></li>
+<li><a href="../../11/jstl-cremove-core-tag/index.html" >c:remove</a></li>
+<li><a href="../../11/jstl-cif-core-tag/index.html" >c:if</a></li>
+<li><a href="../../11/jstl-cchoose-cwhen-cotherwise-core-tags/index.html" >c:choose</a></li>
+<li><a href="../../11/jstl-cchoose-cwhen-cotherwise-core-tags/index.html" >c:when</a></li>
+<li><a href="../../11/jstl-cchoose-cwhen-cotherwise-core-tags/index.html" >c:otherwise</a></li>
+<li><a href="../../11/jstl-ccatch-core-tag/index.html">c:catch</a></li>
+<li><a href="../../11/jstl-cimport-core-tag/index.html" >c:import</a></li>
+<li><a href="../../11/jstl-cforeach-and-cfortokens-core-tags/index.html" >c:forEach</a></li>
+<li><a href="../../11/jstl-cforeach-and-cfortokens-core-tags/index.html">c:forTokens</a></li>
+<li><a href="../../11/jstl-cparam-core-tag/index.html" >c:param</a></li>
+<li><a href="../../11/jstl-curl-core-tag/index.html" >c:url</a></li>
+<li><a href="../../11/jstl-credirect-core-tag/index.html">c:redirect</a></li>
+</ul>
+<div class="headingbig">JSTL Functions</div>
+<ul>
+<li><a href="index.html">fn:contains()</a></li>
+<li><a href="../fn-containsignorecase-jstl-function/index.html" >fn:containsIgnoreCase()</a></li>
+<li><a href="../fn-indexof-jstl-function/index.html">fn:indexOf()</a></li>
+<li><a href="../fn-escapexml-jstl-function/index.html" >fn:escapeXML()</a></li>
+<li><a href="../fn-join-and-fn-split-jstl-functions/index.html">fn:join() & fn:split()</a></li>
+<li><a href="../fn-length-jstl-function/index.html" >fn:length()</a></li>
+<li><a href="../fn-trim-and-fn-startswith-jstl-functions/index.html">fn:startsWith()</a></li>
+<li><a href="../fn-endswith-jstl-function/index.html" >fn:endsWith()</a></li>
+<li><a href="../jstl-substring-substringafter-substringbefore-functions/index.html" >fn:substring()</a></li>
+<li><a href="../jstl-substring-substringafter-substringbefore-functions/index.html">fn:substringAfter()</a></li>
+<li><a href="../jstl-substring-substringafter-substringbefore-functions/index.html" >fn:substringBefore()</a></li>
+<li><a href="../fn-trim-and-fn-startswith-jstl-functions/index.html">fn:trim()</a></li>
+<li><a href="../fn-touppercase-jstl-function/index.html">fn:toUpperCase()</a></li>
+<li><a href="../fn-tolowercase-jstl-function/index.html" >fn:toLowerCase()</a></li>
+<li><a href="../fn-replace-jstl-function/index.html">fn:replace()</a></li>
+</ul></div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/12/fncontains-jstl-function/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:03:59 GMT -->
+</html>

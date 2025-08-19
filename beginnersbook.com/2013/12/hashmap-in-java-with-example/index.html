@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/12/hashmap-in-java-with-example/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 10:46:28 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HashMap in Java with Example</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="HashMap is a Map based collection class that is used for storing Key &amp; value pairs, it is denoted as HashMap&lt;Key, Value&gt; or HashMap&lt;K, V&gt;. This class makes no guarantees as to the order of the map. It is similar to the Hashtable class except that it is unsynchronized and permits nulls(null values and"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="HashMap in Java with Example" />
+<meta property="og:description" content="HashMap is a Map based collection class that is used for storing Key &amp; value pairs, it is denoted as HashMap&lt;Key, Value&gt; or HashMap&lt;K, V&gt;. This class makes no guarantees as to the order of the map. It is similar to the Hashtable class except that it is unsynchronized and permits nulls(null values and" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="HashMap" />
+<meta property="article:section" content="Java Collections" />
+<meta property="article:published_time" content="2013-12-08T12:06:33+00:00" />
+<meta property="article:modified_time" content="2017-08-08T10:01:50+00:00" />
+<meta property="og:updated_time" content="2017-08-08T10:01:50+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="HashMap is a Map based collection class that is used for storing Key &amp; value pairs, it is denoted as HashMap&lt;Key, Value&gt; or HashMap&lt;K, V&gt;. This class makes no guarantees as to the order of the map. It is similar to the Hashtable class except that it is unsynchronized and permits nulls(null values and" />
+<meta name="twitter:title" content="HashMap in Java with Example" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; HashMap in Java with Example Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../index78d4.html?p=4344' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embedf945.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F12%2Fhashmap-in-java-with-example%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed90e6?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F12%2Fhashmap-in-java-with-example%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-4344 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-4344 post type-post status-publish format-standard category-java-collections tag-hashmap entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">HashMap in Java with Example</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/java-collections/index.html" rel="category tag">Java Collections</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>HashMap is a Map based collection class that is used for storing Key &amp; value pairs, it is denoted as HashMap&lt;Key, Value&gt; or HashMap&lt;K, V&gt;. This class makes no guarantees as to the order of the map. It is similar to the Hashtable class except that it is unsynchronized and permits nulls(null values and null key).</p>
+<p>It is not an ordered collection which means it does not return the keys and values in the same order in which they have been inserted into the HashMap. It does not sort the stored keys and Values. You must need to import <code>java.util.HashMap</code> or its super class in order to use the HashMap class and methods.</p>
+<h2>HashMap Example in Java:</h2>
+<p>In this example we have demonstrated almost all the important methods of HashMap class.</p>
+<pre>import java.util.HashMap;
+import java.util.Map;
+import java.util.Iterator;
+import java.util.Set;
+public class Details {
+
+   public static void main(String args[]) {
+
+      /* This is how to declare HashMap */
+      HashMap&lt;Integer, String&gt; hmap = new HashMap&lt;Integer, String&gt;();
+
+      /*Adding elements to HashMap*/
+      hmap.put(12, "Chaitanya");
+      hmap.put(2, "Rahul");
+      hmap.put(7, "Singh");
+      hmap.put(49, "Ajeet");
+      hmap.put(3, "Anuj");
+
+      /* Display content using Iterator*/
+      Set set = hmap.entrySet();
+      Iterator iterator = set.iterator();
+      while(iterator.hasNext()) {
+         Map.Entry mentry = (Map.Entry)iterator.next();
+         System.out.print("key is: "+ mentry.getKey() + " &amp; Value is: ");
+         System.out.println(mentry.getValue());
+      }
+
+      /* Get values based on key*/
+      String var= hmap.get(2);
+      System.out.println("Value at index 2 is: "+var);
+
+      /* Remove values based on key*/
+      hmap.remove(3);
+      System.out.println("Map key and values after removal:");
+      Set set2 = hmap.entrySet();
+      Iterator iterator2 = set2.iterator();
+      while(iterator2.hasNext()) {
+          Map.Entry mentry2 = (Map.Entry)iterator2.next();
+          System.out.print("Key is: "+mentry2.getKey() + " &amp; Value is: ");
+          System.out.println(mentry2.getValue());
+       }
+
+   }
+}</pre>
+<p>Output:</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<pre>key is: 49 &amp; Value is: Ajeet
+key is: 2 &amp; Value is: Rahul
+key is: 3 &amp; Value is: Anuj
+key is: 7 &amp; Value is: Singh
+key is: 12 &amp; Value is: Chaitanya
+Value at index 2 is: Rahul
+Map key and values after removal:
+Key is: 49 &amp; Value is: Ajeet
+Key is: 2 &amp; Value is: Rahul
+Key is: 7 &amp; Value is: Singh
+Key is: 12 &amp; Value is: Chaitanya</pre>
+<h2>HashMap Class Methods</h2>
+<p>Here is the list of methods available in HashMap class. I have also covered examples using these methods at the end of this post.</p>
+<ol>
+<li><strong>void clear()</strong>: It removes all the key and value pairs from the specified Map.</li>
+<li><strong>Object clone()</strong>: It returns a copy of all the mappings of a map and used for cloning them into another map.</li>
+<li><strong>boolean containsKey(Object key)</strong>: It is a boolean function which returns true or false based on whether the specified key is found in the map.</li>
+<li><strong>boolean containsValue(Object Value)</strong>: Similar to containsKey() method, however it looks for the specified value instead of key.</li>
+<li><strong>Value get(Object key)</strong>: It returns the value for the specified key.</li>
+<li><strong>boolean isEmpty()</strong>: It checks whether the map is empty. If there are no key-value mapping present in the map then this function returns true else false.</li>
+<li><strong>Set keySet()</strong>: It returns the Set of the keys fetched from the map.</li>
+<li><strong>value put(Key k, Value v)</strong>: Inserts key value mapping into the map. Used in the above example.</li>
+<li><strong>int size()</strong>: Returns the size of the map &#8211; Number of key-value mappings.</li>
+<li><strong>Collection values()</strong>: It returns a collection of values of map.</li>
+<li><strong>Value remove(Object key)</strong>: It removes the key-value pair for the specified key. Used in the above example.</li>
+<li><strong>void putAll(Map m)</strong>: Copies all the elements of a map to the another specified map.</li>
+</ol>
+<h2>HashMap Tutorials</h2>
+<p>Here is the list of tutorials published on HashMap class. Happy Learning:)</p>
+<h4>HashMap Basics</h4>
+<ol>
+<li><a href="../how-to-loop-hashmap-in-java/index.html">How to iterate HashMap</a></li>
+<li><a href="../how-to-sort-hashmap-in-java-by-keys-and-values/index.html">Sort HashMap by Keys and values</a></li>
+<li><a href="../../../2014/07/java-get-size-of-hashmap-example/index.html">Get Size of HashMap</a></li>
+<li><a href="../../../2014/07/java-remove-mapping-from-hashmap-example/index.html">Remove Key-value mapping from HashMap</a></li>
+<li><a href="../../../2014/07/java-remove-all-mappings-from-hashmap-example/index.html">Remove all mapping from HashMap</a></li>
+<li><a href="../../../2014/08/how-to-check-if-a-hashmap-is-empty-or-not/index.html">How to check if HashMap is empty or not?</a></li>
+</ol>
+<h4>Get/Search</h4>
+<ol>
+<li><a href="../../../2014/07/java-check-if-a-particular-key-exists-in-hashmap-example/index.html">Check if particular key exists in HashMap</a></li>
+<li><a href="../../../2014/07/java-check-if-a-particular-value-exists-in-hashmap-example/index.html">Check if particular value exists in HashMap</a></li>
+</ol>
+<h4>Serialize/Synchronize</h4>
+<ol>
+<li><a href="../how-to-serialize-hashmap-in-java/index.html">Serialize HashMap</a></li>
+<li><a title="How to synchronize HashMap in Java with example" href="../how-to-synchronize-hashmap-in-java-with-example/index.html">Synchronize HashMap</a></li>
+</ol>
+<h4>Differences</h4>
+<ol>
+<li><a title="Difference between ArrayList and HashMap in Java" href="../difference-between-arraylist-and-hashmap-in-java/index.html">HashMap vs ArrayList</a></li>
+<li><a title="Difference between HashMap and Hashtable" href="../../../2014/06/difference-between-hashmap-and-hashtable/index.html">HashMap vs Hashtable</a></li>
+<li><a href="../../../2014/08/hashset-vs-hashmap-java/index.html">HashSet vs HashMap</a></li>
+</ol>
+<h4>Other Tutorials</h4>
+<ol>
+<li><a href="../../../2014/07/java-hashmap-iterator-example/index.html">HashMap Iterator example</a></li>
+<li><a href="../../../2014/08/how-to-copy-one-hashmap-content-to-another-hashmap/index.html">Copy one HashMap to another</a></li>
+<li><a href="../../../2014/08/hashmap-get-value-from-key-example/index.html">Get value from HashMap using Key</a></li>
+<li><a href="../../../2014/08/java-get-set-view-of-keys-from-hashmap/index.html">Get Set view of keys from HashMap</a></li>
+<li><a href="../../../2014/08/clone-a-hashmap-in-java/index.html">Clone a HashMap</a></li>
+</ol>
+<h4>Reference:</h4>
+<p><a href="http://docs.oracle.com/javase/7/docs/api/java/util/HashMap.html" target="_blank" rel="noopener">HashMap Documentation</a></p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-2415">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/600de8fa49d028ddbeba19ba6534fb60?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/600de8fa49d028ddbeba19ba6534fb60?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Raju</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-03-31T16:27:43+00:00" itemprop="datePublished"><a href="index.html#comment-2415" class="comment-time-link" itemprop="url">March 31, 2014 at 4:27 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Mind Blowing&#8230;&#8230;</p>
+<p>Do something so that your website can have more views&#8230;&#8230;&#8230;this is very much useful for beginners&#8230;&#8230;&#8230;&#8230;&#8230;&#8230;.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-2415' onclick='return addComment.moveForm( "comment-2415", "2415", "respond", "4344" )' aria-label='Reply to Raju'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment byuser comment-author-cpsingh bypostauthor odd alt depth-2" id="comment-2613">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Chaitanya Singh</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-04-06T15:33:15+00:00" itemprop="datePublished"><a href="index.html#comment-2613" class="comment-time-link" itemprop="url">April 6, 2014 at 3:33 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Thanks for your kind words Raju :)</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-2613' onclick='return addComment.moveForm( "comment-2613", "2613", "respond", "4344" )' aria-label='Reply to Chaitanya Singh'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment even depth-3" id="comment-5566">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/e04b8b82fbad8dfa1f2d759c799c1671?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/e04b8b82fbad8dfa1f2d759c799c1671?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">piyush shukla</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-07-26T15:44:41+00:00" itemprop="datePublished"><a href="index.html#comment-5566" class="comment-time-link" itemprop="url">July 26, 2014 at 3:44 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>very good explanation&#8230;</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-5566' onclick='return addComment.moveForm( "comment-5566", "5566", "respond", "4344" )' aria-label='Reply to piyush shukla'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-5262">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/9f1f133c8a79fef1ce909abe8eeefd10?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/9f1f133c8a79fef1ce909abe8eeefd10?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">May</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-07-17T14:59:42+00:00" itemprop="datePublished"><a href="index.html#comment-5262" class="comment-time-link" itemprop="url">July 17, 2014 at 2:59 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi Chaitanya,<br />
+This tutorial is really very understandable.<br />
+I have been trying to learn Java from a long time but am not really able to get to undertsand the concepts well enough to use them wherever needed. Can you please suggest me how to learn so I can use the concepts in my day today job.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-5262' onclick='return addComment.moveForm( "comment-5262", "5262", "respond", "4344" )' aria-label='Reply to May'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-39952">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/0037a3c54a75cdf00e0285b5b4646374?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/0037a3c54a75cdf00e0285b5b4646374?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Farhan Ali</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-10-25T18:51:24+00:00" itemprop="datePublished"><a href="index.html#comment-39952" class="comment-time-link" itemprop="url">October 25, 2015 at 6:51 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hello Sir,<br />
+I don&#8217;t understand why have you used set for iterating while it can be easily done with keySet();.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-39952' onclick='return addComment.moveForm( "comment-39952", "39952", "respond", "4344" )' aria-label='Reply to Farhan Ali'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment odd alt depth-2" id="comment-56878">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/434a343cb736333bbecf4476b7d8ba0c?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/434a343cb736333bbecf4476b7d8ba0c?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">sunny</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-06-14T06:12:15+00:00" itemprop="datePublished"><a href="index.html#comment-56878" class="comment-time-link" itemprop="url">June 14, 2016 at 6:12 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>keyset() also return SET.<br />
+but if you use KeySet() &#8211; it will just return all keys in one go but if you want to traverse each key and do some operation you required something else and the same was explained by Chaitanya..</p>
+<p>Hope this help!</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-56878' onclick='return addComment.moveForm( "comment-56878", "56878", "respond", "4344" )' aria-label='Reply to sunny'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment even thread-odd thread-alt depth-1" id="comment-55381">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/d40c5fe96a3a03394c8e1d85ed1d131d?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/d40c5fe96a3a03394c8e1d85ed1d131d?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Line</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-05-18T15:24:29+00:00" itemprop="datePublished"><a href="index.html#comment-55381" class="comment-time-link" itemprop="url">May 18, 2016 at 3:24 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Why do I get NullPointerException?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-55381' onclick='return addComment.moveForm( "comment-55381", "55381", "respond", "4344" )' aria-label='Reply to Line'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment odd alt depth-2" id="comment-63716">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/7904ae483b393ab2381370da20333289?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/7904ae483b393ab2381370da20333289?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Tamil selvan s</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-11-22T04:17:38+00:00" itemprop="datePublished"><a href="index.html#comment-63716" class="comment-time-link" itemprop="url">November 22, 2016 at 4:17 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>There may be no objects available at that area or space in which you are accessing.</p>
+<p>For example we can take an array </p>
+<p>int a[] = new int[5];<br />
+here the available values are a[0],a[1],a[2],a[3],a[4] if u try to fix values for a[5] then you will get nullpointerexception!!!!!!!</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-63716' onclick='return addComment.moveForm( "comment-63716", "63716", "respond", "4344" )' aria-label='Reply to Tamil selvan s'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-70012">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/8620b601b4744924c4b0ddc4090890a8?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/8620b601b4744924c4b0ddc4090890a8?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Andrew</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2017-04-30T17:26:34+00:00" itemprop="datePublished"><a href="index.html#comment-70012" class="comment-time-link" itemprop="url">April 30, 2017 at 5:26 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>I want to know why the order of the output is not the same as we input them. Would you mind email me your reply? Thanks!</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-70012' onclick='return addComment.moveForm( "comment-70012", "70012", "respond", "4344" )' aria-label='Reply to Andrew'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment odd alt depth-2" id="comment-73331">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/a4ee04b4ab77d25cd071dc2afe78d35b?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/a4ee04b4ab77d25cd071dc2afe78d35b?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Max Bradley</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2017-08-17T11:20:45+00:00" itemprop="datePublished"><a href="index.html#comment-73331" class="comment-time-link" itemprop="url">August 17, 2017 at 11:20 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi Andrew,</p>
+<p>I was wondering the same, I think it is just a property of HashMaps that there is no ordering. When you add items to them you are not adding after any existing entries, you are just added to a pool of key-value pairs.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-73331' onclick='return addComment.moveForm( "comment-73331", "73331", "respond", "4344" )' aria-label='Reply to Max Bradley'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='4344' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="258b961664" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="87"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="custom_html-4" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h4 class="widget-title widgettitle">Java Tutorial</h4>
+<div class="textwidget custom-html-widget"><ul>
+<li><a href="../../../java-tutorial-for-beginners-with-examples/index.html">Java Tutorial</a></li>
+<li><a href="../../04/oops-concepts/index.html">OOPs Concepts</a></li>
+</ul>
+<h2 class="widget-title">Java Collections</h2>
+<ul>
+<li><a href="../java-arraylist/index.html">ArrayList</a></li>
+<li><a href="../linkedlist-in-java-with-example/index.html">LinkedList</a></li>
+<li><a href="../difference-between-arraylist-and-linkedlist-in-java/index.html">ArrayList vs LinkedList</a></li>
+<li><a href="../vector-in-java/index.html">Vector</a></li>
+<li><a href="../difference-between-arraylist-and-vector-in-java/index.html">ArrayList vs Vector</a></li>
+<li><a href="index.html">HashMap</a></li>
+<li><a href="../treemap-in-java-with-example/index.html">TreeMap</a></li>
+<li><a href="../linkedhashmap-in-java/index.html">LinkedHashMap</a></li>
+<li><a href="../hashset-class-in-java-with-example/index.html">HashSet</a></li>
+<li><a href="../treeset-class-in-java-with-example/index.html">TreeSet</a></li>
+<li><a href="../linkedhashset-class-in-java-with-example/index.html">LinkedHashSet</a></li>
+<li><a href="../../../2014/07/hashtable-in-java-with-example/index.html">Hashtable</a></li>
+<li><a href="../../../2014/06/difference-between-hashmap-and-hashtable/index.html">HashMap vs Hashtable</a></li>
+<li><a href="../../../2017/08/queue-interface-in-java-collections/index.html">Queue</a></li>
+<li><a href="../../../2017/08/java-collections-priorityqueue-interface/index.html">PriorityQueue</a></li>
+<li><a href="../../../2017/08/java-collections-deque-interface/index.html">Deque & ArrayDeque</a></li>
+<li><a href="../../../2014/06/java-iterator-with-examples/index.html">Iterator</a></li>
+<li><a href="../../../2014/06/listiterator-in-java-with-examples/index.html">ListIterator</a></li>
+<li><a href="../../../2017/08/comparable-interface-in-java-with-example/index.html">Comparable Interface</a></li>
+<li><a href="../../../2017/08/comparator-interface-in-java/index.html">Comparator Interface</a></li>
+<li><a href="../../../2015/03/java-collections-interview-questions-and-answers/index.html">Java Collections Interview Q</a></li>
+</ul>
+<h4 class="widget-title">MORE ...</h4>
+<ul>
+ 	<li><a href="../java-strings/index.html">Java String</a></li>
+ 	<li><a href="../../04/java-exception-handling/index.html">Exception handling</a></li>
+ 	<li><a href="../../03/multithreading-in-java/index.html">Java Multithreading</a></li>
+ 	<li><a href="../../../java-io-tutorial-with-examples/index.html">Java I/O</a></li>
+ 	<li><a href="../../../2014/07/java-serialization/index.html">Java Serialization</a></li>
+	<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regex</a></li>
+	<li><a href="../../../2015/06/java-awt-tutorial/index.html">Java AWT</a></li>
+	<li><a href="../../../2015/07/java-swing-tutorial/index.html">Java Swing</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations</a></li>
+</ul></div></div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/12/hashmap-in-java-with-example/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 10:46:31 GMT -->
+</html>

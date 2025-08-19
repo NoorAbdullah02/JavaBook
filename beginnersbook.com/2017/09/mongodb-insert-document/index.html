@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2017/09/mongodb-insert-document/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:25:06 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MongoDB Insert Document</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="MongoDB Insert Document: In this tutorial we will see how to insert a document into the collection using insert() method. Learn with examples."/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="MongoDB Insert Document" />
+<meta property="og:description" content="MongoDB Insert Document: In this tutorial we will see how to insert a document into the collection using insert() method. Learn with examples." />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:section" content="MongoDB Tutorial" />
+<meta property="article:published_time" content="2017-09-16T09:44:02+00:00" />
+<meta property="article:modified_time" content="2017-09-16T12:06:18+00:00" />
+<meta property="og:updated_time" content="2017-09-16T12:06:18+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/MongoDB_Insert_Document.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/MongoDB_Insert_Document.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/MongoDB_Insert_multiple_Documents.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/MongoDB_Insert_multiple_Documents.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/09/Printing_documents_in_JSON_format.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/09/Printing_documents_in_JSON_format.jpg" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="MongoDB Insert Document: In this tutorial we will see how to insert a document into the collection using insert() method. Learn with examples." />
+<meta name="twitter:title" content="MongoDB Insert Document" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2017/09/MongoDB_Insert_Document.jpg" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; MongoDB Insert Document Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../index68d8.html?p=7414' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed2511.json?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F09%2Fmongodb-insert-document%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed5e04?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F09%2Fmongodb-insert-document%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-7414 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-7414 post type-post status-publish format-standard category-mongodb-tutorial entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">MongoDB Insert Document</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/mongodb-tutorial/index.html" rel="category tag">MongoDB Tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>In this tutorial, we will see how to insert a document into the collection. We will understand this with the help of multiple examples.</p>
+<p><strong>Syntax to insert a document into the collection:</strong></p>
+<pre>db.collection_name.insert()</pre>
+<p>Lets take an example to understand this .</p>
+<h2>MongoDB Insert Document using insert() Example</h2>
+<p>Here we are inserting a document into the collection named &#8220;beginnersbook&#8221;. The field &#8220;course&#8221; in the example below is an array that holds the several key-value pairs.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<pre>db.beginnersbook.insert(  
+   {  
+     name: "Chaitanya",  
+     age: 30,
+     email: "<a href="../../../cdn-cgi/l/email-protection.html" class="__cf_email__" data-cfemail="1776737a7e79577572707e79797265647578787c3974787a">[email&#160;protected]</a>",
+     course: [ { name: "MongoDB", duration: 7 }, { name: "Java", duration: 30 } ]
+   }  
+)</pre>
+<p>You should see a successful write message like this:</p>
+<pre>WriteResult({ "nInserted" : 1 })</pre>
+<blockquote><p>The insert() method creates the collection if it doesn&#8217;t exist but if the collection is present then it inserts the document into it</p></blockquote>
+<p><img class="aligncenter size-full wp-image-7415" src="../../../wp-content/uploads/2017/09/MongoDB_Insert_Document.jpg" alt="MongoDB Insert Document" width="537" height="253" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/MongoDB_Insert_Document.jpg 537w, https://beginnersbook.com/wp-content/uploads/2017/09/MongoDB_Insert_Document-300x141.jpg 300w" sizes="(max-width: 537px) 100vw, 537px" /></p>
+<p><strong>Verification:</strong><br />
+You can also verify whether the document is successfully inserted by typing following command:</p>
+<pre>db.collection_name.find()</pre>
+<p>In the above example, we inserted the document in the collection named &#8220;beginnersbook&#8221; so the command should be:</p>
+<pre>&gt; db.beginnersbook.find()
+{ "_id" : ObjectId("59bce797668dcce02aaa6fec"), "name" : "Chaitanya", "age" : 30, 
+"email" : "<a href="../../../cdn-cgi/l/email-protection.html" class="__cf_email__" data-cfemail="fe9f9a939790be9c9b999790909b8c8d9c919195d09d9193">[email&#160;protected]</a>", "course" : [ { "name" : "MongoDB", 
+"duration" : 7 }, { "name" : "Java", "duration" : 30 } ] }</pre>
+<h2>MongoDB Example: Insert Multiple Documents in collection</h2>
+<p>To insert multiple documents in collection, we define an array of documents and later we use the insert() method on the array variable as shown in the example below. Here we are inserting three documents in the collection named &#8220;students&#8221;. This command will insert the data in &#8220;students&#8221; collection, if the collection is not present then it will create the collection and insert these documents.</p>
+<pre>var beginners =
+ [
+    {
+	"StudentId" : 1001,
+	"StudentName" : "Steve",
+        "age": 30
+    },
+    {
+	"StudentId" : 1002,
+	"StudentName" : "Negan",
+        "age": 42
+    },
+    {
+	"StudentId" : 3333,
+	"StudentName" : "Rick",
+        "age": 35
+    },
+];
+db.students.insert(beginners);</pre>
+<p>You would see this output:</p>
+<pre>BulkWriteResult({
+        "writeErrors" : [ ],
+        "writeConcernErrors" : [ ],
+        "nInserted" : 3,
+        "nUpserted" : 0,
+        "nMatched" : 0,
+        "nModified" : 0,
+        "nRemoved" : 0,
+        "upserted" : [ ]
+})</pre>
+<p>As you can see that it shows number 3 in front of <strong>nInserted</strong>. this means that the 3 documents have been inserted by this command.<br />
+<img class="aligncenter size-full wp-image-7416" src="../../../wp-content/uploads/2017/09/MongoDB_Insert_multiple_Documents.jpg" alt="MongoDB Insert multiple Documents" width="537" height="524" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/MongoDB_Insert_multiple_Documents.jpg 537w, https://beginnersbook.com/wp-content/uploads/2017/09/MongoDB_Insert_multiple_Documents-300x293.jpg 300w" sizes="(max-width: 537px) 100vw, 537px" /></p>
+<p>To verify that the documents are there in collection. Run this command:</p>
+<pre>db.students.find()</pre>
+<blockquote><p><strong>Do you know?</strong> You can print the output data in a JSON format so that you can read it easily. To print the data in JSON format run the command <strong>db.collection_name.find().forEach(printjson)</strong></p></blockquote>
+<p>So in our case the command would be this:</p>
+<pre>db.students.find().forEach(printjson)</pre>
+<p>In the screenshot below, you can see the difference. First we have printed the documents using normal find() method and then we printed the documents of same collection using JSON format. The documents in JSON format are neat and easy to read.<br />
+<img class="aligncenter size-full wp-image-7418" src="../../../wp-content/uploads/2017/09/Printing_documents_in_JSON_format.jpg" alt="Printing documents in JSON format" width="537" height="481" srcset="https://beginnersbook.com/wp-content/uploads/2017/09/Printing_documents_in_JSON_format.jpg 537w, https://beginnersbook.com/wp-content/uploads/2017/09/Printing_documents_in_JSON_format-300x269.jpg 300w" sizes="(max-width: 537px) 100vw, 537px" /><br />
+We can also insert multiple documents using the New Bulk API introduced in MongoDB 2.6. We will learn that in the Bulk API tutorial.</p>
+<div class="bb-nav"><a class="pretut" href="../mongodb-drop-collection/index.html">❮ Previous</a><a class="nexttut" href="../mongodb-query-document-using-find-method/index.html">Next ❯</a></div>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script data-cfasync="false" src="../../../cdn-cgi/scripts/f2bf09f8/cloudflare-static/email-decode.min.js"></script><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<footer class="entry-footer"></footer></article>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='7414' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="9f4fbed863" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="182"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="custom_html-20" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h4 class="widget-title widgettitle">MongoDB Tutorial</h4>
+<div class="textwidget custom-html-widget"><ul>
+<li><a href="../mongodb-tutorial/index.html">MongoDB Tutorial</a></li>
+<li><a href="../introduction-to-nosql/index.html">NoSQL Introduction</a></li>
+<li><a href="../introduction-to-mongodb/index.html">Introduction to MongoDB</a></li>
+<li><a href="../mapping-relational-databases-to-mongodb/index.html">Mapping Relational Database to MongoDB</a></li>
+<li><a href="../how-to-install-and-configure-mongodb-for-windows/index.html">Install MongoDB</a></li>
+<li><a href="../mongodb-create-database/index.html">Create Database</a></li>
+<li><a href="../mongodb-drop-database/index.html">Drop Database</a></li>
+<li><a href="../mongodb-create-collection/index.html">Create Collection</a></li>
+<li><a href="../mongodb-drop-collection/index.html">Drop Collection</a></li>
+<li><a href="index.html">Insert Document</a></li>
+<li><a href="../mongodb-query-document-using-find-method/index.html">Query Document</a></li>
+<li><a href="../mongodb-update-document/index.html">Update Document</a></li>
+<li><a href="../mongodb-delete-document/index.html">Delete Document</a></li>
+<li><a href="../mongodb-projection/index.html">MongoDB Projection</a></li>
+<li><a href="../mongodb-limit-and-skip-method/index.html">MongoDB limit() and skip()</a></li>
+<li><a href="../mongodb-sort-method/index.html">MongoDB sorting</a></li>
+<li><a href="../mongodb-indexing-tutorial-with-example/index.html">MongoDB Indexing</a></li>
+</ul></div></div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2017/09/mongodb-insert-document/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:25:14 GMT -->
+</html>

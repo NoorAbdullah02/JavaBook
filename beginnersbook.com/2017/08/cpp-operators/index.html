@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2017/08/cpp-operators/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:16:02 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Operators in C++</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Operator represents an action. For example + is an operator that represents addition. An operator works on two or more operands and produce an output. For example 3+4+5 here + operator works on three operands and produce 12 as output. Types of Operators in C++ 1) Basic Arithmetic Operators 2) Assignment Operators 3)"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Operators in C++" />
+<meta property="og:description" content="Operator represents an action. For example + is an operator that represents addition. An operator works on two or more operands and produce an output. For example 3+4+5 here + operator works on three operands and produce 12 as output. Types of Operators in C++ 1) Basic Arithmetic Operators 2) Assignment Operators 3)" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:section" content="Learn C++" />
+<meta property="article:published_time" content="2017-08-22T03:55:07+00:00" />
+<meta property="article:modified_time" content="2017-09-11T16:42:04+00:00" />
+<meta property="og:updated_time" content="2017-09-11T16:42:04+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/08/Cpp_operator_types.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/08/Cpp_operator_types.jpg" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Operator represents an action. For example + is an operator that represents addition. An operator works on two or more operands and produce an output. For example 3+4+5 here + operator works on three operands and produce 12 as output. Types of Operators in C++ 1) Basic Arithmetic Operators 2) Assignment Operators 3)" />
+<meta name="twitter:title" content="Operators in C++" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2017/08/Cpp_operator_types.jpg" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Operators in C++ Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../index9a57.html?p=6693' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed74a3.json?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F08%2Fcpp-operators%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed95e2?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F08%2Fcpp-operators%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-6693 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-6693 post type-post status-publish format-standard category-learn-c entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">Operators in C++</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/learn-c/index.html" rel="category tag">Learn C++</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>Operator represents an action. For example + is an operator that represents addition. An operator works on two or more operands and produce an output. For example 3+4+5 here + operator works on three operands and produce 12 as output.</p>
+<h2>Types of Operators in C++</h2>
+<p><img class="aligncenter size-full wp-image-6659" src="../../../wp-content/uploads/2017/08/Cpp_operator_types.jpg" alt="C++ Operator Types" width="650" height="250" srcset="https://beginnersbook.com/wp-content/uploads/2017/08/Cpp_operator_types.jpg 650w, https://beginnersbook.com/wp-content/uploads/2017/08/Cpp_operator_types-300x115.jpg 300w" sizes="(max-width: 650px) 100vw, 650px" /></p>
+<p>1) Basic Arithmetic Operators<br />
+2) Assignment Operators<br />
+3) Auto-increment and Auto-decrement Operators<br />
+4) Logical Operators<br />
+5) Comparison (relational) operators<br />
+6) Bitwise Operators<br />
+7) Ternary Operator</p>
+<h2>1) Basic Arithmetic Operators</h2>
+<p>Basic arithmetic operators are: +, -, *, /, %<br />
+<strong>+</strong> is for addition.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p><strong>–</strong> is for subtraction.</p>
+<p><strong>*</strong> is for multiplication.</p>
+<p><strong>/</strong> is for division.</p>
+<p><strong>%</strong> is for modulo.<br />
+<strong>Note</strong>: Modulo operator returns remainder, for example 20 % 5 would return 0</p>
+<h3>Example of Arithmetic Operators</h3>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+  int num1 = 240;
+  int num2 = 40;
+  cout&lt;&lt;"num1 + num2: "&lt;&lt;(num1 + num2)&lt;&lt;endl;
+  cout&lt;&lt;"num1 - num2: "&lt;&lt;(num1 - num2)&lt;&lt;endl;
+  cout&lt;&lt;"num1 * num2: "&lt;&lt;(num1 * num2)&lt;&lt;endl;
+  cout&lt;&lt;"num1 / num2: "&lt;&lt;(num1 / num2)&lt;&lt;endl;
+  cout&lt;&lt;"num1 % num2: "&lt;&lt;(num1 % num2)&lt;&lt;endl;
+  return 0;
+}</pre>
+<p><strong>Output:</strong></p>
+<pre>num1 + num2: 280
+num1 - num2: 200
+num1 * num2: 9600
+num1 / num2: 6
+num1 % num2: 0</pre>
+<h2>2) Assignment Operators</h2>
+<p>Assignments operators in C++ are: =, +=, -=, *=, /=, %=</p>
+<p><strong>num2 = num1</strong> would assign value of variable num1 to the variable.</p>
+<p><strong>num2+=num1</strong> is equal to num2 = num2+num1</p>
+<p><strong>num2-=num1</strong> is equal to num2 = num2-num1</p>
+<p><strong>num2*=num1</strong> is equal to num2 = num2*num1</p>
+<p><strong>num2/=num1</strong> is equal to num2 = num2/num1</p>
+<p><strong>num2%=num1</strong> is equal to num2 = num2%num1</p>
+<h3>Example of Assignment Operators</h3>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+ int num1 = 240;
+ int num2 = 40;
+ num2 = num1;
+ cout&lt;&lt;"= Output: "&lt;&lt;num2&lt;&lt;endl;
+ num2 += num1;
+ cout&lt;&lt;"+= Output: "&lt;&lt;num2&lt;&lt;endl;
+ num2 -= num1;
+ cout&lt;&lt;"-= Output: "&lt;&lt;num2&lt;&lt;endl;
+ num2 *= num1;      
+ cout&lt;&lt;"*= Output: "&lt;&lt;num2&lt;&lt;endl;
+ num2 /= num1;      
+ cout&lt;&lt;"/= Output: "&lt;&lt;num2&lt;&lt;endl;
+ num2 %= num1;      
+ cout&lt;&lt;"%= Output: "&lt;&lt;num2&lt;&lt;endl;
+ return 0;
+}</pre>
+<p><strong>Output:</strong></p>
+<pre>= Output: 240
++= Output: 480
+-= Output: 240
+*= Output: 57600
+/= Output: 240
+%= Output: 0
+</pre>
+<h2>3) Auto-increment and Auto-decrement Operators</h2>
+<p>++ and —<br />
+num++ is equivalent to num=num+1;</p>
+<p>num–- is equivalent to num=num-1;</p>
+<h3>Example of Auto-increment and Auto-decrement Operators</h3>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+  int num1 = 240;
+  int num2 = 40;
+  num1++; num2--;
+  cout&lt;&lt;"num1++ is: "&lt;&lt;num1&lt;&lt;endl;
+  cout&lt;&lt;"num2-- is: "&lt;&lt;num2;
+  return 0;
+}</pre>
+<p><strong>Output:</strong></p>
+<pre>num1++ is: 241
+num2-- is: 39
+</pre>
+<h2>4) Logical Operators</h2>
+<p>Logical Operators are used with binary variables. They are mainly used in conditional statements and loops for evaluating a condition.</p>
+<p>Logical operators in C++ are: &amp;&amp;, ||, !</p>
+<p>Let’s say we have two boolean variables b1 and b2.</p>
+<p><strong>b1&amp;&amp;b2</strong> will return true if both b1 and b2 are true else it would return false.</p>
+<p><strong>b1||b2</strong> will return false if both b1 and b2 are false else it would return true.</p>
+<p><strong>!b1</strong> would return the opposite of b1, that means it would be true if b1 is false and it would return false if b1 is true.</p>
+<h3>Example of Logical Operators</h3>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+   bool b1 = true;
+   bool b2 = false;
+   cout&lt;&lt;"b1 &amp;&amp; b2: "&lt;&lt;(b1&amp;&amp;b2)&lt;&lt;endl;
+   cout&lt;&lt;"b1 || b2: "&lt;&lt;(b1||b2)&lt;&lt;endl;
+   cout&lt;&lt;"!(b1 &amp;&amp; b2): "&lt;&lt;!(b1&amp;&amp;b2);
+   return 0;
+}</pre>
+<p><strong>Output:</strong></p>
+<pre>b1 &amp;&amp; b2: 0
+b1 || b2: 1
+!(b1 &amp;&amp; b2): 1</pre>
+<h2>5) Relational operators</h2>
+<p>We have six relational operators in C++: ==, !=, &gt;, &lt;, &gt;=, &lt;=</p>
+<p><strong>==</strong> returns true if both the left side and right side are equal</p>
+<p><strong>!=</strong> returns true if left side is not equal to the right side of operator.</p>
+<p><strong>&gt;</strong> returns true if left side is greater than right.</p>
+<p><strong>&lt;</strong> returns true if left side is less than right side.</p>
+<p><strong>&gt;=</strong> returns true if left side is greater than or equal to right side.</p>
+<p><strong>&lt;=</strong> returns true if left side is less than or equal to right side.</p>
+<h3>Example of Relational operators</h3>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+   int num1 = 240;
+   int num2 =40;
+   if (num1==num2) {
+      cout&lt;&lt;"num1 and num2 are equal"&lt;&lt;endl;
+   }
+   else{
+      cout&lt;&lt;"num1 and num2 are not equal"&lt;&lt;endl;
+   }
+   if( num1 != num2 ){
+      cout&lt;&lt;"num1 and num2 are not equal"&lt;&lt;endl;
+   }
+   else{ 
+      cout&lt;&lt;"num1 and num2 are equal"&lt;&lt;endl;
+   }
+   if( num1 &gt; num2 ){
+      cout&lt;&lt;"num1 is greater than num2"&lt;&lt;endl;
+   }
+   else{
+      cout&lt;&lt;"num1 is not greater than num2"&lt;&lt;endl;
+   }
+   if( num1 &gt;= num2 ){ 
+      cout&lt;&lt;"num1 is greater than or equal to num2"&lt;&lt;endl;
+   }
+   else{
+      cout&lt;&lt;"num1 is less than num2"&lt;&lt;endl;
+   }
+   if( num1 &lt; num2 ){
+      cout&lt;&lt;"num1 is less than num2"&lt;&lt;endl;
+   }
+   else{
+      cout&lt;&lt;"num1 is not less than num2"&lt;&lt;endl;
+   }
+   if( num1 &lt;= num2){
+      cout&lt;&lt;"num1 is less than or equal to num2"&lt;&lt;endl;
+   }
+   else{
+      cout&lt;&lt;"num1 is greater than num2"&lt;&lt;endl;
+   }
+   return 0;
+}</pre>
+<p><strong>Output:</strong></p>
+<pre>num1 and num2 are not equal
+num1 and num2 are not equal
+num1 is greater than num2
+num1 is greater than or equal to num2
+num1 is not less than num2
+num1 is greater than num2
+</pre>
+<h2>6) Bitwise Operators</h2>
+<p>There are six bitwise Operators: &amp;, |, ^, ~, &lt;&lt;, &gt;&gt;</p>
+<pre>num1 = 11; /* equal to 00001011*/
+num2 = 22; /* equal to 00010110 */</pre>
+<p>Bitwise operator performs bit by bit processing.<br />
+<strong>num1 &amp; num2</strong> compares corresponding bits of num1 and num2 and generates 1 if both bits are equal, else it returns 0. In our case it would return: 2 which is 00000010 because in the binary form of num1 and num2 only second last bits are matching.</p>
+<p><strong>num1 | num2</strong> compares corresponding bits of num1 and num2 and generates 1 if either bit is 1, else it returns 0. In our case it would return 31 which is 00011111</p>
+<p><strong>num1 ^ num2</strong> compares corresponding bits of num1 and num2 and generates 1 if they are not equal, else it returns 0. In our example it would return 29 which is equivalent to 00011101</p>
+<p><strong>~num1</strong> is a complement operator that just changes the bit from 0 to 1 and 1 to 0. In our example it would return -12 which is signed 8 bit equivalent to 11110100</p>
+<p><strong>num1 &lt;&lt; 2</strong> is left shift operator that moves the bits to the left, discards the far left bit, and assigns the rightmost bit a value of 0. In our case output is 44 which is equivalent to 00101100</p>
+<p>Note: In the example below we are providing 2 at the right side of this shift operator that is the reason bits are moving two places to the left side. We can change this number and bits would be moved by the number of bits specified on the right side of the operator. Same applies to the right side operator.</p>
+<p><strong>num1 &gt;&gt; 2</strong> is right shift operator that moves the bits to the right, discards the far right bit, and assigns the leftmost bit a value of 0. In our case output is 2 which is equivalent to 00000010</p>
+<h3>Example of Bitwise Operators</h3>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+   int num1 = 11;  /* 11 = 00001011 */
+   int num2 = 22;  /* 22 = 00010110 */ 
+   int result = 0;
+   result = num1 &amp; num2;
+   cout&lt;&lt;"num1 &amp; num2: "&lt;&lt;result&lt;&lt;endl;
+   result = num1 | num2;
+   cout&lt;&lt;"num1 | num2: "&lt;&lt;result&lt;&lt;endl;
+   result = num1 ^ num2;
+   cout&lt;&lt;"num1 ^ num2: "&lt;&lt;result&lt;&lt;endl;
+   result = ~num1;
+   cout&lt;&lt;"~num1: "&lt;&lt;result&lt;&lt;endl;
+   result = num1 &lt;&lt; 2;
+   cout&lt;&lt;"num1 &lt;&lt; 2: "&lt;&lt;result&lt;&lt;endl;
+   result = num1 &gt;&gt; 2;
+   cout&lt;&lt;"num1 &gt;&gt; 2: "&lt;&lt;result;
+   return 0;
+}</pre>
+<p><strong>Output:</strong></p>
+<pre>num1 &amp; num2: 2
+num1 | num2: 31
+num1 ^ num2: 29
+~num1: -12
+num1 &lt;&lt; 2: 44 num1 &gt;&gt; 2: 2</pre>
+<h2>7) Ternary Operator</h2>
+<p>This operator evaluates a boolean expression and assign the value based on the result.<br />
+Syntax:</p>
+<pre>variable num1 = (expression) ? value if true : value if false</pre>
+<p>If the expression results true then the first value before the colon (:) is assigned to the variable num1 else the second value is assigned to the num1.</p>
+<h3>Example of Ternary Operator</h3>
+<pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){
+  int num1, num2; num1 = 99;
+  /* num1 is not equal to 10 that's why
+   * the second value after colon is assigned
+   * to the variable num2
+   */
+  num2 = (num1 == 10) ? 100: 200;
+  cout&lt;&lt;"num2: "&lt;&lt;num2&lt;&lt;endl;
+  /* num1 is equal to 99 that's why
+   * the first value is assigned
+   * to the variable num2
+   */
+  num2 = (num1 == 99) ? 100: 200;
+  cout&lt;&lt;"num2: "&lt;&lt;num2;
+  return 0;
+}</pre>
+<p><strong>Output:</strong></p>
+<pre>num2: 200
+num2: 100</pre>
+<h2>Miscellaneous Operators</h2>
+<p>There are few other operators in C++ such as <strong>Comma operator</strong> and <strong>sizeof operator</strong>. We will cover them in detail in a separate tutorial.</p>
+<h2>Operator Precedence in C++</h2>
+<p>This determines which operator needs to be evaluated first if an expression has more than one operator. Operator with higher precedence at the top and lower precedence at the bottom.</p>
+<p><strong>Unary Operators</strong><br />
+++ – – ! ~</p>
+<p><strong>Multiplicative</strong><br />
+* / %</p>
+<p><strong>Additive</strong><br />
++ –</p>
+<p><strong>Shift</strong><br />
+&lt;&lt; &gt;&gt; &gt;&gt;&gt;</p>
+<p><strong>Relational</strong><br />
+&gt; &gt;= &lt; &lt;=</p>
+<p><strong>Equality</strong><br />
+== !=<br />
+<strong><br />
+Bitwise AND</strong><br />
+&amp;<br />
+<strong>Bitwise XOR</strong><br />
+^<br />
+<strong><br />
+Bitwise OR</strong><br />
+|</p>
+<p><strong>Logical AND</strong><br />
+&amp;&amp;</p>
+<p><strong>Logical OR</strong><br />
+||</p>
+<p><strong>Ternary</strong><br />
+?:</p>
+<p><strong>Assignment</strong><br />
+= += -= *= /= %= &gt; &gt;= &lt; &lt;= &amp;= ^= |=</p>
+<div class="bb-nav"><a class="pretut" href="../cpp-data-types/index.html">❮ Previous</a><a class="nexttut" href="../cpp-if-else-statement/index.html">Next ❯</a></div>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<footer class="entry-footer"></footer></article>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='6693' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="4d37021496" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="114"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="custom_html-15" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><h2 class="widget-title">C++ Tutorial</h2>
+<ul>
+<li><a href="../c-plus-plus-tutorial-for-beginners/index.html">C++ Tutorial</a></li> 
+<li><a href="../first-cpp-program/index.html">First C++ Program</a></li> 
+<li><a href="../cpp-variables/index.html">C++ Variables</a></li> 
+<li><a href="../cpp-data-types/index.html">C++ Data types</a></li> 
+<li><a href="index.html">C++ Operators</a></li> 
+</ul>
+<h4 class="widget-title">Flow Control</h4>
+<ul>
+<li><a href="../cpp-if-else-statement/index.html">C++ If-else</a></li> 
+<li><a href="../cpp-switch-case/index.html">C++ Switch Case</a></li> 
+<li><a href="../cpp-for-loop/index.html">C++ for loop</a></li> 
+<li><a href="../cpp-while-loop/index.html">C++ while loop</a></li> 
+<li><a href="../cpp-do-while-loop/index.html">C++ do-while loop</a></li> 
+<li><a href="../cpp-continue-statement/index.html">C++ Continue</a></li> 
+<li><a href="../cpp-break-statement/index.html">C++ break</a></li> 
+<li><a href="../cpp-goto-statement/index.html">C++ goto</a></li>
+</ul>
+<h4 class="widget-title">Functions</h4>
+<ul>
+<li><a href="../cpp-functions/index.html">C++ Functions</a></li>
+<li><a href="../cpp-default-arguments/index.html">Default Argument in Function</a></li>
+<li><a href="../cpp-recursion/index.html">C++ Recursion</a></li>
+</ul>
+<h4 class="widget-title">Arrays</h4>
+<ul>
+<li><a href="../cpp-arrays/index.html">C++ Arrays</a></li>
+<li><a href="../cpp-multidimensional-arrays/index.html">Multidimensional Arrays</a></li>
+<li><a href="../cpp-passing-array-to-function/index.html">C++ Array to Function</a></li>
+<li><a href="../strings-in-c/index.html">C++ Strings</a></li>
+</ul>
+<h4 class="widget-title">Pointers</h4>
+<ul>
+<li><a href="../cpp-pointers/index.html">C++ Pointers</a></li>
+<li><a href="../cpp-this-pointer/index.html">"this" Pointer</a></li>
+</ul>
+<h4 class="widget-title">OOPs Concepts</h4>
+<ul>
+<li><a href="../cpp-oops-concepts/index.html">C++ OOPs</a></li>
+<li><a href="../cpp-constructors/index.html">C++ Constructor</a></li>
+<li><a href="../cpp-destructors/index.html">C++ Destructor</a></li>
+<li><a href="../../09/cpp-structures/index.html">C++ Structure</a></li>
+<li><a href="../../09/cpp-structure-and-function/index.html">Struct and Function</a></li>
+<li><a href="../../09/cpp-enumeration/index.html">C++ Enum</a></li>
+<li><a href="../cpp-inheritance/index.html">C++ Inheritance</a></li>
+<li><a href="../cpp-polymorphism/index.html">C++ Polymorphism</a></li>
+<li><a href="../cpp-function-overloading/index.html">C++ Function Overloading</a></li>
+<li><a href="../../09/cpp-function-overriding/index.html">C++ Function Overriding</a></li>
+<li><a href="../../09/cpp-function-overloading-vs-function-overriding/index.html">Function Overloading vs Overriding</a></li>
+<li><a href="../../09/cpp-virtual-functions-runtime-polymorphism/index.html">C++ Virtual Function</a></li>
+<li><a href="../../09/cpp-encapsulation/index.html">Encapsulation</a></li>
+<li><a href="../../09/abstraction-in-c-with-example/index.html">Abstraction</a></li>
+<li><a href="../../09/cpp-abstract-class/index.html">C++ Interfaces</a></li>
+<li><a href="../../09/friend-class-and-friend-functions/index.html">Friend Class and Function</a></li>
+</ul></div></div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2017/08/cpp-operators/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:16:07 GMT -->
+</html>

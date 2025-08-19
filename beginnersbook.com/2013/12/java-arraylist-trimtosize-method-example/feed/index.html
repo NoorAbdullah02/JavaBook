@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	
+	>
+<channel>
+	<title>Comments on: Java ArrayList trimToSize() Method example</title>
+	<atom:link href="https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/feed/" rel="self" type="application/rss+xml" />
+	<link>https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/</link>
+	<description></description>
+	<lastBuildDate>Sun, 06 May 2018 14:23:23 +0000</lastBuildDate>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=4.9.6</generator>
+	<item>
+		<title>By: Chaitanya Singh</title>
+		<link>https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/#comment-92146</link>
+		<dc:creator><![CDATA[Chaitanya Singh]]></dc:creator>
+		<pubDate>Thu, 19 Apr 2018 12:12:23 +0000</pubDate>
+		<guid isPermaLink="false">http://beginnersbook.com/?p=4507#comment-92146</guid>
+		<description><![CDATA[Hey Sudarshan, You cannot restrict the size of an ArrayList. Why you want to do that? You could have used array instead of ArrayList if you want the size to be limited.
+However if you want to achieve this in ArrayList then you have to limit the size by yourself in the code, something like this would work:
+&lt;pre&gt;
+ArrayList list = new ArrayList();
+if(list.get(10) != null)  //If there exists a 11th element
+{
+     throw new ArrayIndexOutOfBoundsException();
+}&lt;/pre&gt;]]></description>
+		<content:encoded><![CDATA[<p>Hey Sudarshan, You cannot restrict the size of an ArrayList. Why you want to do that? You could have used array instead of ArrayList if you want the size to be limited.<br />
+However if you want to achieve this in ArrayList then you have to limit the size by yourself in the code, something like this would work:</p>
+<pre>
+ArrayList list = new ArrayList();
+if(list.get(10) != null)  //If there exists a 11th element
+{
+     throw new ArrayIndexOutOfBoundsException();
+}</pre>
+]]></content:encoded>
+	</item>
+	<item>
+		<title>By: Sudarshan</title>
+		<link>https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/#comment-91366</link>
+		<dc:creator><![CDATA[Sudarshan]]></dc:creator>
+		<pubDate>Fri, 13 Apr 2018 13:25:25 +0000</pubDate>
+		<guid isPermaLink="false">http://beginnersbook.com/?p=4507#comment-91366</guid>
+		<description><![CDATA[Good Day Guys,
+
+  Can we restrict the size of the Arraylist ?
+ eg : I should add only 10 objects to the arraylist.]]></description>
+		<content:encoded><![CDATA[<p>Good Day Guys,</p>
+<p>  Can we restrict the size of the Arraylist ?<br />
+ eg : I should add only 10 objects to the arraylist.</p>
+]]></content:encoded>
+	</item>
+	<item>
+		<title>By: Tony</title>
+		<link>https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/#comment-76293</link>
+		<dc:creator><![CDATA[Tony]]></dc:creator>
+		<pubDate>Tue, 10 Oct 2017 18:14:38 +0000</pubDate>
+		<guid isPermaLink="false">http://beginnersbook.com/?p=4507#comment-76293</guid>
+		<description><![CDATA[@Lathy, There is a difference between size and capacity of an ArrayList. Size is the number of data items stored in an ArrayList. Capacity is the length of the Array that is used internally by the ArrayList. For obvious reasons, Capacity is always maintained greater than or equal to the Size. The trimToSize() method is used in situations where you know the ArrayList size is not likely to increase and you do not want to waste more memory space. Look up the implementation of ArrayList for more info.]]></description>
+		<content:encoded><![CDATA[<p>@Lathy, There is a difference between size and capacity of an ArrayList. Size is the number of data items stored in an ArrayList. Capacity is the length of the Array that is used internally by the ArrayList. For obvious reasons, Capacity is always maintained greater than or equal to the Size. The trimToSize() method is used in situations where you know the ArrayList size is not likely to increase and you do not want to waste more memory space. Look up the implementation of ArrayList for more info.</p>
+]]></content:encoded>
+	</item>
+	<item>
+		<title>By: Lathy</title>
+		<link>https://beginnersbook.com/2013/12/java-arraylist-trimtosize-method-example/#comment-45803</link>
+		<dc:creator><![CDATA[Lathy]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2015 11:18:03 +0000</pubDate>
+		<guid isPermaLink="false">http://beginnersbook.com/?p=4507#comment-45803</guid>
+		<description><![CDATA[Hi,
+I ran your code. It prints the same result whether trimToSize() method added or removed. 
+I even checked the size of the arraylist with and without trimToSize() method but in both case it remains same.
+Can you please check and update.]]></description>
+		<content:encoded><![CDATA[<p>Hi,<br />
+I ran your code. It prints the same result whether trimToSize() method added or removed.<br />
+I even checked the size of the arraylist with and without trimToSize() method but in both case it remains same.<br />
+Can you please check and update.</p>
+]]></content:encoded>
+	</item>
+</channel>
+</rss>

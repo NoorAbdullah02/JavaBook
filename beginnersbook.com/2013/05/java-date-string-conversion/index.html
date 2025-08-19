@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/05/java-date-string-conversion/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:08:13 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Convert Date to String in Java</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Earlier we saw, how to convert String to Date in Java. This post is a continuation of that post and here we will learn Date to String conversion in Java. Java Code: Convert Date to String in Java After this section I have shared a complete code of Date to String conversion. The below function converts a Date to a"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Convert Date to String in Java" />
+<meta property="og:description" content="Earlier we saw, how to convert String to Date in Java. This post is a continuation of that post and here we will learn Date to String conversion in Java. Java Code: Convert Date to String in Java After this section I have shared a complete code of Date to String conversion. The below function converts a Date to a" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="date" />
+<meta property="article:tag" content="java" />
+<meta property="article:tag" content="String" />
+<meta property="article:section" content="Java Date" />
+<meta property="article:published_time" content="2013-05-05T14:25:37+00:00" />
+<meta property="article:modified_time" content="2014-01-02T17:15:31+00:00" />
+<meta property="og:updated_time" content="2014-01-02T17:15:31+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Earlier we saw, how to convert String to Date in Java. This post is a continuation of that post and here we will learn Date to String conversion in Java. Java Code: Convert Date to String in Java After this section I have shared a complete code of Date to String conversion. The below function converts a Date to a" />
+<meta name="twitter:title" content="Convert Date to String in Java" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Convert Date to String in Java Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../index692d.html?p=2423' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embedb54e.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F05%2Fjava-date-string-conversion%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embede8e2?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F05%2Fjava-date-string-conversion%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-2423 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-2423 post type-post status-publish format-standard category-java-date tag-date tag-java tag-string entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">Convert Date to String in Java</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/technology/java-guide/java-date/index.html" rel="category tag">Java Date</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>Earlier we saw, how to <a href="../../04/java-string-to-date-conversion/index.html" target="_blank">convert String to Date in Java</a>. This post is a continuation of that post and here we will learn <strong>Date to String conversion in Java</strong>.</p>
+<h2>Java Code: Convert Date to String in Java</h2>
+<p>After this section I have shared a complete code of <code>Date</code> to <code>String</code> conversion. The below function converts a Date to a String. In the below function I have used the format dd/MM/yyyy, however if you want the result in any other format then you can simply modify the pattern in <code>SimpleDateFormat</code>. You can also refer one of my post on <a href="../../04/java-date-format/index.html" target="_blank">date formats in Java</a>.</p>
+<p><strong>Function:</strong></p>
+<pre>public String convertStringToDate(Date indate)
+{
+   String dateString = null;
+   SimpleDateFormat sdfr = new SimpleDateFormat("dd/MMM/yyyy");
+   /*you can also use DateFormat reference instead of SimpleDateFormat 
+    * like this: DateFormat df = new SimpleDateFormat("dd/MMM/yyyy");
+    */
+   try{
+	dateString = sdfr.format( indate );
+   }catch (Exception ex ){
+	System.out.println(ex);
+   }
+   return dateString;
+}</pre>
+<h3>Complete Example program for Date to String conversion</h3>
+<p>In this example I am taking <a href="../current-date-time-in-java/index.html" target="_blank">current date</a> as an input and converting into a String. In order to get the output String in various format I have specified different-2 patterns in <code>SimpleDateFormat</code>.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<pre>import java.text.DateFormat;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+public class DateToStringDemo{
+   public static void main(String args[])
+   {
+       Date todaysDate = new Date();
+       DateFormat df = new SimpleDateFormat("dd/MM/yyyy");
+       DateFormat df2 = new SimpleDateFormat("dd-MM-yyyy HH:mm:ss");
+       DateFormat df3 = new SimpleDateFormat("dd-MMM-yyyy");
+       DateFormat df4 = new SimpleDateFormat("MM dd, yyyy");
+       DateFormat df5 = new SimpleDateFormat("E, MMM dd yyyy");
+       DateFormat df6 = new SimpleDateFormat("E, MMM dd yyyy HH:mm:ss");
+       try
+       {
+           //format() method Formats a Date into a date/time string. 
+           String testDateString = df.format(todaysDate);
+           System.out.println("String in dd/MM/yyyy format is: " + testDateString);
+           String str2 = df2.format(todaysDate);
+           System.out.println("String in dd-MM-yyyy HH:mm:ss format is: " + str2);
+           String str3 = df3.format(todaysDate);
+           System.out.println("String in dd-MMM-yyyy format is: " + str3);
+           String str4 = df4.format(todaysDate);
+           System.out.println("String in MM dd, yyyy format is: " + str4);
+           String str5 = df5.format(todaysDate);
+           System.out.println("String in E, MMM dd yyyy format is: " + str5);
+           String str6 = df6.format(todaysDate);
+           System.out.println("String in E, E, MMM dd yyyy HH:mm:ss format is: " + str6);
+
+       }
+       catch (Exception ex ){
+          System.out.println(ex);
+       }
+    }
+}</pre>
+<p>Output:</p>
+<pre>String in dd/MM/yyyy format is: 02/01/2014
+String in dd-MM-yyyy HH:mm:ss format is: 02-01-2014 22:38:35
+String in dd-MMM-yyyy format is: 02-Jan-2014
+String in MM dd, yyyy format is: 01 02, 2014
+String in E, MMM dd yyyy format is: Thu, Jan 02 2014
+String in E, E, MMM dd yyyy HH:mm:ss format is: Thu, Jan 02 2014 22:38:35</pre>
+<h4>References:</h4>
+<ul>
+<li><a href="http://docs.oracle.com/javase/7/docs/api/java/text/DateFormat.html" target="_blank">DateFormat</a></li>
+<li><a href="http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html" target="_blank">SimpleDateFormat</a></li>
+<li><a href="http://docs.oracle.com/javase/7/docs/api/java/util/Date.html" target="_blank">Date &#8211; javadoc</a></li>
+</ul>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../current-date-time-in-java/index.html" rel="bookmark" title="Link to How to get current date and time in java">How to get current date and time in java</a></li><li><a href="../../../2014/01/how-to-get-time-in-milliseconds-in-java/index.html" rel="bookmark" title="Link to Java &#8211; Get time in milliseconds using Date, Calendar and ZonedDateTime">Java &#8211; Get time in milliseconds using Date, Calendar and ZonedDateTime</a></li><li><a href="../java-calendar-class/index.html" rel="bookmark" title="Link to Java calendar class: add/subtract Year, months, days, hour, minutes">Java calendar class: add/subtract Year, months, days, hour, minutes</a></li><li><a href="../java-parse-date/index.html" rel="bookmark" title="Link to How to Parse Date in Desired format &#8211; Java Date">How to Parse Date in Desired format &#8211; Java Date</a></li><li><a href="../java-date-validation/index.html" rel="bookmark" title="Link to Date validation in java">Date validation in java</a></li><li><a href="../../../2017/10/java-localdatetime/index.html" rel="bookmark" title="Link to Java LocalDateTime">Java LocalDateTime</a></li></ol></div><footer class="entry-footer"></footer></article>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='2423' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="0562b11843" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="63"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="custom_html-27" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h4 class="widget-title widgettitle">Java Date and Time</h4>
+<div class="textwidget custom-html-widget"><ul>
+<li><a href="../../../2017/10/java-date-time/index.html">Java Date Time</a></li>
+<li><a href="../../../2017/10/java-localdate/index.html">Java LocalDate</a></li>
+<li><a href="../../../2017/10/java-localtime/index.html">Java LocalTime</a></li>
+<li><a href="../../../2017/10/java-localdatetime/index.html">Java LocalDateTime</a></li>
+<li><a href="../../../2017/11/java-zoneddatetime/index.html">Java ZonedDateTime</a></li>
+<li><a href="../../../2017/11/java-datetimeformatter/index.html">Java DateTimeFormatter</a></li>
+<li><a href="../current-date-time-in-java/index.html">current date time</a></li>
+</ul></div></div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/05/java-date-string-conversion/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:08:16 GMT -->
+</html>

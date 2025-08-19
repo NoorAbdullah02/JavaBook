@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/11/jsp-expression-language-el/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:02:48 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JSP Expression Language (EL) - JSP Tutorial</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Expression language (EL) has been introduced in JSP 2.0. The main purpose of it to simplify the process of accessing data from bean properties and from implicit objects. EL includes arithmetic, relational and logical operators too. Synatx of EL: ${expression} whatever present inside braces gets evaluated at runtime"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="JSP Expression Language (EL) - JSP Tutorial" />
+<meta property="og:description" content="Expression language (EL) has been introduced in JSP 2.0. The main purpose of it to simplify the process of accessing data from bean properties and from implicit objects. EL includes arithmetic, relational and logical operators too. Synatx of EL: ${expression} whatever present inside braces gets evaluated at runtime" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="EL" />
+<meta property="article:tag" content="expression language" />
+<meta property="article:tag" content="JSP" />
+<meta property="article:section" content="JSP tutorial" />
+<meta property="article:published_time" content="2013-11-24T11:39:27+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/11/EL-example1.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/11/EL-example1.png" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/11/EL-example2.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/11/EL-example2.png" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/11/Expression-lang-example2.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/11/Expression-lang-example2.png" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/11/Expression-lang-example3.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/11/Expression-lang-example3.png" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/11/EL-example3.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/11/EL-example3.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Expression language (EL) has been introduced in JSP 2.0. The main purpose of it to simplify the process of accessing data from bean properties and from implicit objects. EL includes arithmetic, relational and logical operators too. Synatx of EL: ${expression} whatever present inside braces gets evaluated at runtime" />
+<meta name="twitter:title" content="JSP Expression Language (EL) - JSP Tutorial" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2013/11/Expression-lang-example3.png" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; JSP Expression Language (EL) &#8211; JSP Tutorial Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexdcab.html?p=4094' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed5702.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F11%2Fjsp-expression-language-el%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed6f26?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F11%2Fjsp-expression-language-el%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-4094 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-4094 post type-post status-publish format-standard has-post-thumbnail category-jsp-tutorial tag-el tag-expression-language tag-jsp entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">JSP Expression Language (EL) &#8211; JSP Tutorial</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/jsp-tutorial/index.html" rel="category tag">JSP tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>Expression language (EL) has been introduced in JSP 2.0. The main purpose of it to simplify the process of accessing data from <a href="../jsp-usebean-setproperty-getproperty-action-tags/index.html" target="_blank">bean</a> properties and from <a title="Implicit objects" href="../jsp-implicit-objects/index.html" target="_blank">implicit objects</a>. EL includes arithmetic, relational and logical operators too.</p>
+<p><strong>Synatx of EL:</strong></p>
+<pre>${expression}</pre>
+<p>whatever present inside braces gets evaluated at runtime and being sent to the output stream.</p>
+<p><strong>Example 1: Expression language evaluates the expressions</strong></p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p>In this example we are evaluating the expressions with the help of EL.</p>
+<pre>&lt;html&gt; 
+&lt;head&gt;
+ &lt;title&gt;Expression language example1&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt; 
+${1&lt;2}
+${1+2+3}
+&lt;/body&gt; 
+&lt;/html&gt;</pre>
+<p><strong>Output:</strong></p>
+<p><img class="aligncenter size-full wp-image-4095" alt="EL-example1" src="../../../wp-content/uploads/2013/11/EL-example1.png" width="443" height="186" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/EL-example1.png 443w, https://beginnersbook.com/wp-content/uploads/2013/11/EL-example1-300x125.png 300w" sizes="(max-width: 443px) 100vw, 443px" /></p>
+<p><strong>Example 2: Value fetch using param variable of expression language</strong></p>
+<p>In this example we are prompting user to enter name and roll number. On the other JSP page we are fetching the entered details using param variable of EL.</p>
+<p><span style="text-decoration: underline;">index.jsp</span></p>
+<pre>&lt;html&gt; 
+&lt;head&gt;
+ &lt;title&gt;Expression language example2&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt; 
+&lt;form action="display.jsp"&gt; 
+Student Name: &lt;input type="text" name="stuname" /&gt;&lt;br&gt;
+Student RollNum:&lt;input type="text" name="rollno" /&gt;&lt;br&gt;
+&lt;input type="submit" value="Submit Details!!"/&gt; 
+&lt;/form&gt; 
+&lt;/body&gt; 
+&lt;/html&gt;</pre>
+<p><span style="text-decoration: underline;">display.jsp</span></p>
+<pre>&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Display Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+ Student name is ${ param.stuname } &lt;br&gt;
+ Student Roll No is ${ param.rollno }
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+<p>Output:</p>
+<p><img class="aligncenter size-full wp-image-4096" alt="EL-example2" src="../../../wp-content/uploads/2013/11/EL-example2.png" width="463" height="205" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/EL-example2.png 463w, https://beginnersbook.com/wp-content/uploads/2013/11/EL-example2-300x132.png 300w" sizes="(max-width: 463px) 100vw, 463px" /></p>
+<p><img class="aligncenter size-full wp-image-4097" alt="Expression-lang-example2" src="../../../wp-content/uploads/2013/11/Expression-lang-example2.png" width="463" height="205" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/Expression-lang-example2.png 463w, https://beginnersbook.com/wp-content/uploads/2013/11/Expression-lang-example2-300x132.png 300w" sizes="(max-width: 463px) 100vw, 463px" /></p>
+<p><strong>Example 3: Getting values from application object.</strong></p>
+<p>In this example we have set the attributes using application implicit object and on the display page we have got those attributes using <strong>applicationScope</strong> of Expression language.</p>
+<p>index.jsp</p>
+<pre>&lt;html&gt;
+ &lt;head&gt;
+ &lt;title&gt;EL example3&lt;/title&gt;
+ &lt;/head&gt;
+ &lt;body&gt;
+ &lt;%
+ application.setAttribute("author", "Chaitanya");
+ application.setAttribute("Site", "BeginnesBook.com");
+ %&gt;
+ &lt;a href="display.jsp"&gt;Click&lt;/a&gt;
+ &lt;/body&gt;
+ &lt;/html&gt;</pre>
+<p>display.jsp</p>
+<pre>&lt;html&gt;
+ &lt;head&gt;
+ &lt;title&gt;Display Page&lt;/title&gt;
+ &lt;/head&gt;
+ &lt;body&gt;
+ ${applicationScope.author}&lt;br&gt;
+ ${applicationScope.Site}
+ &lt;/body&gt;
+ &lt;/html&gt;</pre>
+<p>Output:</p>
+<p><img class="aligncenter size-full wp-image-4099" alt="Expression-lang-example3" src="../../../wp-content/uploads/2013/11/Expression-lang-example3.png" width="463" height="169" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/Expression-lang-example3.png 463w, https://beginnersbook.com/wp-content/uploads/2013/11/Expression-lang-example3-300x109.png 300w" sizes="(max-width: 463px) 100vw, 463px" /></p>
+<p><img class="aligncenter size-full wp-image-4098" alt="EL-example3" src="../../../wp-content/uploads/2013/11/EL-example3.png" width="463" height="169" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/EL-example3.png 463w, https://beginnersbook.com/wp-content/uploads/2013/11/EL-example3-300x109.png 300w" sizes="(max-width: 463px) 100vw, 463px" /></p>
+<p><strong>EL predefined variables:</strong></p>
+<p>Similar to implicit objects in JSP we have predefined variables in EL. In the above examples we have used param and applicationScope, they are also the part of these variables.</p>
+<p><strong>pageScope</strong>: It helps in getting the attribute stored in Page scope.<br />
+<strong>pageContext</strong>: Same as JSP <a href="../jsp-implicit-object-pagecontext-with-examples/index.html" target="_blank">PageContext object</a>.<br />
+<strong>sessionScope</strong>: Fetches attributes from session scope, set by <a href="../jsp-implicit-object-session-with-examples/index.html" target="_blank">session object</a>.<br />
+<strong>requestScope</strong>: It used for getting the attributes from request scope. The attribute which are set by <a href="../jsp-implicit-object-request-with-examples/index.html" target="_blank">request implicit object</a>.<br />
+<strong>param</strong>: Similar to <strong>ServletRequest.getParameter</strong>. Refer Example 2.<br />
+<strong>applicationScope</strong>: Used for getting <a href="../jsp-implicit-object-application-with-examples/index.html" target="_blank">Applicaton</a> level attributes. Same what we see in Example 3.<br />
+<strong>header</strong>: It helps in getting HTTP request headers as Strings.<br />
+<strong>headerValues</strong>: Used for fetching all the HTTP request headers.<br />
+<strong>initParam</strong>: It links to context initialization parameters.<br />
+<strong>paramValues</strong>: Same as ServletRequest.getParmeterValues.<br />
+<strong>cookie</strong>: It maps to Cookie object.</p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../../12/jsp-include-directive-with-parameters-example/index.html" rel="bookmark" title="Link to JSP include directive with parameters example">JSP include directive with parameters example</a></li><li><a href="../../05/jsp-tutorial-introduction/index.html" rel="bookmark" title="Link to Introduction to Java Server Pages &#8211; JSP Tutorial">Introduction to Java Server Pages &#8211; JSP Tutorial</a></li><li><a href="../../05/jsp-tutorial-directives/index.html" rel="bookmark" title="Link to JSP Directives &#8211; Page, Include and TagLib">JSP Directives &#8211; Page, Include and TagLib</a></li><li><a href="../jsp-implicit-object-response-with-examples/index.html" rel="bookmark" title="Link to Response Implicit Object in JSP with examples">Response Implicit Object in JSP with examples</a></li><li><a href="../../12/how-to-validate-and-invalidate-session-in-jsp/index.html" rel="bookmark" title="Link to How to validate and invalidate session in JSP">How to validate and invalidate session in JSP</a></li><li><a href="../../../2017/06/jsp-in-eclipse-ide-apache-tomcat-server/index.html" rel="bookmark" title="Link to How to run JSP in Eclipse IDE using Apache Tomcat Server">How to run JSP in Eclipse IDE using Apache Tomcat Server</a></li></ol></div><footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-6801">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/ff107179c93c68503bb5a6eb8188f9e7?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/ff107179c93c68503bb5a6eb8188f9e7?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Ashish Kumar Rao</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-08-31T17:02:51+00:00" itemprop="datePublished"><a href="index.html#comment-6801" class="comment-time-link" itemprop="url">August 31, 2014 at 5:02 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>best for learner ,impressive learning tutorial for freshers&#8230;!</p>
+<p>that&#8217;s great help for me&#8212;&#8212;Ψ</p>
+<p>thanks a lot  Sir.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-6801' onclick='return addComment.moveForm( "comment-6801", "6801", "respond", "4094" )' aria-label='Reply to Ashish Kumar Rao'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='4094' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="200830be92" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="38"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-12" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">JSP Tutorial</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../05/jsp-tutorial-introduction/index.html">Basics of JSP</a></li>
+<li><a href="../../05/jsp-tutorial-life-cycle/index.html">Life cycle of JSP</a></li>
+<li><a href="../../../2017/06/jsp-in-eclipse-ide-apache-tomcat-server/index.html">JSP in Eclipse IDE</a></li>
+<li><a href="../jsp-declaration-tag/index.html">Declaration tag</a></li>
+<li><a href="../jsp-expression-tag/index.html">Expression tag</a></li>
+<li><a href="../../05/jsp-tutorial-scriptlets/index.html">Scriptlets</a></li>
+<li><a href="../../05/jsp-tutorial-directives/index.html">Directives</a></li>
+<li><a href="../jsp-include-directive/index.html">Include Directive</a></li>
+<li><a href="../../12/jsp-include-directive-with-parameters-example/index.html">Param Directive</a></li>
+<li><a href="../jsp-exception-handling/index.html">Exception handling</a></li>
+<li><a href="../../06/jsp-tutorial-actions/index.html">Action tags</a></li>
+<li><a href="../jsp-include-action-tag/index.html">Include action </a></li>
+<li><a href="../jsp-forward-action-tag/index.html">Forward action</a></li>
+<li><a href="../jsp-usebean-setproperty-getproperty-action-tags/index.html">useBean, setProperty & getProperty</a></li>
+<li><a href="../jsp-implicit-objects/index.html">Implicit Objects</a></li>
+<li><a href="../jsp-implicit-object-session-with-examples/index.html">Session implicit object</a></li>
+<li><a href="../../12/how-to-validate-and-invalidate-session-in-jsp/index.html">Validate session</a></li>
+<li><a href="../jsp-implicit-object-request-with-examples/index.html">Request implicit object</a></li>
+<li><a href="../jsp-implicit-object-response-with-examples/index.html">Response implicit object</a></li>
+<li><a href="../jsp-implicit-object-out-with-examples/index.html">Out implicit object</a></li>
+<li><a href="../jsp-implicit-object-application-with-examples/index.html">Application implicit object</a></li>
+<li><a href="../jsp-implicit-object-config-with-examples/index.html">Config implicit object</a></li>
+<li><a href="../jsp-implicit-object-pagecontext-with-examples/index.html">pageContext implicit object</a></li>
+<li><a href="../jsp-implicit-object-exception-with-examples/index.html">Exception implicit object</a></li>
+<li><a href="index.html">Expression language</a></li>
+<li><a href="../../../2014/01/jsp-custom-tags-with-example-jsp-tutorial/index.html">Custom Tags</a></li>
+<li><a href="../../../2014/01/how-to-access-body-of-custom-tags-in-jsp-tutorial/index.html">Custom tag example</a></li>
+<li><a href="../../../2015/03/jsp-interview-questions-and-answers/index.html">JSP Interview Q</a></li>
+</ul></div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/11/jsp-expression-language-el/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:02:53 GMT -->
+</html>

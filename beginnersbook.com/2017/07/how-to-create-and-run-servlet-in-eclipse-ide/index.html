@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2017/07/how-to-create-and-run-servlet-in-eclipse-ide/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:00:11 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How to create and run Servlet in Eclipse IDE</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Complete guide for installing Eclipse, configuring apache tomcat server in Eclipse and deploying &amp; running Servlet using Eclipse IDE."/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to create and run Servlet in Eclipse IDE" />
+<meta property="og:description" content="Complete guide for installing Eclipse, configuring apache tomcat server in Eclipse and deploying &amp; running Servlet using Eclipse IDE." />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="servlet" />
+<meta property="article:section" content="Java Servlet tutorial" />
+<meta property="article:published_time" content="2017-07-21T18:13:50+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/dynamic_web_project-1024x543.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/dynamic_web_project-1024x543.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Give_project_name-801x1024.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Give_project_name-801x1024.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Generate_web_xml-1024x435.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Generate_web_xml-1024x435.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Initial_Project_-hierarchy_in_Eclipse.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Initial_Project_-hierarchy_in_Eclipse.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/New_Servlet_Class-1024x469.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/New_Servlet_Class-1024x469.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Final_project_structure.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Final_project_structure.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Run_on_Apache_tomcat_server-1024x616.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Run_on_Apache_tomcat_server-1024x616.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Add_all_projects-824x1024.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Add_all_projects-824x1024.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Servlet_index_page-1024x181.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Servlet_index_page-1024x181.jpg" />
+<meta property="og:image" content="../../../wp-content/uploads/2017/07/Servlet_Output_Welcome_Screen-1024x168.jpg" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2017/07/Servlet_Output_Welcome_Screen-1024x168.jpg" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Complete guide for installing Eclipse, configuring apache tomcat server in Eclipse and deploying &amp; running Servlet using Eclipse IDE." />
+<meta name="twitter:title" content="How to create and run Servlet in Eclipse IDE" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2017/07/dynamic_web_project-1024x543.jpg" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; How to create and run Servlet in Eclipse IDE Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../index4aaa.html?p=6428' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed0344.json?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F07%2Fhow-to-create-and-run-servlet-in-eclipse-ide%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed975f?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F07%2Fhow-to-create-and-run-servlet-in-eclipse-ide%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-6428 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-6428 post type-post status-publish format-standard category-java-servlet-tutorial tag-servlet entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">How to create and run Servlet in Eclipse IDE</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/technology/java-servlet-tutorial/index.html" rel="category tag">Java Servlet tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><div class="bb-nav"><a class="pretut" href="../../../2013/05/http-servlet/index.html">❮ Previous</a><a class="nexttut" href="../../../2013/05/http-servlet/index.html">Next ❯</a></div>
+<p>This is a complete guide for installing Eclipse, setting up apache tomcat server and running your first hello world servlet application.</p>
+<h2>Download Eclipse IDE</h2>
+<p><strong>Install Eclipse on Windows</strong><br />
+Go to this link <a href="https://www.eclipse.org/downloads" target="_blank" rel="noopener">https://www.eclipse.org/downloads</a>. Under &#8220;Get Eclipse Oxygen&#8221; ❯ Click &#8220;Download Packages&#8221;❯ Download &#8220;Eclipse IDE for Java Developers&#8221;. You would see two options on the right side (32 bit and 64 bit), click on 32 bit if you system is 32 bit else click on 64 bit. This will download a zipped file on your system.</p>
+<p>To install Eclipse, unzip the downloaded file and copy the unzipped folder to the desired location.</p>
+<p><strong>Install Eclipse on Mac OS X</strong><br />
+Go to this link <a href="https://www.eclipse.org/downloads" target="_blank" rel="noopener">https://www.eclipse.org/downloads</a>. Under &#8220;Get Eclipse Oxygen&#8221; ❯ Click &#8220;Download Packages&#8221;❯ Download &#8220;Eclipse IDE for Java Developers&#8221;. To download click on 64 bit and it would download a TAR file.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p>Once download is finished double click on the TAR file, it would extract the contents of the file to a folder. Drag the folder to &#8220;Applications&#8221; folder.</p>
+<p><strong>To launch the Eclipse</strong>, click on Eclipse icon in the Eclipse folder. Mac users can drag this to the dock area to quickly launch Eclipse from desktop, similarly Windows can create a shortcut of Eclipse on desktop.</p>
+<h2>Installing and configuring Apache tomcat server in Eclipse</h2>
+<p>In order to run Servlet in Eclipse IDE, you need to have Apache tomcat Server configured in Eclipse IDE.</p>
+<blockquote><p>If you don’t have it then refer this tutorial: <a href="../../06/how-to-configure-apache-tomcat-server-in-eclipse-ide/index.html">How to download and configure Apache Tomcat Server in Eclipse IDE</a>.</p></blockquote>
+<p>Note: The link I have provided above belongs to JSP tutorials but the steps are same for Servlets as well.</p>
+<h2>Creating Servlet in Eclipse IDE</h2>
+<h3>Step 1: Create a Project:</h3>
+<p>Lets create a Servlet application in Eclipse. Open Eclipse and then click File ❯ New ❯ Click Dynamic Web Project.<br />
+<img class="aligncenter size-large wp-image-6430" src="../../../wp-content/uploads/2017/07/dynamic_web_project-1024x543.jpg" alt="dynamic web project" width="1024" height="543" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/dynamic_web_project-1024x543.jpg 1024w, https://beginnersbook.com/wp-content/uploads/2017/07/dynamic_web_project-300x159.jpg 300w, https://beginnersbook.com/wp-content/uploads/2017/07/dynamic_web_project-768x407.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/dynamic_web_project.jpg 1474w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<blockquote><p>If you do not see dynamic web project option in Eclipse then refer this tutorial: <a href="../../06/how-to-fix-dynamic-web-project-missing-in-eclipse-issue/index.html">How to fix “Dynamic Web project” missing in Eclipse issue</a></p></blockquote>
+<p>Give Project name and click Next.<br />
+<img class="aligncenter size-large wp-image-6431" src="../../../wp-content/uploads/2017/07/Give_project_name-801x1024.jpg" alt="Give project name" width="801" height="1024" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Give_project_name-801x1024.jpg 801w, https://beginnersbook.com/wp-content/uploads/2017/07/Give_project_name-235x300.jpg 235w, https://beginnersbook.com/wp-content/uploads/2017/07/Give_project_name-768x981.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/Give_project_name.jpg 1180w" sizes="(max-width: 801px) 100vw, 801px" /></p>
+<p>Tick the checkbox that says <b>Generate web.xml deployment descriptor</b><br />
+<img class="aligncenter size-large wp-image-6432" src="../../../wp-content/uploads/2017/07/Generate_web_xml-1024x435.jpg" alt="Generate web xml" width="1024" height="435" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Generate_web_xml-1024x435.jpg 1024w, https://beginnersbook.com/wp-content/uploads/2017/07/Generate_web_xml-300x127.jpg 300w, https://beginnersbook.com/wp-content/uploads/2017/07/Generate_web_xml-768x326.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/Generate_web_xml.jpg 1168w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p><b>Initial Project structure:</b><br />
+Upon creation of project, the hierarchy (project structure) would look like this:<br />
+<img class="aligncenter size-full wp-image-6433" src="../../../wp-content/uploads/2017/07/Initial_Project_-hierarchy_in_Eclipse.jpg" alt="Initial Project hierarchy in Eclipse" width="704" height="432" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Initial_Project_-hierarchy_in_Eclipse.jpg 704w, https://beginnersbook.com/wp-content/uploads/2017/07/Initial_Project_-hierarchy_in_Eclipse-300x184.jpg 300w" sizes="(max-width: 704px) 100vw, 704px" /></p>
+<h3>Step 2: Create a Servlet class:</h3>
+<p>We are creating a Http Servlet by extending HttpServlet class. Right click on the src folder and create a new class file, name the file as MyServletDemo. The file path should look like this: Java Resources/src/default package/MyServletDemo.java<br />
+<img class="aligncenter size-large wp-image-6434" src="../../../wp-content/uploads/2017/07/New_Servlet_Class-1024x469.jpg" alt="New Servlet Class" width="1024" height="469" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/New_Servlet_Class-1024x469.jpg 1024w, https://beginnersbook.com/wp-content/uploads/2017/07/New_Servlet_Class-300x137.jpg 300w, https://beginnersbook.com/wp-content/uploads/2017/07/New_Servlet_Class-768x351.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/New_Servlet_Class.jpg 1084w" sizes="(max-width: 1024px) 100vw, 1024px" /><br />
+<strong>MyServletDemo.java</strong></p>
+<pre>import java.io.*;
+import javax.servlet.*;
+import javax.servlet.http.*;
+
+// Extend HttpServlet class to create Http Servlet
+public class MyServletDemo extends HttpServlet {
+
+   private String mymsg;
+
+   public void init() throws ServletException {
+      mymsg = "Hello World!";
+   }
+
+   public void doGet(HttpServletRequest request, 
+      HttpServletResponse response)
+      throws ServletException, IOException 
+   {
+
+      // Setting up the content type of webpage
+      response.setContentType("text/html");
+
+      // Writing message to the web page
+      PrintWriter out = response.getWriter();
+      out.println("&lt;h1&gt;" + mymsg + "&lt;/h1&gt;");
+   }
+
+   public void destroy() {
+      /* leaving empty for now this can be
+       * used when we want to do something at the end
+       * of Servlet life cycle
+       */
+   }
+}</pre>
+<h3>Step 3: Create an html page to call the servlet class on a webpage</h3>
+<p>We are creating an html file that would call the servlet once we click on the link on web page. Create this file in WebContent folder. The path of the file should look like this: WebContent/index.html<br />
+<strong>index.html</strong></p>
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;title&gt;BeginnersBook Servlet Demo&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;a href="welcome"&gt;Click to call Servlet&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+<p><strong>Edit web.xml file</strong><br />
+This file can be found at this path WebContent/WEB-INF/web.xml. In this file we will map the Servlet with the specific URL. Since we are calling welcome page upon clicking the link on index.html page so we are mapping the welcome page to the Servlet class we created above.</p>
+<pre>&lt;web-app&gt;
+&lt;display-name&gt;BeginnersBookDemo&lt;/display-name&gt;
+&lt;welcome-file-list&gt;
+&lt;welcome-file&gt;index.html&lt;/welcome-file&gt;
+&lt;welcome-file&gt;index.htm&lt;/welcome-file&gt;
+&lt;welcome-file&gt;index.jsp&lt;/welcome-file&gt;
+&lt;welcome-file&gt;default.html&lt;/welcome-file&gt;
+&lt;welcome-file&gt;default.htm&lt;/welcome-file&gt;
+&lt;welcome-file&gt;default.jsp&lt;/welcome-file&gt;
+&lt;/welcome-file-list&gt;
+
+&lt;servlet&gt;
+&lt;servlet-name&gt;MyHttpServletDemo&lt;/servlet-name&gt;
+&lt;servlet-class&gt;MyServletDemo&lt;/servlet-class&gt;
+&lt;/servlet&gt;
+
+&lt;servlet-mapping&gt;
+&lt;servlet-name&gt;MyHttpServletDemo&lt;/servlet-name&gt;
+&lt;url-pattern&gt;/welcome&lt;/url-pattern&gt;
+&lt;/servlet-mapping&gt;
+
+&lt;/web-app&gt;
+</pre>
+<p><strong>Final Project Structure</strong><br />
+<img class="aligncenter size-full wp-image-6437" src="../../../wp-content/uploads/2017/07/Final_project_structure.jpg" alt="Final project structure" width="728" height="520" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Final_project_structure.jpg 728w, https://beginnersbook.com/wp-content/uploads/2017/07/Final_project_structure-300x214.jpg 300w" sizes="(max-width: 728px) 100vw, 728px" /></p>
+<p><strong>Run the project:</strong><br />
+Right click on the index.html, run on server.<br />
+<img class="aligncenter size-large wp-image-6439" src="../../../wp-content/uploads/2017/07/Run_on_Apache_tomcat_server-1024x616.jpg" alt="Run on Apache tomcat server" width="1024" height="616" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Run_on_Apache_tomcat_server-1024x616.jpg 1024w, https://beginnersbook.com/wp-content/uploads/2017/07/Run_on_Apache_tomcat_server-300x181.jpg 300w, https://beginnersbook.com/wp-content/uploads/2017/07/Run_on_Apache_tomcat_server-768x462.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/Run_on_Apache_tomcat_server.jpg 1372w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>Click Add All to deploy the Project on Server. Click Finish<br />
+<img class="aligncenter size-large wp-image-6438" src="../../../wp-content/uploads/2017/07/Add_all_projects-824x1024.jpg" alt="Add all projects" width="824" height="1024" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Add_all_projects-824x1024.jpg 824w, https://beginnersbook.com/wp-content/uploads/2017/07/Add_all_projects-241x300.jpg 241w, https://beginnersbook.com/wp-content/uploads/2017/07/Add_all_projects-768x955.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/Add_all_projects.jpg 1060w" sizes="(max-width: 824px) 100vw, 824px" /></p>
+<p><strong>Output:</strong><br />
+<img class="aligncenter size-large wp-image-6435" src="../../../wp-content/uploads/2017/07/Servlet_index_page-1024x181.jpg" alt="Servlet index page" width="1024" height="181" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_index_page-1024x181.jpg 1024w, https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_index_page-300x53.jpg 300w, https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_index_page-768x135.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_index_page.jpg 1486w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<p>Upon clicking the link you would get this screen:<br />
+<img class="aligncenter size-large wp-image-6436" src="../../../wp-content/uploads/2017/07/Servlet_Output_Welcome_Screen-1024x168.jpg" alt="Servlet Output Welcome Screen" width="1024" height="168" srcset="https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_Output_Welcome_Screen-1024x168.jpg 1024w, https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_Output_Welcome_Screen-300x49.jpg 300w, https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_Output_Welcome_Screen-768x126.jpg 768w, https://beginnersbook.com/wp-content/uploads/2017/07/Servlet_Output_Welcome_Screen.jpg 1502w" sizes="(max-width: 1024px) 100vw, 1024px" /></p>
+<div class="bb-nav"><a class="pretut" href="../../../2013/05/http-servlet/index.html">❮ Previous</a><a class="nexttut" href="../../../2013/05/http-servlet/index.html">Next ❯</a></div>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<footer class="entry-footer"></footer></article>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='6428' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="bf87ee0fea" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="235"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-37" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Servlet Tutorial</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2013/05/servlet-tutorial/index.html">Servlet Introduction</a></li>
+<li><a href="../../../2013/05/servlet-api/index.html">Servlet API</a></li>
+<li><a href="../../../2014/04/servlet-interface/index.html">Servlet Interface</a></li>
+<li><a href="../../../2014/04/genericservlet-class/index.html">Generic Servlet</a></li>
+<li><a href="../../../2013/05/http-servlet/index.html">HttpServlet</a></li>
+<li><a href="index.html">Servlet in Eclipse</a></li>
+<li><a href="../../../2013/05/servlet-life-cycle/index.html">Servlet Life cycle</a></li>
+<li><a href="../../../2013/05/working-of-servlets/index.html">Working of Servlet</a></li>
+<li><a href="../../../2014/04/welcome-file-list-in-web-xml/index.html">Welcome-file-list</a></li>
+<li><a href="../load-on-startup-tag-in-web-xml-file-with-example/index.html">load-on-startup tag</a></li>
+<li><a href="../../../2013/05/servlet-request-interface/index.html">ServletRequest</a></li>
+<li><a href="../requestdispatcher-methods-with-examples-in-servlet/index.html">RequestDispatcher</a></li>
+<li><a href="../servletconfig-interface-with-example/index.html">ServletConfig</a></li>
+<li><a href="../../../2013/05/servlet-context/index.html">ServletContext</a></li>
+<li><a href="../../../2013/05/servlet-response/index.html">ServletResponse</a></li>
+<li><a href="../../../2013/05/http-session/index.html">HttpSession</a></li>
+<li><a href="../../../2013/05/servlet-cookies/index.html">Cookies</a></li>
+<li><a href="../../../2013/05/servlet-interview-questions/index.html">Servlet Interview Q</a></li>
+</ul>
+</div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2017/07/how-to-create-and-run-servlet-in-eclipse-ide/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:00:23 GMT -->
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2017/05/scalars-in-perl/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:22:32 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Scalars in Perl</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Scalar data in Perl is considered as singular, it can either be number or string. We have covered a little bit about scalars in variables and data types tutorials. In this tutorial we will discuss few important things about strings, we would skip numbers as use of them are pretty straight forward. Single quoted"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Scalars in Perl" />
+<meta property="og:description" content="Scalar data in Perl is considered as singular, it can either be number or string. We have covered a little bit about scalars in variables and data types tutorials. In this tutorial we will discuss few important things about strings, we would skip numbers as use of them are pretty straight forward. Single quoted" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:section" content="Perl" />
+<meta property="article:published_time" content="2017-05-15T05:17:54+00:00" />
+<meta property="article:modified_time" content="2017-05-15T06:14:31+00:00" />
+<meta property="og:updated_time" content="2017-05-15T06:14:31+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Scalar data in Perl is considered as singular, it can either be number or string. We have covered a little bit about scalars in variables and data types tutorials. In this tutorial we will discuss few important things about strings, we would skip numbers as use of them are pretty straight forward. Single quoted" />
+<meta name="twitter:title" content="Scalars in Perl" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Scalars in Perl Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexce98.html?p=6319' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embedb6a6.json?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F05%2Fscalars-in-perl%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed12d6?url=https%3A%2F%2Fbeginnersbook.com%2F2017%2F05%2Fscalars-in-perl%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-6319 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-6319 post type-post status-publish format-standard category-perl entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">Scalars in Perl</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/perl/index.html" rel="category tag">Perl</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>Scalar data in Perl is considered as singular, it can either be number or string. We have covered a little bit about scalars in <a href="../../02/perl-variables/index.html">variables</a> and <a href="../../02/data-types-in-perl/index.html">data types</a> tutorials. In this tutorial we will discuss few important things about strings, we would skip numbers as use of them are pretty straight forward.</p>
+<h2>Single quoted string vs double quoted string</h2>
+<p>Quotes are not part of the string, they just specify the beginning and the ending of the string. In Perl, single and double quotes behaves differently. To understand the difference, lets have a look at the code below:</p>
+<pre>#!/usr/bin/perl
+
+print "Welcome to\t Beginnersbook.com\n";
+print 'Welcome to\t Beginnersbook.com\n';
+
+This would produce the following output:
+Welcome to	 Beginnersbook.com
+Welcome to\t Beginnersbook.com\n</pre>
+<p>You can clearly see the difference that double quotes interpolated escape sequences &#8220;\t&#8221; and &#8220;\n&#8221; however single quotes did not.</p>
+<p><strong>Another example:</strong></p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<pre>#!/usr/bin/perl
+
+$website = "Beginnersbook";
+print "Website Name: $website\n";
+print 'Website Name: $website\n';</pre>
+<p><strong>Output:</strong></p>
+<pre>Website Name: Beginnersbook
+Website Name: $website\n</pre>
+<p>This is another advantage of double quotes as they are <strong>&#8220;variable interpolated&#8221;</strong>. Which means that variable name inside double quotes are replaced with their values. This doesn&#8217;t happen in single quoted string.</p>
+<h2>Use of Single quotes</h2>
+<p>You may be thinking of avoiding single quotes in perl program, however there are certain cases where you would want to use single quotes.<br />
+For e.g. If you want to store email address in a variable, in that case double quotes would throw an error, you need to use single quote in that case. For e.g.</p>
+<pre>$email = "<a href="../../../cdn-cgi/l/email-protection.html" class="__cf_email__" data-cfemail="770f0e0d37101a161e1b5914181a">[email&#160;protected]</a>"; would throw an error 
+
+$email = '<a href="../../../cdn-cgi/l/email-protection.html" class="__cf_email__" data-cfemail="f088898ab0979d91999cde939f9d">[email&#160;protected]</a>'; would work fine.</pre>
+<h2>Backslash in Perl</h2>
+<p>The backslash can perform one of two tasks:<br />
+1) it takes away the special meaning of the character following it. For e.g. print &#8220;\$myvar&#8221;; would produce $myvar output instead of variable myvar value because the backslash(\) just before the $ takes away the special meaning of $<br />
+2) It is the start of a backslash or escape sequence. For e.g. \n is an escape sequence used for newline</p>
+<h4>what is the use of it?</h4>
+<p>Believe me, you would use it frequently while developing an application in perl. Lets say you want to print the string that contains double quotes. For e.g. If i want to print: Hello This is &#8220;My blog&#8221; then I would need to use following logic:</p>
+<pre>#!/usr/bin/perl
+
+$msg = "Hello This is \"My blog\"";
+print "$msg\n";</pre>
+<p><strong>Output:</strong></p>
+<pre>Hello This is "My blog"</pre>
+<h2>String Operations</h2>
+<h4>Concatenation:</h4>
+<p>You can concatenate strings using dot( . ) operator. For example:</p>
+<pre>"Hello"."Chaitanya" # Equivalent to "HelloChaitanya"
+"Hello"."Chaitanya"."\n" # Equivalent to "HelloChaitanya\n"</pre>
+<h4>String repetition:</h4>
+<p>Syntax: MyString x MyNumber<br />
+This would repeat the string &#8220;MyString&#8221; by &#8220;MyNumber&#8221; times.</p>
+<p>Here x should be in lowercase.</p>
+<p>For example:</p>
+<pre>"book" x 4  # Same as "bookbookbookbook"
+"Tom" x (1+2) # Same as "Tom" x 3 or "TomTomTom"
+"Wow" x 2.7 # Same as "Wow" x 2 or "WowWow"</pre>
+<p>In the third example 2.7 is considered 2, no number round off happens here.</p>
+<p><strong>Note:</strong> Perl considers the part before x operator as string and part after x is treated as number. In other words you can say that the left operand is treated as string and right operand as number.<br />
+For example:</p>
+<pre>8 x 3 # Same as "8" x 3 or "888"</pre>
+<p>You must remember this point while using x operator to avoid any confusion. 8 x 3 is not 24 instead it is &#8220;888&#8221;.</p>
+<div class="bb-nav"><a class="pretut" href="../my-keyword-local-and-global-variables-in-perl/index.html">❮ Previous</a><a class="nexttut" href="../use-strict-and-use-warnings-in-perl/index.html">Next ❯</a></div>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script data-cfasync="false" src="../../../cdn-cgi/scripts/f2bf09f8/cloudflare-static/email-decode.min.js"></script><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../../02/for-loop-in-perl-with-example/index.html" rel="bookmark" title="Link to For loop in Perl with example">For loop in Perl with example</a></li><li><a href="../../02/unless-elsif-else-statement-in-perl/index.html" rel="bookmark" title="Link to Unless elsif else statement in Perl">Unless elsif else statement in Perl</a></li><li><a href="../../02/perl-tutorial-for-beginners/index.html" rel="bookmark" title="Link to Perl Tutorial for beginners">Perl Tutorial for beginners</a></li><li><a href="../../02/perl-do-while-loop-with-example/index.html" rel="bookmark" title="Link to Perl &#8211; do-while loop with example">Perl &#8211; do-while loop with example</a></li><li><a href="../../02/subroutines-and-functions-in-perl/index.html" rel="bookmark" title="Link to Subroutines in Perl">Subroutines in Perl</a></li><li><a href="../../02/perl-variables/index.html" rel="bookmark" title="Link to Perl Variables">Perl Variables</a></li></ol></div><footer class="entry-footer"></footer></article>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='6319' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="d3c0bad3ab" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="26"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="custom_html-14" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><h2 class="widget-title">Perl Tutorial</h2>
+<ul>
+<li><a href="../../02/perl-tutorial-for-beginners/index.html">Perl Tutorial</a></li>
+<li><a href="../../02/installing-perl-on-windows-mac-linux-and-unix/index.html">Perl Installation</a></li>
+<li><a href="../../02/first-perl-program/index.html">First Perl Program</a></li>
+<li><a href="../../02/perl-syntax/index.html">Perl Syntax</a></li>
+<li><a href="../../02/data-types-in-perl/index.html">Data types in Perl</a></li>
+<li><a href="../../02/perl-variables/index.html">Perl Variables</a></li>
+<li><a href="../my-keyword-local-and-global-variables-in-perl/index.html">my keyword </a></li>
+<li><a href="index.html">Perl Scalars</a></li>
+<li><a href="../use-strict-and-use-warnings-in-perl/index.html">Use strict and use warnings</a></li>
+<li><a href="../perl-lists-and-arrays/index.html">Perl Arrays</a></li>
+<li><a href="../hashes-in-perl/index.html">Perl Hashes</a></li>
+<li><a href="../../02/perl-operators-complete-guide/index.html">Operators in Perl</a></li>
+<li><a href="../../02/conditional-statements-in-perl/index.html">Perl Conditional statements</a></li>
+<li><a href="../../02/if-statement-in-perl/index.html">Perl if</a></li>
+<li><a href="../../02/if-else-statement-in-perl/index.html">Perl if-else</a></li>
+<li><a href="../../02/if-elsif-else-statement-in-perl/index.html">Perl if-elsif-else</a></li>
+<li><a href="../../02/unless-statement-in-perl/index.html">Perl unless</a></li>
+<li><a href="../../02/unless-else-statement-in-perl/index.html">Perl unless-else</a></li>
+<li><a href="../../02/unless-elsif-else-statement-in-perl/index.html">Perl unless-elsif-else</a></li>
+<li><a href="../../02/switch-case-in-perl/index.html">Perl switch case</a></li>
+<li><a href="../../02/given-when-default-statement-in-perl/index.html">Perl given-when-default</a></li>
+<li><a href="../../02/loops-and-loop-control-statements-in-perl/index.html">Perl loops</a></li>
+<li><a href="../../02/subroutines-and-functions-in-perl/index.html">Perl subroutines</a></li>
+<li><a href="../../../2018/03/perl-strings/index.html">Perl Strings</a></li>
+<li><a href="../../../2018/03/perl-string-escape-sequences/index.html">Perl Escape Sequences</a></li>
+</ul></div></div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2017/05/scalars-in-perl/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:22:37 GMT -->
+</html>

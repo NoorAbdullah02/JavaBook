@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	
+	>
+<channel>
+	<title>Comments on: Java &#8211; String compareTo() Method example</title>
+	<atom:link href="https://beginnersbook.com/2013/12/java-string-compareto-method-example/feed/" rel="self" type="application/rss+xml" />
+	<link>https://beginnersbook.com/2013/12/java-string-compareto-method-example/</link>
+	<description></description>
+	<lastBuildDate>Sun, 06 May 2018 14:23:23 +0000</lastBuildDate>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=4.9.6</generator>
+	<item>
+		<title>By: Andy L.</title>
+		<link>https://beginnersbook.com/2013/12/java-string-compareto-method-example/#comment-92109</link>
+		<dc:creator><![CDATA[Andy L.]]></dc:creator>
+		<pubDate>Thu, 19 Apr 2018 07:24:56 +0000</pubDate>
+		<guid isPermaLink="false">http://beginnersbook.com/?p=4547#comment-92109</guid>
+		<description><![CDATA[I think a better description of what this method does is that it compares the FIRST character that is not equal in both strings. Anything after that will NOT be compared, whether one string has more or less characters are equal or not. The interger given in the result is based on the difference in value of the characters in the ASCII chart.
+This would apply for the space as well. If space is placed as the first distinct character in the two strings, then it would be compared depending the ASCII values of the two characters.
+
+For example, if you compared a space character (which has a ASCII value of 32) to a comma (which has an ASCII value of 44) using the compareTo() method, assuming that they are the first distinct chracters found in the two strings, then the result would be the difference between 32 and 44,  which is -12.]]></description>
+		<content:encoded><![CDATA[<p>I think a better description of what this method does is that it compares the FIRST character that is not equal in both strings. Anything after that will NOT be compared, whether one string has more or less characters are equal or not. The interger given in the result is based on the difference in value of the characters in the ASCII chart.<br />
+This would apply for the space as well. If space is placed as the first distinct character in the two strings, then it would be compared depending the ASCII values of the two characters.</p>
+<p>For example, if you compared a space character (which has a ASCII value of 32) to a comma (which has an ASCII value of 44) using the compareTo() method, assuming that they are the first distinct chracters found in the two strings, then the result would be the difference between 32 and 44,  which is -12.</p>
+]]></content:encoded>
+	</item>
+	<item>
+		<title>By: Sangbeet</title>
+		<link>https://beginnersbook.com/2013/12/java-string-compareto-method-example/#comment-73864</link>
+		<dc:creator><![CDATA[Sangbeet]]></dc:creator>
+		<pubDate>Wed, 30 Aug 2017 03:51:19 +0000</pubDate>
+		<guid isPermaLink="false">http://beginnersbook.com/?p=4547#comment-73864</guid>
+		<description><![CDATA[If both the strings has space in them?
+Also if the no of characters in both the strings are not equal then what will be the output?]]></description>
+		<content:encoded><![CDATA[<p>If both the strings has space in them?<br />
+Also if the no of characters in both the strings are not equal then what will be the output?</p>
+]]></content:encoded>
+	</item>
+</channel>
+</rss>

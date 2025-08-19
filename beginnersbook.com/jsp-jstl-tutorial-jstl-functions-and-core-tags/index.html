@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/jsp-jstl-tutorial-jstl-functions-and-core-tags/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 10:39:48 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JSTL functions and Core Tags- JSTL(JSP Standard Tag Lib) Tutorial</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="JSTL stands for JSP standard tag Library which is a collection of very useful core tags and functions. These tags and functions will help you write JSP code efficiently.JSTL Core TagsBelow is the collection of tutorials on JSTL core tags. Each tutorial is explained with the help of screenshots and proper examples."/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="JSTL functions and Core Tags- JSTL(JSP Standard Tag Lib) Tutorial" />
+<meta property="og:description" content="JSTL stands for JSP standard tag Library which is a collection of very useful core tags and functions. These tags and functions will help you write JSP code efficiently.JSTL Core TagsBelow is the collection of tutorials on JSTL core tags. Each tutorial is explained with the help of screenshots and proper examples." />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="JSTL stands for JSP standard tag Library which is a collection of very useful core tags and functions. These tags and functions will help you write JSP code efficiently.JSTL Core TagsBelow is the collection of tutorials on JSTL core tags. Each tutorial is explained with the help of screenshots and proper examples." />
+<meta name="twitter:title" content="JSTL functions and Core Tags- JSTL(JSP Standard Tag Lib) Tutorial" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; JSTL functions and Core Tags- JSTL(JSP Standard Tag Lib) Tutorial Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../index17a2.html?p=4326' />
+<link rel="alternate" type="application/json+oembed" href="../wp-json/oembed/1.0/embed0e74.json?url=https%3A%2F%2Fbeginnersbook.com%2Fjsp-jstl-tutorial-jstl-functions-and-core-tags%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../wp-json/oembed/1.0/embeda98a?url=https%3A%2F%2Fbeginnersbook.com%2Fjsp-jstl-tutorial-jstl-functions-and-core-tags%2F&amp;format=xml" />
+<script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="page-template-default page page-id-4326 custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-4326 current_page_item menu-item-6235"><a href="index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-4326 page type-page status-publish entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">JSTL functions and Core Tags- JSTL(JSP Standard Tag Lib) Tutorial</h1>
+<style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>JSTL stands for JSP standard tag Library which is a collection of very useful core tags and functions. These tags and functions will help you write JSP code efficiently.</p>
+<h2>JSTL Core Tags</h2>
+<p>Below is the collection of tutorials on <strong>JSTL core tags</strong>. Each tutorial is explained with the help of screenshots and proper examples. The following line of statement must be present in your JSP in order to use the JSTL core Tags.</p>
+<pre>&lt;%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %&gt;</pre>
+<ol>
+<li><a href="../2013/11/jstl-cout-core-tag/index.html" target="_blank">&lt;c:out&gt; tag</a>: It is used for displaying the content on client after escaping XML and HTML markup tags. Main attributes are default and escapeXML.</li>
+<li><a href="../2013/11/jstl-cset-core-tag/index.html" target="_blank">&lt;c:set&gt; tag</a>: This tag is useful for setting up a variable value in a specified scope. It basically evaluates an expression and sets the result in given variable.</li>
+<li><a href="../2013/11/jstl-cremove-core-tag/index.html" target="_blank">&lt;c:remove&gt; tag</a>: It is used for removing an attribute from a specified scope or from all scopes (page, request, session and application). By default removes from all.</li>
+<li><a href="../2013/11/jstl-cif-core-tag/index.html" target="_blank">&lt;c: if&gt; tag</a>: This JSTL core tag is used for testing conditions. There are two other optional attributes for this tag which are var and scope, test is mandatory.</li>
+<li><a href="../2013/11/jstl-cchoose-cwhen-cotherwise-core-tags/index.html" target="_blank">&lt;c:choose&gt; tag</a>: It&#8217;s like switch statement in Java.</li>
+<li><a href="../2013/11/jstl-cchoose-cwhen-cotherwise-core-tags/index.html" target="_blank">&lt;c:when&gt; tag</a>: It&#8217;s like case statement in Java.</li>
+<li><a href="../2013/11/jstl-cchoose-cwhen-cotherwise-core-tags/index.html" target="_blank">&lt;c:otherwise&gt; tag</a>: It works like default attribute in switch-case statements.</li>
+<li><a href="../2013/11/jstl-ccatch-core-tag/index.html" target="_blank">&lt;c:catch&gt;tag</a>: This tag is used in exception handling. In this post we have discussed exception handling using &lt;c:catch&gt; core tag.</li>
+<li><a href="../2013/11/jstl-cimport-core-tag/index.html" target="_blank">&lt;c:import&gt; tag</a>: This JSTL core tag is used for importing the content from another file/page to the current JSP page. Attributes – var, URL and scope.</li>
+<li><a href="../2013/11/jstl-cforeach-and-cfortokens-core-tags/index.html" target="_blank">&lt;c:forEach&gt; tag</a>: This tag in JSTL is used for executing the same set of statements for a finite number of times.</li>
+<li><a href="../2013/11/jstl-cforeach-and-cfortokens-core-tags/index.html" target="_blank">&lt;c:forTokens&gt; tag</a>: It is used for iteration but it only works with delimiter.</li>
+<li><a href="../2013/11/jstl-cparam-core-tag/index.html" target="_blank">&lt;c:param&gt; tag</a>: This JSTL tag is mostly used with &lt;c:url&gt; and &lt;c:redirect&gt; tags. It adds parameter and their values to the output of these tags.</li>
+<li><a href="../2013/11/jstl-curl-core-tag/index.html" target="_blank">&lt;c:url&gt; tag</a>: It is used for url formatting or url encoding. It converts a relative url into a application context&#8217;s url. Optional attributes var, context and scope.</li>
+<li><a href="../2013/11/jstl-credirect-core-tag/index.html" target="_blank">&lt;c:redirect&gt; tag</a>: It is used for redirecting the current page to another URL, provide the relative address in the URL attribute of this tag and the page will be redirected to the url.</li>
+</ol>
+<h2>JSTL Functions</h2>
+<p>Following are the tutorial links for useful <strong>JSTL functions</strong> with examples. Following Taglib directive should be included in the JSP page in order to use the JSTL functions.</p>
+<pre>&lt;%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions" %&gt;</pre>
+<ol>
+<li><a href="../2013/12/fncontains-jstl-function/index.html" target="_blank">fn:contains function</a>: This function checks whether the given string is present in the input as sub-string. It does a case sensitive check.</li>
+<li><a href="../2013/12/fn-containsignorecase-jstl-function/index.html" target="_blank">fn:containsIgnoreCase()</a>: It does a case insensitive check to see whether the provided string is a sub-string of input.</li>
+<li><a href="../2013/12/fn-indexof-jstl-function/index.html" target="_blank">fn:indexOf()</a>: It is used for finding out the start position of a string in the provided string. Function returns -1 when string is not found in the input.</li>
+<li><a href="../2013/12/fn-escapexml-jstl-function/index.html" target="_blank">fn:escapeXML()</a>: It is used for HTML/XML character escaping which means it treats html/xml tags as a string. Similar to the escapeXml attribute of &lt;c:out&gt; tag.</li>
+<li><a href="../2013/12/fn-join-and-fn-split-jstl-functions/index.html" target="_blank">fn:join() and fn:split() functions</a>: JSTL functions: fn:join() concatenates the strings with a given separator and returns the output string. fn:split() splits a given string into an array of substrings.</li>
+<li><a href="../2013/12/fn-length-jstl-function/index.html" target="_blank">fn:length()</a>: The JSTL function fn:length() is used for computing the length of a string or to find out the number of elements in a collection. It returns the length of the object.</li>
+<li><a href="../2013/12/fn-trim-and-fn-startswith-jstl-functions/index.html" target="_blank">fn:startsWith()</a>: It checks the specified string is a prefix of given string.</li>
+<li><a href="../2013/12/fn-endswith-jstl-function/index.html" target="_blank">fn:endsWith()</a>: fn:endsWith() JSTL function is used for checking the suffix of a string. It checks whether the given string ends with a particular string.</li>
+<li><a href="../2013/12/jstl-substring-substringafter-substringbefore-functions/index.html" target="_blank">fn:substring()</a>: This JSTL function is used for getting a substring from the provided string.</li>
+<li><a href="../2013/12/jstl-substring-substringafter-substringbefore-functions/index.html" target="_blank">fn:substringAfter()</a>: It is used for getting a substring which is present in the input string before a specified string.</li>
+<li><a href="../2013/12/jstl-substring-substringafter-substringbefore-functions/index.html" target="_blank">fn:substringBefore()</a>: It gets a substring from input which comes after a specified string.</li>
+<li><a href="../2013/12/fn-trim-and-fn-startswith-jstl-functions/index.html" target="_blank">fn:trim()</a>: JSTL Function fn:trim() removes spaces from beginning and end of a string and function.</li>
+<li><a href="../2013/12/fn-touppercase-jstl-function/index.html" target="_blank">fn:toUpperCase()</a>: It is just opposite of fn:toLowerCase() function. It converts input string to a uppercase string.</li>
+<li><a href="../2013/12/fn-tolowercase-jstl-function/index.html" target="_blank">fn:toLowerCase()</a>: This function is used for converting an input string to a lower case string.</li>
+<li><a href="../2013/12/fn-replace-jstl-function/index.html" target="_blank">fn:replace()</a>: fn:replace() function search for a string in the input and replace it with the provided string. It does case sensitive processing.</li>
+</ol>
+<p>To find out <strong>more tutorials on JSTL</strong> refer the <a href="../category/jsp-tutorial/jstl/index.html" target="_blank">archive here</a>.</p>
+<h4>More tutorials <strong>»</strong></h4>
+<p><a title="JSP tutorial" href="../jsp-tutorial-for-beginners/index.html" target="_blank">JSP tutorial</a></p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-1673">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/3eab544f2cb04ca46210130f0d22a8a1?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/3eab544f2cb04ca46210130f0d22a8a1?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">gourav kataria</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-02-27T04:18:37+00:00" itemprop="datePublished"><a href="index.html#comment-1673" class="comment-time-link" itemprop="url">February 27, 2014 at 4:18 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>hello sir<br />
+ plz upload some java awt tutorials</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-1673' onclick='return addComment.moveForm( "comment-1673", "1673", "respond", "4326" )' aria-label='Reply to gourav kataria'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment byuser comment-author-cpsingh bypostauthor odd alt depth-2" id="comment-2614">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Chaitanya Singh</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-04-06T15:34:28+00:00" itemprop="datePublished"><a href="index.html#comment-2614" class="comment-time-link" itemprop="url">April 6, 2014 at 3:34 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi Gourav, I will publish them soon. Thanks for stopping by :)</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-2614' onclick='return addComment.moveForm( "comment-2614", "2614", "respond", "4326" )' aria-label='Reply to Chaitanya Singh'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment even thread-odd thread-alt depth-1" id="comment-2927">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/778cdc3eefac288b9f1127cf15b0c109?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/778cdc3eefac288b9f1127cf15b0c109?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">KV Iyer</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-04-17T18:19:23+00:00" itemprop="datePublished"><a href="index.html#comment-2927" class="comment-time-link" itemprop="url">April 17, 2014 at 6:19 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi Chaitanya,<br />
+Please upload some Tutorial on Java Server Faces2.0, EJB 3.0, JPA&#8230;etc, will be very helpful from your end&#8230;</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-2927' onclick='return addComment.moveForm( "comment-2927", "2927", "respond", "4326" )' aria-label='Reply to KV Iyer'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-even depth-1" id="comment-6329">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/021a527d780f1881be5dbe78d1dabd75?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/021a527d780f1881be5dbe78d1dabd75?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Hoshiyar Singh</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-08-19T14:54:57+00:00" itemprop="datePublished"><a href="index.html#comment-6329" class="comment-time-link" itemprop="url">August 19, 2014 at 2:54 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hello Chaitanya Sir,<br />
+                           website is very very helpful for beginners. you explain each topic<br />
+ very clearly and interesting way.<br />
+ sir,<br />
+        plz upload EJB &amp; JSF tutorial.</p>
+<p>                                                                                            thanx</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-6329' onclick='return addComment.moveForm( "comment-6329", "6329", "respond", "4326" )' aria-label='Reply to Hoshiyar Singh'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-odd thread-alt depth-1" id="comment-7239">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/aa596b42915726ed465bc3cb800e5623?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/aa596b42915726ed465bc3cb800e5623?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">deep rathod</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-09-14T03:19:52+00:00" itemprop="datePublished"><a href="index.html#comment-7239" class="comment-time-link" itemprop="url">September 14, 2014 at 3:19 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>how to Write a program that prints 1 to 10 and 10 to 1 reverse(Use JSTL)</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-7239' onclick='return addComment.moveForm( "comment-7239", "7239", "respond", "4326" )' aria-label='Reply to deep rathod'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-even depth-1" id="comment-12741">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/2748abf38b243576d84669cb0c4154b7?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/2748abf38b243576d84669cb0c4154b7?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">vinodhini</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-11-02T08:40:50+00:00" itemprop="datePublished"><a href="index.html#comment-12741" class="comment-time-link" itemprop="url">November 2, 2014 at 8:40 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Your tutorial is very useful..very easy to understand ..thank you&#8230;</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-12741' onclick='return addComment.moveForm( "comment-12741", "12741", "respond", "4326" )' aria-label='Reply to vinodhini'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-odd thread-alt depth-1" id="comment-37323">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/6cff8e3feca0e2a458c76044e2a8db9e?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/6cff8e3feca0e2a458c76044e2a8db9e?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">mayank</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-09-30T13:12:27+00:00" itemprop="datePublished"><a href="index.html#comment-37323" class="comment-time-link" itemprop="url">September 30, 2015 at 1:12 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>please upload tutorials on java swing and applets..!</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-37323' onclick='return addComment.moveForm( "comment-37323", "37323", "respond", "4326" )' aria-label='Reply to mayank'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-even depth-1" id="comment-51429">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/662572f550404a83eac33711952b7f36?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/662572f550404a83eac33711952b7f36?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Anagha</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-02-20T06:04:17+00:00" itemprop="datePublished"><a href="index.html#comment-51429" class="comment-time-link" itemprop="url">February 20, 2016 at 6:04 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>One of good tutorials ,explained in detail about each topic.<br />
+Thankyou</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-51429' onclick='return addComment.moveForm( "comment-51429", "51429", "respond", "4326" )' aria-label='Reply to Anagha'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='4326' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="eee1e8abf8" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="212"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/jsp-jstl-tutorial-jstl-functions-and-core-tags/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 10:39:54 GMT -->
+</html>

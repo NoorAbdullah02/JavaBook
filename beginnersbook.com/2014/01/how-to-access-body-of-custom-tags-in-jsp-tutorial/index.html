@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2014/01/how-to-access-body-of-custom-tags-in-jsp-tutorial/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:03:00 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How to access body of Custom tags in JSP tutorial</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="In the last tutorial we learnt how to create and use custom tags in JSP. In this tutorial we will see how to access the body of custom tag. For e.g. If our custom tag is xyz then we would learn to access the content between &lt;prefix: xyz&gt; and &lt;/prefix:xyz&gt; &lt;prefix: xyz&gt; Body of custom tag: This is"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to access body of Custom tags in JSP tutorial" />
+<meta property="og:description" content="In the last tutorial we learnt how to create and use custom tags in JSP. In this tutorial we will see how to access the body of custom tag. For e.g. If our custom tag is xyz then we would learn to access the content between &lt;prefix: xyz&gt; and &lt;/prefix:xyz&gt; &lt;prefix: xyz&gt; Body of custom tag: This is" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="custom tags" />
+<meta property="article:tag" content="JSP" />
+<meta property="article:section" content="JSP tutorial" />
+<meta property="article:published_time" content="2014-01-12T14:00:26+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="In the last tutorial we learnt how to create and use custom tags in JSP. In this tutorial we will see how to access the body of custom tag. For e.g. If our custom tag is xyz then we would learn to access the content between &lt;prefix: xyz&gt; and &lt;/prefix:xyz&gt; &lt;prefix: xyz&gt; Body of custom tag: This is" />
+<meta name="twitter:title" content="How to access body of Custom tags in JSP tutorial" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; How to access body of Custom tags in JSP tutorial Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexe7bc.html?p=4828' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embedc025.json?url=https%3A%2F%2Fbeginnersbook.com%2F2014%2F01%2Fhow-to-access-body-of-custom-tags-in-jsp-tutorial%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed95aa?url=https%3A%2F%2Fbeginnersbook.com%2F2014%2F01%2Fhow-to-access-body-of-custom-tags-in-jsp-tutorial%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-4828 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-4828 post type-post status-publish format-standard category-jsp-tutorial tag-custom-tags tag-jsp entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">How to access body of Custom tags in JSP tutorial</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/jsp-tutorial/index.html" rel="category tag">JSP tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>In the last tutorial we learnt <a href="../jsp-custom-tags-with-example-jsp-tutorial/index.html" target="_blank">how to create and use custom tags in JSP</a>. In this tutorial we will see how to access the body of custom tag. For e.g. If our custom tag is <code>xyz</code> then we would learn to access the content between <code>&lt;prefix: xyz&gt;</code> and <code>&lt;/prefix:xyz&gt;</code></p>
+<pre>&lt;prefix: xyz&gt;
+<strong>Body of custom tag</strong>: <strong>This is what we will access in the below example</strong>
+&lt;/prefix:xyz&gt;</pre>
+<p><strong>Example:</strong><br />
+In this example or custom tag will append a String to its own body and will display the result.</p>
+<p><strong>Tag handler class:</strong> <code>Details.java</code></p>
+<pre>package beginnersbook.com;
+import javax.servlet.jsp.tagext.*;
+import javax.servlet.jsp.*;
+import java.io.*;
+
+public class Details extends SimpleTagSupport {
+   //StringWriter object
+   StringWriter sw = new StringWriter();
+
+   public void doTag() throws JspException, IOException
+   {
+       getJspBody().invoke(sw);
+       JspWriter out = getJspContext().getOut();
+       out.println(sw.toString()+"Appended Custom Tag Message");
+   }
+}</pre>
+<p><strong>TLD file:</strong> <code>message.tld</code><br />
+Remember to have this file in WEB-INF folder.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<pre>&lt;taglib&gt;
+&lt;tlib-version&gt;1.0&lt;/tlib-version&gt;
+&lt;jsp-version&gt;2.0&lt;/jsp-version&gt;
+&lt;short-name&gt;My Custom Tag: MyMsg&lt;/short-name&gt;
+&lt;tag&gt;
+&lt;name&gt;<strong>MyMsg</strong>&lt;/name&gt;
+&lt;tag-class&gt;<strong>beginnersbook.com.Details</strong>&lt;/tag-class&gt;
+&lt;body-content&gt;<strong>scriptless</strong>&lt;/body-content&gt;
+&lt;/tag&gt;
+&lt;/taglib&gt;</pre>
+<p><strong>JSP Page: </strong><code>index.jsp</code></p>
+<pre>&lt;%@ taglib prefix="<strong>myprefix</strong>" uri="<strong>WEB-INF/message.tld</strong>"%&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Accessing Custom Tag Body Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;<strong>myprefix</strong>:<strong>MyMsg</strong>&gt;
+    <strong>Test String</strong>
+  &lt;/<strong>myprefix</strong>:<strong>MyMsg</strong>&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+<p><strong>Output:</strong></p>
+<pre>Test String Appended Custom Tag Message</pre>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../../../2017/06/how-to-fix-dynamic-web-project-missing-in-eclipse-issue/index.html" rel="bookmark" title="Link to How to fix Dynamic Web Project missing in Eclipse issue">How to fix Dynamic Web Project missing in Eclipse issue</a></li><li><a href="../../../2013/12/jsp-include-with-parameter-example/index.html" rel="bookmark" title="Link to JSP include action with parameter example">JSP include action with parameter example</a></li><li><a href="../../../2013/11/jsp-implicit-object-response-with-examples/index.html" rel="bookmark" title="Link to Response Implicit Object in JSP with examples">Response Implicit Object in JSP with examples</a></li><li><a href="../../../2013/05/jsp-tutorial-introduction/index.html" rel="bookmark" title="Link to Introduction to Java Server Pages &#8211; JSP Tutorial">Introduction to Java Server Pages &#8211; JSP Tutorial</a></li><li><a href="../../../2013/12/jsp-include-directive-with-parameters-example/index.html" rel="bookmark" title="Link to JSP include directive with parameters example">JSP include directive with parameters example</a></li><li><a href="../../../2013/11/jsp-implicit-object-session-with-examples/index.html" rel="bookmark" title="Link to Session Implicit Object in JSP with examples">Session Implicit Object in JSP with examples</a></li></ol></div><footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-25089">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/78ae928b0bea4472dcd0b2b1e9438678?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/78ae928b0bea4472dcd0b2b1e9438678?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">sanjay</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-03-31T11:01:33+00:00" itemprop="datePublished"><a href="index.html#comment-25089" class="comment-time-link" itemprop="url">March 31, 2015 at 11:01 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>it is very helpful site  for beginner&#8217;s &#8230;..</p>
+<p>thank u so much</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-25089' onclick='return addComment.moveForm( "comment-25089", "25089", "respond", "4828" )' aria-label='Reply to sanjay'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-68316">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/59587194033ba7aaf392ff055417a40a?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/59587194033ba7aaf392ff055417a40a?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Christian Fiegehen</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2017-03-10T14:15:15+00:00" itemprop="datePublished"><a href="index.html#comment-68316" class="comment-time-link" itemprop="url">March 10, 2017 at 2:15 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Excellent.<br />
+Thank you very much for your clear explanation.<br />
+With the right detail to make things work.<br />
+Better than many articles that live in limbo without explaining anything.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-68316' onclick='return addComment.moveForm( "comment-68316", "68316", "respond", "4828" )' aria-label='Reply to Christian Fiegehen'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='4828' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="16ca4dcc1c" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="250"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-12" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">JSP Tutorial</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2013/05/jsp-tutorial-introduction/index.html">Basics of JSP</a></li>
+<li><a href="../../../2013/05/jsp-tutorial-life-cycle/index.html">Life cycle of JSP</a></li>
+<li><a href="../../../2017/06/jsp-in-eclipse-ide-apache-tomcat-server/index.html">JSP in Eclipse IDE</a></li>
+<li><a href="../../../2013/11/jsp-declaration-tag/index.html">Declaration tag</a></li>
+<li><a href="../../../2013/11/jsp-expression-tag/index.html">Expression tag</a></li>
+<li><a href="../../../2013/05/jsp-tutorial-scriptlets/index.html">Scriptlets</a></li>
+<li><a href="../../../2013/05/jsp-tutorial-directives/index.html">Directives</a></li>
+<li><a href="../../../2013/11/jsp-include-directive/index.html">Include Directive</a></li>
+<li><a href="../../../2013/12/jsp-include-directive-with-parameters-example/index.html">Param Directive</a></li>
+<li><a href="../../../2013/11/jsp-exception-handling/index.html">Exception handling</a></li>
+<li><a href="../../../2013/06/jsp-tutorial-actions/index.html">Action tags</a></li>
+<li><a href="../../../2013/11/jsp-include-action-tag/index.html">Include action </a></li>
+<li><a href="../../../2013/11/jsp-forward-action-tag/index.html">Forward action</a></li>
+<li><a href="../../../2013/11/jsp-usebean-setproperty-getproperty-action-tags/index.html">useBean, setProperty & getProperty</a></li>
+<li><a href="../../../2013/11/jsp-implicit-objects/index.html">Implicit Objects</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-session-with-examples/index.html">Session implicit object</a></li>
+<li><a href="../../../2013/12/how-to-validate-and-invalidate-session-in-jsp/index.html">Validate session</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-request-with-examples/index.html">Request implicit object</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-response-with-examples/index.html">Response implicit object</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-out-with-examples/index.html">Out implicit object</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-application-with-examples/index.html">Application implicit object</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-config-with-examples/index.html">Config implicit object</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-pagecontext-with-examples/index.html">pageContext implicit object</a></li>
+<li><a href="../../../2013/11/jsp-implicit-object-exception-with-examples/index.html">Exception implicit object</a></li>
+<li><a href="../../../2013/11/jsp-expression-language-el/index.html">Expression language</a></li>
+<li><a href="../jsp-custom-tags-with-example-jsp-tutorial/index.html">Custom Tags</a></li>
+<li><a href="index.html">Custom tag example</a></li>
+<li><a href="../../../2015/03/jsp-interview-questions-and-answers/index.html">JSP Interview Q</a></li>
+</ul></div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2014/01/how-to-access-body-of-custom-tags-in-jsp-tutorial/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:03:03 GMT -->
+</html>

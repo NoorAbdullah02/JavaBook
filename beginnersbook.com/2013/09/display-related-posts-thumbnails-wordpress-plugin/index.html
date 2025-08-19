@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/09/display-related-posts-thumbnails-wordpress-plugin/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:30:59 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How to Display Related posts with thumbnails in WordPress without any plugin</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Mostly, we use plugins to display related posts thumbnails in WordPress, however it is possible to display them without using any plugin. Here, we have shared two types of code, which displays: Related posts based on tags &amp; Related posts based on category, choose any one of them. Output: This is how the"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to Display Related posts with thumbnails in WordPress without any plugin" />
+<meta property="og:description" content="Mostly, we use plugins to display related posts thumbnails in WordPress, however it is possible to display them without using any plugin. Here, we have shared two types of code, which displays: Related posts based on tags &amp; Related posts based on category, choose any one of them. Output: This is how the" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="Related Posts" />
+<meta property="article:tag" content="Thumbnails" />
+<meta property="article:tag" content="WordPress" />
+<meta property="article:section" content="On Page SEO" />
+<meta property="article:published_time" content="2013-09-13T23:02:19+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/09/related-posts.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/09/related-posts.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Mostly, we use plugins to display related posts thumbnails in WordPress, however it is possible to display them without using any plugin. Here, we have shared two types of code, which displays: Related posts based on tags &amp; Related posts based on category, choose any one of them. Output: This is how the" />
+<meta name="twitter:title" content="How to Display Related posts with thumbnails in WordPress without any plugin" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2013/09/related-posts.png" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; How to Display Related posts with thumbnails in WordPress without any plugin Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexa951.html?p=3333' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed9d1a.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F09%2Fdisplay-related-posts-thumbnails-wordpress-plugin%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed4332?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F09%2Fdisplay-related-posts-thumbnails-wordpress-plugin%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-3333 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-3333 post type-post status-publish format-standard has-post-thumbnail category-on-page-seo tag-related-posts tag-thumbnails tag-wordpress entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">How to Display Related posts with thumbnails in WordPress without any plugin</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/seo/on-page-seo/index.html" rel="category tag">On Page SEO</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>Mostly, we use plugins to <a href="../best-plugins-to-display-related-posts-with-thumbnails-in-wordpress/index.html" target="_blank">display related posts thumbnails in WordPress</a>, however it is possible to display them without using any plugin. Here, we have shared two types of code, which displays: <span style="text-decoration: underline;">Related posts based on tags</span> &amp; <span style="text-decoration: underline;">Related posts based on category</span>, choose any one of them.</p>
+<h4>Output: This is how the thumbnails would like like on your site</h4>
+<p>This is how the related posts thumbnails would be shown on your website after implementing the below given codes. The below provided css has few style attributes which would give a awesome hover effects on thumbnails, as well as on titles.</p>
+<p style="text-align: center;"><img class="aligncenter  wp-image-3335" style="border: 2px solid grey;" alt="How to Display Related posts with thumbnails in WordPress without any plugin" src="../../../wp-content/uploads/2013/09/related-posts.png" width="643" height="167" srcset="https://beginnersbook.com/wp-content/uploads/2013/09/related-posts.png 714w, https://beginnersbook.com/wp-content/uploads/2013/09/related-posts-300x78.png 300w" sizes="(max-width: 643px) 100vw, 643px" /></p>
+<h4>Related Posts based on Tags</h4>
+<p>The below code fetches the posts based on the tags. If you have enough tags added to each of your posts/pages then this code can be a good option for you.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p>It checks the tags assigned to the current post and then it fetches the posts linked to those tags. We have used an <strong>orderby</strong> attribute, which would ensure that the posts would not be fetched in an any particular order. This would be useful to show different related posts on the posts assigned to the same tags.</p>
+<pre>&lt;?php $orig_post = $post;
+global $post;
+$tags = wp_get_post_tags($post-&gt;ID);
+if ($tags) {
+$tag_ids = array();
+foreach($tags as $individual_tag) $tag_ids[] = $individual_tag-&gt;term_id;
+$args=array(
+'tag__in' =&gt; $tag_ids,
+'post__not_in' =&gt; array($post-&gt;ID),
+'posts_per_page'=&gt;5, // Number of related posts that will be displayed.
+'caller_get_posts'=&gt;1,
+'orderby'=&gt;'rand' // Randomize the posts
+);
+$my_query = new wp_query( $args );
+if( $my_query-&gt;have_posts() ) {
+echo '&lt;div id="related_posts" class="clear"&gt;&lt;h3&gt;Related Posts&lt;/h3&gt;&lt;ul&gt;';
+while( $my_query-&gt;have_posts() ) {
+$my_query-&gt;the_post(); ?&gt;
+&lt;li&gt;
+ &lt;a href="&lt;?php the_permalink()?&gt;" rel="bookmark" title="&lt;?php the_title(); ?&gt;"&gt;
+ &lt;?php the_post_thumbnail( 'related-posts' ); ?&gt;
+ &lt;/a&gt;
+ &lt;div class="related_content"&gt;
+ &lt;a href="&lt;? the_permalink()?&gt;" rel="bookmark" title="&lt;?php the_title(); ?&gt;"&gt;&lt;?php the_title(); ?&gt;&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/li&gt;
+&lt;? }
+echo '&lt;/ul&gt;&lt;/div&gt;';
+} }
+$post = $orig_post;
+wp_reset_query(); ?&gt;</pre>
+<h4>Related Posts based on Category</h4>
+<p>The below code uses post&#8217;s category as a criteria to fetch out the similar posts. This is really useful if each of your post belongs to at-least one category. Using this, you can ensure that all the displayed related posts would belong to the same category, this would improve the on page seo too.</p>
+<pre>&lt;?php $orig_post = $post;
+global $post;
+$categories = get_the_category($post-&gt;ID);
+if ($categories) {
+$category_ids = array();
+foreach($categories as $individual_category) $category_ids[] = $individual_category-&gt;term_id;
+$args=array(
+'category__in' =&gt; $category_ids,
+'post__not_in' =&gt; array($post-&gt;ID),
+'posts_per_page'=&gt; 5, // Number of related posts that will be displayed.
+'caller_get_posts'=&gt;1,
+'orderby'=&gt;'rand' // Randomize the posts
+);
+$my_query = new wp_query( $args );
+if( $my_query-&gt;have_posts() ) {
+echo '&lt;div id="related_posts" class="clear"&gt;&lt;h3&gt;Related Posts&lt;/h3&gt;&lt;ul&gt;';
+while( $my_query-&gt;have_posts() ) {
+$my_query-&gt;the_post(); ?&gt;
+&lt;li&gt;
+ &lt;a href="&lt;?php the_permalink()?&gt;" rel="bookmark" title="&lt;?php the_title(); ?&gt;"&gt;
+ &lt;?php the_post_thumbnail( 'related-posts' ); ?&gt;
+ &lt;/a&gt;
+ &lt;div class="related_content"&gt;
+ &lt;a href="&lt;? the_permalink()?&gt;" rel="bookmark" title="&lt;?php the_title(); ?&gt;"&gt;&lt;?php the_title(); ?&gt;&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/li&gt;
+&lt;? }
+echo '&lt;/ul&gt;&lt;/div&gt;';
+} }
+$post = $orig_post;
+wp_reset_query(); ?&gt;</pre>
+<h4>How to change the number of related posts to be shown?</h4>
+<p>The above code would generate 5 related posts per post, if you want to change the number then you have to modify the code a bit. You would find a below statement in both the above codes &#8211;</p>
+<pre>'posts_per_page'=&gt; 5</pre>
+<p>The number 5 is here is the number of posts to be displayed. Change it according to you.</p>
+<h4>Style thumbnails a bit</h4>
+<p>Here is the common CSS code for both the above algorithms. In the below CSS, I have set thumbnail&#8217;s height and width as 110px, you can change it if you want.</p>
+<pre>/*Related post without plugin*/
+.custom #related_posts ul {
+ margin:0;
+ overflow:hidden;
+}
+.custom #related_posts li {
+ float: left;
+ list-style: none;
+ margin: 0 0 0 20px;
+}
+.custom #related_posts li:first-child {
+ margin-left: 0;
+}
+.custom #related_posts li a {
+ display: block;
+ font-size: 12px;
+ line-height: 16px;
+ text-align: left;
+ text-decoration:none;
+ width: 110px;
+}
+.custom #related_posts img {
+ border: 2px solid #DDDDDD;
+ height: 110px;
+ width: 110px;
+}
+.custom #related_posts li a:hover {
+ text-decoration: underline;
+}</pre>
+<p>Let us know if you face any issue while setting up the above codes to <strong>display related posts thumbnails</strong> in WordPress.</p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../../04/header-tags-seo/index.html" rel="bookmark" title="Link to What are header tags and their Role in SEO (search engine optimization)">What are header tags and their Role in SEO (search engine optimization)</a></li><li><a href="../../01/meta-robots-tag-noindex-nofollow-noarchive-noodp-noydir/index.html" rel="bookmark" title="Link to Meta robots tag: noindex, nofollow, noarchive, noodp &amp; noydir">Meta robots tag: noindex, nofollow, noarchive, noodp &amp; noydir</a></li><li><a href="../../08/auto-interlink-posts-wordpress-seo-smart-links-seo-alrp/index.html" rel="bookmark" title="Link to Auto interlink posts in WordPress &#8211; SEO Smart Links &amp; SEO ALRP">Auto interlink posts in WordPress &#8211; SEO Smart Links &amp; SEO ALRP</a></li><li><a href="../../08/take-care-while-interlinking-posts/index.html" rel="bookmark" title="Link to What do you need to take care while auto interlinking your posts?">What do you need to take care while auto interlinking your posts?</a></li><li><a href="../../02/how-to-speed-up-website/index.html" rel="bookmark" title="Link to How to speed up website: Is website loading speed matters??">How to speed up website: Is website loading speed matters??</a></li><li><a href="../../01/robots-meta-tag-wordpress-free-plugin/index.html" rel="bookmark" title="Link to Setup robots meta tag in WordPress by free plugin">Setup robots meta tag in WordPress by free plugin</a></li></ol></div><footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-99">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/e959983eefd652ccc71840924157c503?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/e959983eefd652ccc71840924157c503?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name"><a href="http://lewislanedesigns.com/" class="comment-author-link" rel="external nofollow" itemprop="url">Nicki Liews</a></span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2013-09-19T01:40:18+00:00" itemprop="datePublished"><a href="index.html#comment-99" class="comment-time-link" itemprop="url">September 19, 2013 at 1:40 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>This helped a lot.  I was able to use it on my site</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-99' onclick='return addComment.moveForm( "comment-99", "99", "respond", "3333" )' aria-label='Reply to Nicki Liews'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-2860">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/eb28729c7bd446324b4b6066020bfef8?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/eb28729c7bd446324b4b6066020bfef8?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name"><a href="http://www.seowelcome.com/" class="comment-author-link" rel="external nofollow" itemprop="url">Ataur Rahman</a></span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-04-15T06:21:25+00:00" itemprop="datePublished"><a href="index.html#comment-2860" class="comment-time-link" itemprop="url">April 15, 2014 at 6:21 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Thank you so much for putting this code. I will follow all the steps on my wordpress blog. It is very useful for us.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-2860' onclick='return addComment.moveForm( "comment-2860", "2860", "respond", "3333" )' aria-label='Reply to Ataur Rahman'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-3543">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/768de1feb209ed0b68bc4fdbe0876163?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/768de1feb209ed0b68bc4fdbe0876163?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">yesin</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-05-12T10:04:36+00:00" itemprop="datePublished"><a href="index.html#comment-3543" class="comment-time-link" itemprop="url">May 12, 2014 at 10:04 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>thanks for the article it&#8217;s just amazing,<br />
+I&#8217;m using html5 wordpress boiler to develop my theme<br />
+where to put the code exactly</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-3543' onclick='return addComment.moveForm( "comment-3543", "3543", "respond", "3333" )' aria-label='Reply to yesin'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-4273">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/96a4f9bb8d3df1f98a2d6aff9926a07c?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/96a4f9bb8d3df1f98a2d6aff9926a07c?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">nv_mai</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-06-14T06:15:31+00:00" itemprop="datePublished"><a href="index.html#comment-4273" class="comment-time-link" itemprop="url">June 14, 2014 at 6:15 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>I have one question. If post haven&#8217;t tags, we can use title of post to find related post? Can you help me it?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-4273' onclick='return addComment.moveForm( "comment-4273", "4273", "respond", "3333" )' aria-label='Reply to nv_mai'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='3333' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="f637d90f74" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="76"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-49" class="widget widget_text"><div class="widget-wrap">			<div class="textwidget"><h4 class="widget-title widgettitle">SEO</h4>
+<ul>
+<li><a href="../../../2012/11/how-to-write-seo-articles-with-keywords/index.html">Write SEO Articles</a></li>
+<li><a href="../../10/add-facebook-open-graph-yoast-wordpress-seo-plugin/index.html">Open Graph Meta Tags</a></li>
+<li><a href="../../01/seo-friendly-images-alt-tag/index.html">SEO Friendly Images</a></li>
+<li><a href="../seopressor-v5-review/index.html">SEOPressor Review</a></li>
+<li><a href="../../08/auto-interlink-posts-wordpress-seo-smart-links-seo-alrp/index.html">Auto Interlink Posts</a></li>
+</ul>
+
+<h4 class="widget-title widgettitle">WordPress</h4>
+<ul>
+<li><a href="../../10/5-free-plugins-adding-facebook-open-graph-meta-tags-wordpress/index.html">Free plugins to add Open Graph Tags</a></li>
+<li><a href="../../10/5-free-plugins-adding-captcha-wordpress-blog-comments/index.html">Free plugins to add Captcha</a></li>
+<li><a href="../set-default-thumbnail-featured-fallback-image-wordpress-automatically/index.html">Set thumbnails automatically</a></li>
+<li><a href="index.html">Display related Posts WP</a></li>
+<li><a href="../change-post-excerpt-length-wordpress/index.html">Change Post excerpt length WP</a></li>
+</ul>
+
+<h4 class="widget-title widgettitle">Website</h4>
+<ul>
+<li><a href="../add-facebook-like-button-website/index.html">Add Facebook like button</a></li>
+<li><a href="../add-google-button-website/index.html">Add Google plus button</a></li>
+<li><a href="../add-twitter-button-website/index.html">Add Twitter button</a></li>
+<li><a href="../../10/create-a-free-website-on-blogspot/index.html">Create Free Website on blogspot</a></li>
+</ul></div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/09/display-related-posts-thumbnails-wordpress-plugin/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:31:05 GMT -->
+</html>

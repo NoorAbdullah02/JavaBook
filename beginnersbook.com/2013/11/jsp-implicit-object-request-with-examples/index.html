@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/11/jsp-implicit-object-request-with-examples/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:02:14 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Request Implicit Object in JSP with examples</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Here we will discuss request implicit object in JSP. It is mainly used to get the data on a JSP page which has been entered by user on the previous JSP page. Methods of request Implicit Object getParameter(String name) - This method is used to get the value of a request&#039;s parameter. For example at login page user"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Request Implicit Object in JSP with examples" />
+<meta property="og:description" content="Here we will discuss request implicit object in JSP. It is mainly used to get the data on a JSP page which has been entered by user on the previous JSP page. Methods of request Implicit Object getParameter(String name) - This method is used to get the value of a request&#039;s parameter. For example at login page user" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="implicit object" />
+<meta property="article:tag" content="JSP" />
+<meta property="article:tag" content="request" />
+<meta property="article:section" content="JSP tutorial" />
+<meta property="article:published_time" content="2013-11-14T07:53:51+00:00" />
+<meta property="article:modified_time" content="2013-11-15T05:52:50+00:00" />
+<meta property="og:updated_time" content="2013-11-15T05:52:50+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/11/UserInfoPage.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/11/UserInfoPage.png" />
+<meta property="og:image:width" content="593" />
+<meta property="og:image:height" content="305" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Here we will discuss request implicit object in JSP. It is mainly used to get the data on a JSP page which has been entered by user on the previous JSP page. Methods of request Implicit Object getParameter(String name) - This method is used to get the value of a request&#039;s parameter. For example at login page user" />
+<meta name="twitter:title" content="Request Implicit Object in JSP with examples" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2013/11/UserInfoPage.png" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Request Implicit Object in JSP with examples Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexd512.html?p=3965' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed052e.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F11%2Fjsp-implicit-object-request-with-examples%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed923e?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F11%2Fjsp-implicit-object-request-with-examples%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-3965 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-3965 post type-post status-publish format-standard has-post-thumbnail category-jsp-tutorial tag-implicit-object tag-jsp tag-request entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">Request Implicit Object in JSP with examples</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/jsp-tutorial/index.html" rel="category tag">JSP tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>Here we will discuss request implicit object in JSP. It is mainly used to get the data on a JSP page which has been entered by user on the previous JSP page.</p>
+<h3>Methods of request Implicit Object</h3>
+<ol>
+<li><strong>getParameter(String name) </strong>&#8211; This method is used to get the value of a request&#8217;s parameter. For example at login page user enters user-id and password and once the credentials are verified the login page gets redirected to user information page, then using request.getParameter we can get the value of user-id and password which user has input at the login page.
+<pre>       String Uid= request.getParameter("user-id");
+       String Pass= request.getParameter("password");</pre>
+</li>
+<li><strong>getParameterNames() &#8211;</strong> It returns enumeration of all the parameter names associated to the request.
+<pre>       Enumeration e= request.getParameterNames();</pre>
+</li>
+<li><strong>getParameterValues(String name) &#8211; </strong>It returns the array of parameter values.
+<pre>       String[] allpasswords = request.getParameterValues("password");</pre>
+</li>
+<li><strong>getAttribute(String name) &#8211; </strong>Used to get the attribute value.  request.getAttribute(&#8220;admin&#8221;) would give you the value of attribute admin.</li>
+<li><strong>getAttributeNames() &#8211; </strong>It is generally used to get the attribute names associated to the current session. It returns the enumeration of attribute names present in session.
+<pre>       Enumerator e = request.getAttributeNames();</pre>
+</li>
+<li><strong>setAttribute(String,Object) &#8211; </strong>It assigns an object&#8217;s value to the attribute. For example I have an attribute <strong>password </strong>and a String object str which has a value <strong>&#8220;admin&#8221; </strong>then calling request.setAttribute(&#8220;password&#8221;, str) would assign a value <strong>admin</strong> to the attribute <strong>password</strong>.</li>
+<li><strong>removeAttribute(String) &#8211; </strong>By using this method a attribute can be removed and cannot be used further. For e.g. If you have a statement <strong>request.removeAttribute(&#8220;userid&#8221;)</strong> on a JSP page then the userid attribute would be completely removed and request.getAttribute(&#8220;userid&#8221;) would return <strong>NULL</strong> if used after the removeAttribute method.</li>
+<li><strong>getCookies() &#8211; </strong>It returns an array of cookie objects received from the client. This method is mainly used when dealing with cookies in JSP.</li>
+<li><strong>getHeader(String name) &#8211; </strong>This method is used to get the header information of the request.</li>
+<li><strong>getHeaderNames() &#8211; </strong>Returns enumerator of all header names. Below code snippet would display all the header names associated with the request.
+<pre>        Enumeration e = request.getHeaderNames();
+             while (enumeration.hasMoreElements()) {
+                 String str = (String)e.nextElement();
+                 out.println(str);
+             }</pre>
+</li>
+<li><strong>getRequestURI() &#8211; </strong>This method (request.getRequestURI()) returns the URL of current JSP page.</li>
+<li><strong>getMethod() &#8211;</strong> It returns HTTP request method. request.getMethod(). For example it will return GET for a Get request and POST for a Post Request.</li>
+<li><strong>getQueryString() &#8211; </strong>Used for getting the query string associated to the JSP page URL. It is the string associted to the URL after question mark sign (?).</li>
+</ol>
+<h3>Request Implicit Object Example</h3>
+<p>In the below example we are receiving the input from user in index.html page and displaying the same information in userinfo.jsp page using request implicit object.</p>
+<p><span style="text-decoration: underline;">index.html</span></p>
+<pre>&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Enter UserName and Password&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;form action="userinfo.jsp"&gt; 
+Enter User Name: &lt;input type="text" name="uname" /&gt; &lt;br&gt;&lt;br&gt;
+Enter Password: &lt;input type="text" name="pass" /&gt; &lt;br&gt;&lt;br&gt;
+&lt;input type="submit" value="Submit Details"/&gt; 
+&lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+<p><span style="text-decoration: underline;">userinfo.jsp</span></p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<pre>&lt;%@ page import = " java.util.* " %&gt;
+&lt;html&gt; 
+&lt;body&gt; 
+&lt;% 
+String username=request.getParameter("uname"); 
+String password=request.getParameter("pass"); 
+out.print("Name: "+username+" Password: "+password);
+%&gt; 
+&lt;/body&gt; 
+&lt;/html&gt;</pre>
+<p><strong>Snapshots of above example</strong></p>
+<p>Once you run the above JSP code. It would show you the below screen with two text fields of username and password.</p>
+<p><img class="aligncenter size-full wp-image-3967" alt="LoginPage" src="../../../wp-content/uploads/2013/11/LoginPage.png" width="593" height="305" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/LoginPage.png 593w, https://beginnersbook.com/wp-content/uploads/2013/11/LoginPage-300x154.png 300w" sizes="(max-width: 593px) 100vw, 593px" /></p>
+<p>This is the output of <strong>userinfo.jsp</strong> page. Here we have fetched the id and password which has been entered by the user in login page.</p>
+<p><img class="aligncenter size-full wp-image-3968" alt="UserInfoPage" src="../../../wp-content/uploads/2013/11/UserInfoPage.png" width="593" height="305" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/UserInfoPage.png 593w, https://beginnersbook.com/wp-content/uploads/2013/11/UserInfoPage-300x154.png 300w" sizes="(max-width: 593px) 100vw, 593px" /></p>
+<p>Let us know if you have any questions regarding the JSP request implicit object. We will be happy to assist you!!</p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../jsp-declaration-tag/index.html" rel="bookmark" title="Link to JSP Declaration tag &#8211; JSP Tutorial">JSP Declaration tag &#8211; JSP Tutorial</a></li><li><a href="../jsp-implicit-object-session-with-examples/index.html" rel="bookmark" title="Link to Session Implicit Object in JSP with examples">Session Implicit Object in JSP with examples</a></li><li><a href="../../12/jsp-include-with-parameter-example/index.html" rel="bookmark" title="Link to JSP include action with parameter example">JSP include action with parameter example</a></li><li><a href="../jsp-exception-handling/index.html" rel="bookmark" title="Link to Exception handling in JSP">Exception handling in JSP</a></li><li><a href="../../12/how-to-validate-and-invalidate-session-in-jsp/index.html" rel="bookmark" title="Link to How to validate and invalidate session in JSP">How to validate and invalidate session in JSP</a></li><li><a href="../jsp-include-directive/index.html" rel="bookmark" title="Link to Include Directive in JSP">Include Directive in JSP</a></li></ol></div><footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-68696">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/bcb9d6dce8031836379c9099c478f4e3?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/bcb9d6dce8031836379c9099c478f4e3?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">karan sisodiya</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2017-03-21T17:19:42+00:00" itemprop="datePublished"><a href="index.html#comment-68696" class="comment-time-link" itemprop="url">March 21, 2017 at 5:19 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>i want to insert time from html into database using jsp</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-68696' onclick='return addComment.moveForm( "comment-68696", "68696", "respond", "3965" )' aria-label='Reply to karan sisodiya'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='3965' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="3d133ef623" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="111"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-12" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">JSP Tutorial</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../05/jsp-tutorial-introduction/index.html">Basics of JSP</a></li>
+<li><a href="../../05/jsp-tutorial-life-cycle/index.html">Life cycle of JSP</a></li>
+<li><a href="../../../2017/06/jsp-in-eclipse-ide-apache-tomcat-server/index.html">JSP in Eclipse IDE</a></li>
+<li><a href="../jsp-declaration-tag/index.html">Declaration tag</a></li>
+<li><a href="../jsp-expression-tag/index.html">Expression tag</a></li>
+<li><a href="../../05/jsp-tutorial-scriptlets/index.html">Scriptlets</a></li>
+<li><a href="../../05/jsp-tutorial-directives/index.html">Directives</a></li>
+<li><a href="../jsp-include-directive/index.html">Include Directive</a></li>
+<li><a href="../../12/jsp-include-directive-with-parameters-example/index.html">Param Directive</a></li>
+<li><a href="../jsp-exception-handling/index.html">Exception handling</a></li>
+<li><a href="../../06/jsp-tutorial-actions/index.html">Action tags</a></li>
+<li><a href="../jsp-include-action-tag/index.html">Include action </a></li>
+<li><a href="../jsp-forward-action-tag/index.html">Forward action</a></li>
+<li><a href="../jsp-usebean-setproperty-getproperty-action-tags/index.html">useBean, setProperty & getProperty</a></li>
+<li><a href="../jsp-implicit-objects/index.html">Implicit Objects</a></li>
+<li><a href="../jsp-implicit-object-session-with-examples/index.html">Session implicit object</a></li>
+<li><a href="../../12/how-to-validate-and-invalidate-session-in-jsp/index.html">Validate session</a></li>
+<li><a href="index.html">Request implicit object</a></li>
+<li><a href="../jsp-implicit-object-response-with-examples/index.html">Response implicit object</a></li>
+<li><a href="../jsp-implicit-object-out-with-examples/index.html">Out implicit object</a></li>
+<li><a href="../jsp-implicit-object-application-with-examples/index.html">Application implicit object</a></li>
+<li><a href="../jsp-implicit-object-config-with-examples/index.html">Config implicit object</a></li>
+<li><a href="../jsp-implicit-object-pagecontext-with-examples/index.html">pageContext implicit object</a></li>
+<li><a href="../jsp-implicit-object-exception-with-examples/index.html">Exception implicit object</a></li>
+<li><a href="../jsp-expression-language-el/index.html">Expression language</a></li>
+<li><a href="../../../2014/01/jsp-custom-tags-with-example-jsp-tutorial/index.html">Custom Tags</a></li>
+<li><a href="../../../2014/01/how-to-access-body-of-custom-tags-in-jsp-tutorial/index.html">Custom tag example</a></li>
+<li><a href="../../../2015/03/jsp-interview-questions-and-answers/index.html">JSP Interview Q</a></li>
+</ul></div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/11/jsp-implicit-object-request-with-examples/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:02:19 GMT -->
+</html>

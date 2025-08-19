@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/11/jstl-cforeach-and-cfortokens-core-tags/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:03:38 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JSTL &lt;c:forEach&gt; and &lt;c:forTokens&gt; Core Tags</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="&lt;c:forEach&gt; tag in JSTL is used for executing the same set of statements for a finite number of times. It&#039;s similar to the for loop in java. This is basically used when we need to perform(execute) set of statements again and again for a specified number of times. &lt;c:forTokens&gt; is also used for iteration"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="JSTL &lt;c:forEach&gt; and &lt;c:forTokens&gt; Core Tags" />
+<meta property="og:description" content="&lt;c:forEach&gt; tag in JSTL is used for executing the same set of statements for a finite number of times. It&#039;s similar to the for loop in java. This is basically used when we need to perform(execute) set of statements again and again for a specified number of times. &lt;c:forTokens&gt; is also used for iteration" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:section" content="JSTL" />
+<meta property="article:published_time" content="2013-11-29T21:14:22+00:00" />
+<meta property="article:modified_time" content="2013-11-29T21:15:14+00:00" />
+<meta property="og:updated_time" content="2013-11-29T21:15:14+00:00" />
+<meta property="og:image" content="../../../wp-content/uploads/2013/11/c-forEach-example.png" />
+<meta property="og:image:secure_url" content="../../../wp-content/uploads/2013/11/c-forEach-example.png" />
+<meta property="og:image:width" content="497" />
+<meta property="og:image:height" content="278" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="&lt;c:forEach&gt; tag in JSTL is used for executing the same set of statements for a finite number of times. It&#039;s similar to the for loop in java. This is basically used when we need to perform(execute) set of statements again and again for a specified number of times. &lt;c:forTokens&gt; is also used for iteration" />
+<meta name="twitter:title" content="JSTL &lt;c:forEach&gt; and &lt;c:forTokens&gt; Core Tags" />
+<meta name="twitter:image" content="../../../wp-content/uploads/2013/11/c-forEach-example.png" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; JSTL &lt;c:forEach&gt; and &lt;c:forTokens&gt; Core Tags Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexe63e.html?p=4147' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed45bd.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F11%2Fjstl-cforeach-and-cfortokens-core-tags%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embedea46?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F11%2Fjstl-cforeach-and-cfortokens-core-tags%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-4147 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-4147 post type-post status-publish format-standard has-post-thumbnail category-jstl entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">JSTL &lt;c:forEach&gt; and &lt;c:forTokens&gt; Core Tags</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/jsp-tutorial/jstl/index.html" rel="category tag">JSTL</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>&lt;c:forEach&gt; tag in JSTL is used for executing the same set of statements for a finite number of times. It&#8217;s similar to the for loop in java. This is basically used when we need to perform(execute) set of statements again and again for a specified number of times.</p>
+<p>&lt;c:forTokens&gt; is also used for iteration but it only works with delimiter which means using this tag we can break the input data into multiple parts based on the delimiter. We will understand this with the help of an example in this post.</p>
+<h2>&lt;c:forEach&gt; Tag</h2>
+<h4>Syntax of &lt;c:forEach&gt;</h4>
+<pre>&lt;c:forEach var="counter_variable_name" begin="intial_value" end="final_limit"&gt;
+    //Block of statements
+&lt;/c:forEach&gt;</pre>
+<p>The below are the three main attributes of &lt;c:forEach&gt; tag.</p>
+<p><strong>begin:</strong> The initial counter value.<br />
+<strong>end: </strong>The final limit till which the loop will execute<br />
+<strong>var</strong>: Counter variable name</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<h4>Example</h4>
+<p>In this example we are printing value of variable counter in loop using &lt;c:forEach&gt; tag. The loop is starting from value 1 (mentioned in <strong>begin</strong> attribute) and ending at value 10 (value of <strong>end</strong> attribute).</p>
+<pre>&lt;%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Example c:forEach tag in JSTL&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;c:forEach var="counter" begin="1" end="10"&gt;
+ &lt;c:out value="${counter}"/&gt;
+&lt;/c:forEach&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+<p>Output:</p>
+<p><img class="aligncenter size-full wp-image-4149" alt="c-forEach-example" src="../../../wp-content/uploads/2013/11/c-forEach-example.png" width="497" height="278" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/c-forEach-example.png 497w, https://beginnersbook.com/wp-content/uploads/2013/11/c-forEach-example-300x167.png 300w" sizes="(max-width: 497px) 100vw, 497px" /></p>
+<h2>&lt;c:forTokens&gt; tag</h2>
+<h4>Syntax of &lt;c:forEach&gt;</h4>
+<pre>&lt;c:forTokens items="value(s)" delims="delimiter" var="variable_name"&gt;
+ //Set of statements
+&lt;/c:forTokens&gt;</pre>
+<p>The below are the three main attributes of &lt;c:forTokens&gt; tag.</p>
+<p><strong>items:</strong> Set of data value(s).<br />
+<strong>delims: </strong>The delimiter can have any value. It can be a number, string or special character.<br />
+<strong>var</strong>: variable name which stores the sub strings.</p>
+<h4>Example</h4>
+<p>In this example we are splitting the strings into multiple substrings using delimter dot(&#8216;.&#8217;).</p>
+<pre>&lt;%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Example c:forTokens tag in JSTL&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;c:forTokens items="www.beginnersbook.com" delims="." var="site"&gt;
+ &lt;c:out value="${site}"/&gt;
+&lt;/c:forTokens&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+<p>Output:</p>
+<p><img class="aligncenter size-full wp-image-4151" alt="c-forTokens-example" src="../../../wp-content/uploads/2013/11/c-forTokens-example.png" width="497" height="278" srcset="https://beginnersbook.com/wp-content/uploads/2013/11/c-forTokens-example.png 497w, https://beginnersbook.com/wp-content/uploads/2013/11/c-forTokens-example-300x167.png 300w" sizes="(max-width: 497px) 100vw, 497px" /></p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../jstl-cchoose-cwhen-cotherwise-core-tags/index.html" rel="bookmark" title="Link to JSTL &lt;c:choose&gt;, &lt;c:when&gt;, &lt;c:otherwise&gt; Core Tags">JSTL &lt;c:choose&gt;, &lt;c:when&gt;, &lt;c:otherwise&gt; Core Tags</a></li><li><a href="../jstl-cset-core-tag/index.html" rel="bookmark" title="Link to JSTL &lt;c:set&gt; Core Tag">JSTL &lt;c:set&gt; Core Tag</a></li><li><a href="../jstl-credirect-core-tag/index.html" rel="bookmark" title="Link to JSTL &lt;c:redirect&gt; Core Tag">JSTL &lt;c:redirect&gt; Core Tag</a></li><li><a href="../../12/fn-replace-jstl-function/index.html" rel="bookmark" title="Link to fn:replace() &#8211; JSTL Function">fn:replace() &#8211; JSTL Function</a></li><li><a href="../../12/fn-touppercase-jstl-function/index.html" rel="bookmark" title="Link to fn:toUpperCase() &#8211; JSTL Function">fn:toUpperCase() &#8211; JSTL Function</a></li><li><a href="../jstl-cimport-core-tag/index.html" rel="bookmark" title="Link to JSTL &lt;c:import&gt; Core Tag">JSTL &lt;c:import&gt; Core Tag</a></li></ol></div><footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-7805">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/5290deff974f1350de9274bc2cd29733?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/5290deff974f1350de9274bc2cd29733?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Nizamuddin Shaikh</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-09-28T05:44:24+00:00" itemprop="datePublished"><a href="index.html#comment-7805" class="comment-time-link" itemprop="url">September 28, 2014 at 5:44 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>I am a new comer to JSP.  While running c:forEach example on Tomcat 8 I got following message:</p>
+<p>HTTP Status 500 &#8211; The absolute uri: <a href="http://java.sun.com/jsp/jstl/core" rel="nofollow">http://java.sun.com/jsp/jstl/core</a> cannot be resolved in either web.xml or the jar files deployed with this application</p>
+<p>I shall be grateful if you guide me further.<br />
+Thanks.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-7805' onclick='return addComment.moveForm( "comment-7805", "7805", "respond", "4147" )' aria-label='Reply to Nizamuddin Shaikh'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment odd alt depth-2" id="comment-19751">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/c37ef5f52ecf8fada6e1225c3338ef09?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/c37ef5f52ecf8fada6e1225c3338ef09?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Diego</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-12-05T18:30:27+00:00" itemprop="datePublished"><a href="index.html#comment-19751" class="comment-time-link" itemprop="url">December 5, 2014 at 6:30 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>You gotta import the library (take jstl.jar , copy and paste it to the lib folder under WEB-INF, finally right click it and select &#8216;Build Path&#8217;-&gt;&#8217;Add To Build Path&#8217;).</p>
+<p>Note : the jar name differs from the one above mentioned depending on the versions. These steps should be executed in case you are using Eclipse IDE</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-19751' onclick='return addComment.moveForm( "comment-19751", "19751", "respond", "4147" )' aria-label='Reply to Diego'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='4147' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="fa759f777f" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="219"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-13" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">JSTL Core Tags</h4>
+			<div class="textwidget"><ul>
+<li><a href="../jstl-cout-core-tag/index.html" >c:out</a></li>
+<li><a href="../jstl-cset-core-tag/index.html" >c:set</a></li>
+<li><a href="../jstl-cremove-core-tag/index.html" >c:remove</a></li>
+<li><a href="../jstl-cif-core-tag/index.html" >c:if</a></li>
+<li><a href="../jstl-cchoose-cwhen-cotherwise-core-tags/index.html" >c:choose</a></li>
+<li><a href="../jstl-cchoose-cwhen-cotherwise-core-tags/index.html" >c:when</a></li>
+<li><a href="../jstl-cchoose-cwhen-cotherwise-core-tags/index.html" >c:otherwise</a></li>
+<li><a href="../jstl-ccatch-core-tag/index.html">c:catch</a></li>
+<li><a href="../jstl-cimport-core-tag/index.html" >c:import</a></li>
+<li><a href="index.html" >c:forEach</a></li>
+<li><a href="index.html">c:forTokens</a></li>
+<li><a href="../jstl-cparam-core-tag/index.html" >c:param</a></li>
+<li><a href="../jstl-curl-core-tag/index.html" >c:url</a></li>
+<li><a href="../jstl-credirect-core-tag/index.html">c:redirect</a></li>
+</ul>
+<div class="headingbig">JSTL Functions</div>
+<ul>
+<li><a href="../../12/fncontains-jstl-function/index.html">fn:contains()</a></li>
+<li><a href="../../12/fn-containsignorecase-jstl-function/index.html" >fn:containsIgnoreCase()</a></li>
+<li><a href="../../12/fn-indexof-jstl-function/index.html">fn:indexOf()</a></li>
+<li><a href="../../12/fn-escapexml-jstl-function/index.html" >fn:escapeXML()</a></li>
+<li><a href="../../12/fn-join-and-fn-split-jstl-functions/index.html">fn:join() & fn:split()</a></li>
+<li><a href="../../12/fn-length-jstl-function/index.html" >fn:length()</a></li>
+<li><a href="../../12/fn-trim-and-fn-startswith-jstl-functions/index.html">fn:startsWith()</a></li>
+<li><a href="../../12/fn-endswith-jstl-function/index.html" >fn:endsWith()</a></li>
+<li><a href="../../12/jstl-substring-substringafter-substringbefore-functions/index.html" >fn:substring()</a></li>
+<li><a href="../../12/jstl-substring-substringafter-substringbefore-functions/index.html">fn:substringAfter()</a></li>
+<li><a href="../../12/jstl-substring-substringafter-substringbefore-functions/index.html" >fn:substringBefore()</a></li>
+<li><a href="../../12/fn-trim-and-fn-startswith-jstl-functions/index.html">fn:trim()</a></li>
+<li><a href="../../12/fn-touppercase-jstl-function/index.html">fn:toUpperCase()</a></li>
+<li><a href="../../12/fn-tolowercase-jstl-function/index.html" >fn:toLowerCase()</a></li>
+<li><a href="../../12/fn-replace-jstl-function/index.html">fn:replace()</a></li>
+</ul></div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/11/jstl-cforeach-and-cfortokens-core-tags/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:03:41 GMT -->
+</html>

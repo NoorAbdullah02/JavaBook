@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/04/java-checked-unchecked-exceptions-with-examples/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:35:34 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Checked and unchecked exceptions in java with examples</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="There are two types of exceptions: checked exception and unchecked exception. In this guide, we will discuss them. The main difference between checked and unchecked exception is that the checked exceptions are checked at compile-time while unchecked exceptions are checked at runtime. What are checked exceptions?"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Checked and unchecked exceptions in java with examples" />
+<meta property="og:description" content="There are two types of exceptions: checked exception and unchecked exception. In this guide, we will discuss them. The main difference between checked and unchecked exception is that the checked exceptions are checked at compile-time while unchecked exceptions are checked at runtime. What are checked exceptions?" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:section" content="Exception Handling" />
+<meta property="article:published_time" content="2013-04-10T14:20:48+00:00" />
+<meta property="article:modified_time" content="2017-09-06T17:05:09+00:00" />
+<meta property="og:updated_time" content="2017-09-06T17:05:09+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="There are two types of exceptions: checked exception and unchecked exception. In this guide, we will discuss them. The main difference between checked and unchecked exception is that the checked exceptions are checked at compile-time while unchecked exceptions are checked at runtime. What are checked exceptions?" />
+<meta name="twitter:title" content="Checked and unchecked exceptions in java with examples" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Checked and unchecked exceptions in java with examples Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexdf2c.html?p=1961' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embed69d9.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F04%2Fjava-checked-unchecked-exceptions-with-examples%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed87be?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F04%2Fjava-checked-unchecked-exceptions-with-examples%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-1961 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../../05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-1961 post type-post status-publish format-standard category-exception-handling entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">Checked and unchecked exceptions in java with examples</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/technology/java-guide/exception-handling/index.html" rel="category tag">Exception Handling</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>There are two types of exceptions: checked exception and unchecked exception. In this guide, we will discuss them. The main <strong>difference between checked and unchecked exception</strong> is that the checked exceptions are checked at compile-time while unchecked exceptions are checked at runtime.</p>
+<h2>What are checked exceptions?</h2>
+<p>Checked exceptions are checked at compile-time. It means if a method is throwing a checked exception then it should handle the exception using <a href="../try-catch-in-java/index.html">try-catch block</a> or it should declare the exception using <a href="../java-throws/index.html">throws keyword</a>, otherwise the program will give a compilation error.</p>
+<p>Lets understand this with the help of an <strong>example</strong>:</p>
+<h3>Checked Exception Example</h3>
+<p>In this example we are reading the file <code>myfile.txt</code> and displaying its content on the screen. In this program there are three places where a checked exception is thrown as mentioned in the comments below. FileInputStream which is used for specifying the file path and name, throws <code>FileNotFoundException</code>. The read() method which reads the file content throws <code>IOException</code> and the close() method which closes the file input stream also throws <code>IOException</code>.</p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<pre>import java.io.*;
+class Example {  
+   public static void main(String args[]) 
+   {
+	FileInputStream fis = null;
+	/*This constructor FileInputStream(File filename)
+	 * throws FileNotFoundException which is a checked
+	 * exception
+         */
+        fis = new FileInputStream("B:/myfile.txt"); 
+	int k; 
+
+	/* Method read() of FileInputStream class also throws 
+	 * a checked exception: IOException
+         */
+	while(( k = fis.read() ) != -1) 
+	{ 
+		System.out.print((char)k); 
+	} 
+
+	/*The method close() closes the file input stream
+	 * It throws IOException*/
+	fis.close(); 	
+   }
+}</pre>
+<p>Output:</p>
+<pre>Exception in thread "main" java.lang.Error: Unresolved compilation problems: 
+Unhandled exception type FileNotFoundException
+Unhandled exception type IOException
+Unhandled exception type IOException</pre>
+<p><strong>Why this compilation error?</strong> As I mentioned in the beginning that checked exceptions gets checked during compile time. Since we didn&#8217;t handled/declared the exceptions, our program gave the compilation error.<br />
+<strong>How to resolve the error?</strong> There are two ways to avoid this error. We will see both the ways one by one.</p>
+<p><strong>Method 1: Declare the exception using throws keyword.</strong><br />
+As we know that all three occurrences of checked exceptions are inside main() method so one way to avoid the compilation error is: Declare the exception in the method using throws keyword. You may be thinking that our code is throwing FileNotFoundException and IOException both then why we are declaring the IOException alone. The reason is that IOException is a parent class of FileNotFoundException so it by default covers that. If you want you can declare them like this <code>public static void main(String args[]) throws IOException, FileNotFoundException</code>.</p>
+<pre>import java.io.*;
+class Example {  
+   public static void main(String args[]) throws IOException
+   {
+      FileInputStream fis = null;
+      fis = new FileInputStream("B:/myfile.txt"); 
+      int k; 
+
+      while(( k = fis.read() ) != -1) 
+      { 
+	   System.out.print((char)k); 
+      } 
+      fis.close(); 	
+   }
+}</pre>
+<p>Output:<br />
+File content is displayed on the screen.</p>
+<p><strong>Method 2: Handle them using try-catch blocks.</strong><br />
+The approach we have used above is not good at all. It is not the best <a href="../java-exception-handling/index.html">exception handling</a> practice. You should give meaningful message for each exception type so that it would be easy for someone to understand the error. The code should be like this:</p>
+<pre>import java.io.*;
+class Example {  
+   public static void main(String args[])
+   {
+	FileInputStream fis = null;
+	try{
+	    fis = new FileInputStream("B:/myfile.txt"); 
+	}catch(FileNotFoundException fnfe){
+            System.out.println("The specified file is not " +
+			"present at the given path");
+	 }
+	int k; 
+	try{
+	    while(( k = fis.read() ) != -1) 
+	    { 
+		System.out.print((char)k); 
+	    } 
+	    fis.close(); 
+	}catch(IOException ioe){
+	    System.out.println("I/O error occurred: "+ioe);
+	 }
+   }
+}</pre>
+<p>This code will run fine and will display the file content.</p>
+<p>Here are the few other Checked Exceptions &#8211;</p>
+<ul>
+<li><code>SQLException</code></li>
+<li><code>IOException</code></li>
+<li><code>ClassNotFoundException</code></li>
+<li><code>InvocationTargetException</code></li>
+</ul>
+<h2>What are Unchecked exceptions?</h2>
+<p>Unchecked exceptions are not checked at compile time. It means if your program is throwing an unchecked exception and even if you didn&#8217;t handle/declare that exception, the program won&#8217;t give a compilation error. Most of the times these exception occurs due to the bad data provided by user during the user-program interaction. It is up to the programmer to judge the conditions in advance, that can cause such exceptions and handle them appropriately. All Unchecked exceptions are direct sub classes of <strong>RuntimeException</strong> class.</p>
+<p>Lets understand this with an example:</p>
+<h3>Unchecked Exception Example</h3>
+<pre>class Example {  
+   public static void main(String args[])
+   {
+	int num1=10;
+	int num2=0;
+	/*Since I'm dividing an integer with 0
+	 * it should throw ArithmeticException
+         */
+	int res=num1/num2;
+	System.out.println(res);
+   }
+}</pre>
+<p>If you compile this code, it would compile successfully however when you will run it, it would throw <code>ArithmeticException</code>. That clearly shows that unchecked exceptions are not checked at compile-time, they occurs at runtime. Lets see another example.</p>
+<pre>class Example {  
+   public static void main(String args[])
+   {
+	int arr[] ={1,2,3,4,5};
+	/* My array has only 5 elements but we are trying to 
+         * display the value of 8th element. It should throw
+	 * ArrayIndexOutOfBoundsException
+         */
+	System.out.println(arr[7]);
+   }
+}</pre>
+<p>This code would also compile successfully since <code>ArrayIndexOutOfBoundsException</code> is also an unchecked exception.<br />
+<strong>Note</strong>: It <strong>doesn&#8217;t mean</strong> that compiler is not checking these exceptions so we shouldn&#8217;t handle them. In fact we should handle them more carefully. For e.g. In the above example there should be a exception message to user that they are trying to display a value which doesn&#8217;t exist in array so that user would be able to correct the issue.</p>
+<pre>class Example {  
+   public static void main(String args[]) {
+	try{
+	   int arr[] ={1,2,3,4,5};
+	   System.out.println(arr[7]);
+	}
+        catch(ArrayIndexOutOfBoundsException e){
+	   System.out.println("The specified index does not exist " +
+		"in array. Please correct the error.");
+	}
+   }
+}</pre>
+<p>Output:</p>
+<pre>The specified index does not exist in array. Please correct the error.</pre>
+<p>Here are the few unchecked exception classes:</p>
+<ul>
+<li><code>NullPointerException</code></li>
+<li><code>ArrayIndexOutOfBoundsException</code></li>
+<li><code>ArithmeticException</code></li>
+<li><code>IllegalArgumentException</code></li>
+<li><code>NumberFormatException</code></li>
+</ul>
+</p></div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-8162">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/c79918aa70cd8f9b1f89c67c817d77c2?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/c79918aa70cd8f9b1f89c67c817d77c2?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Gayathri</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-10-07T14:52:28+00:00" itemprop="datePublished"><a href="index.html#comment-8162" class="comment-time-link" itemprop="url">October 7, 2014 at 2:52 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>stil am not clear., y in the 1st example der is an error., and y in next 2 examples there is no error? can anybdy clear my doubt?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-8162' onclick='return addComment.moveForm( "comment-8162", "8162", "respond", "1961" )' aria-label='Reply to Gayathri'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment odd alt depth-2" id="comment-20244">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/8f11b353421c4c2e4890c7434daedda7?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/8f11b353421c4c2e4890c7434daedda7?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">hardik</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-12-15T09:54:01+00:00" itemprop="datePublished"><a href="index.html#comment-20244" class="comment-time-link" itemprop="url">December 15, 2014 at 9:54 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>In the first example, we are not handling the exception thats why it will throw compilation error(public static void main(String args[]) whereas in other two examples exceptions are being handled properly(public static void main(String args[]) throws IOException).</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-20244' onclick='return addComment.moveForm( "comment-20244", "20244", "respond", "1961" )' aria-label='Reply to hardik'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment even depth-3" id="comment-22564">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/dae917f0abae92360a9a81a6c05ba1ba?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/dae917f0abae92360a9a81a6c05ba1ba?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Shreyas</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-02-02T12:20:57+00:00" itemprop="datePublished"><a href="index.html#comment-22564" class="comment-time-link" itemprop="url">February 2, 2015 at 12:20 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hardik, doesn&#8217;t make sense.</p>
+<p>If the file doesn&#8217;t ever exist, how will that display file content on the screen suddenly irrespective of handling?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-22564' onclick='return addComment.moveForm( "comment-22564", "22564", "respond", "1961" )' aria-label='Reply to Shreyas'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment odd alt depth-4" id="comment-58970">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/2e1d59e5370375f760756363d85360a3?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/2e1d59e5370375f760756363d85360a3?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Subrat Mainali</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-08-04T06:32:53+00:00" itemprop="datePublished"><a href="index.html#comment-58970" class="comment-time-link" itemprop="url">August 4, 2016 at 6:32 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hardik makes sense. Java REQUIRES you to check checked exceptions. We are getting the error BECAUSE we didn&#8217;t check the checked exceptions.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-58970' onclick='return addComment.moveForm( "comment-58970", "58970", "respond", "1961" )' aria-label='Reply to Subrat Mainali'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even depth-4" id="comment-90371">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/9903e9bdadc34a586b36abe63b55790f?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/9903e9bdadc34a586b36abe63b55790f?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Kaushal</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2018-04-04T07:32:04+00:00" itemprop="datePublished"><a href="index.html#comment-90371" class="comment-time-link" itemprop="url">April 4, 2018 at 7:32 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi Shreyas,</p>
+<p>The error does not mean that the file is actually not present but the compiler reminds us that there may be a possibility that the file may be missing and we get an exception so it is better you handle this exception and in next two programs, if the file is available, we will get the content and if not then it will just print the exception details and will continue the execution of the program.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-90371' onclick='return addComment.moveForm( "comment-90371", "90371", "respond", "1961" )' aria-label='Reply to Kaushal'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment odd alt depth-3" id="comment-37022">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/642780f53f1249bb3b315196f9a4960d?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/642780f53f1249bb3b315196f9a4960d?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">voldemort</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-09-27T08:27:47+00:00" itemprop="datePublished"><a href="index.html#comment-37022" class="comment-time-link" itemprop="url">September 27, 2015 at 8:27 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Thank you so much for detailed explanation.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-37022' onclick='return addComment.moveForm( "comment-37022", "37022", "respond", "1961" )' aria-label='Reply to voldemort'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment even depth-2" id="comment-25420">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/f53891a7d08e9aaa64bf434593ebfda7?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/f53891a7d08e9aaa64bf434593ebfda7?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Daryll David</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-04-07T14:28:11+00:00" itemprop="datePublished"><a href="index.html#comment-25420" class="comment-time-link" itemprop="url">April 7, 2015 at 2:28 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Using classes that opens a particular file lets you EXPLICITLY invoke throws those Exceptions or use try and catch block. Because when you compile(checked exception), Java checks to see if the file exists at the specified path. It doesn&#8217;t check at run-time(Unchecked exception).</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-25420' onclick='return addComment.moveForm( "comment-25420", "25420", "respond", "1961" )' aria-label='Reply to Daryll David'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-21705">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/0719d733db4fa09c58bd1523f9a7bcdf?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/0719d733db4fa09c58bd1523f9a7bcdf?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Renu Mishra</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-01-12T08:02:55+00:00" itemprop="datePublished"><a href="index.html#comment-21705" class="comment-time-link" itemprop="url">January 12, 2015 at 8:02 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>hi, may i know the code explanation please  while(( k = fis.read() ) != -1)<br />
+Waiting for your response.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-21705' onclick='return addComment.moveForm( "comment-21705", "21705", "respond", "1961" )' aria-label='Reply to Renu Mishra'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment even depth-2" id="comment-24785">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/3dfe149369e19a7658195ed3718bdeb9?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/3dfe149369e19a7658195ed3718bdeb9?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Imran</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-03-24T12:14:29+00:00" itemprop="datePublished"><a href="index.html#comment-24785" class="comment-time-link" itemprop="url">March 24, 2015 at 12:14 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Read is a method which is non static so we are calling it with an object fis . That method will return some value which will be stored in field or variable k, now the k value is compared with -1 with (!=) not equal to symbol . While k is not equal to -1 the loop will continue ! I hope u got it right..</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-24785' onclick='return addComment.moveForm( "comment-24785", "24785", "respond", "1961" )' aria-label='Reply to Imran'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt depth-2" id="comment-26208">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/08b91fa004b111ed9f1d113614b77a23?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/08b91fa004b111ed9f1d113614b77a23?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Cvani</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-04-25T17:10:21+00:00" itemprop="datePublished"><a href="index.html#comment-26208" class="comment-time-link" itemprop="url">April 25, 2015 at 5:10 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>read() belongs to FileInputStream class, which is used to read a file.<br />
+fis.read() will return int value i.e. the ASCII value of that integer.<br />
+As ASCII starts from 0 to 255 , hence we provide the first negative integer of the number system i.e -1 .<br />
+ Hence it will read  all the character  of the file .</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-26208' onclick='return addComment.moveForm( "comment-26208", "26208", "respond", "1961" )' aria-label='Reply to Cvani'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-27832">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/1f1fb46ce357e19259ecf4e5a131597e?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/1f1fb46ce357e19259ecf4e5a131597e?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">ashish sharma</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-06-04T08:07:47+00:00" itemprop="datePublished"><a href="index.html#comment-27832" class="comment-time-link" itemprop="url">June 4, 2015 at 8:07 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>superb explanation  thanks.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-27832' onclick='return addComment.moveForm( "comment-27832", "27832", "respond", "1961" )' aria-label='Reply to ashish sharma'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-28706">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/3aa740aedaf3459d3f18c2486866be56?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/3aa740aedaf3459d3f18c2486866be56?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">sirisha</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-06-25T05:55:27+00:00" itemprop="datePublished"><a href="index.html#comment-28706" class="comment-time-link" itemprop="url">June 25, 2015 at 5:55 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>thank u so much now im clear in exception handling.super explanation.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-28706' onclick='return addComment.moveForm( "comment-28706", "28706", "respond", "1961" )' aria-label='Reply to sirisha'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-37940">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/05c4d26b69b891cc4095bea8a76062ab?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/05c4d26b69b891cc4095bea8a76062ab?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Ruchi</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-10-07T21:41:12+00:00" itemprop="datePublished"><a href="index.html#comment-37940" class="comment-time-link" itemprop="url">October 7, 2015 at 9:41 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Can throws keyword be used to handle Unchecked exception? Or Unchecked Exception can be handled only with try-catch blocks.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-37940' onclick='return addComment.moveForm( "comment-37940", "37940", "respond", "1961" )' aria-label='Reply to Ruchi'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-48087">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/482427287302bf3e96799950e79436ec?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/482427287302bf3e96799950e79436ec?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Prakash</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-01-05T03:51:27+00:00" itemprop="datePublished"><a href="index.html#comment-48087" class="comment-time-link" itemprop="url">January 5, 2016 at 3:51 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>how can we handle the unchecked exception?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-48087' onclick='return addComment.moveForm( "comment-48087", "48087", "respond", "1961" )' aria-label='Reply to Prakash'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-49331">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/74c95d6d98e0a3e09f7921005080b1a0?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/74c95d6d98e0a3e09f7921005080b1a0?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Poulami Biswas</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-01-21T17:45:18+00:00" itemprop="datePublished"><a href="index.html#comment-49331" class="comment-time-link" itemprop="url">January 21, 2016 at 5:45 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi, you have mentioned that DataAccessException is a checked exception. However it is a runtime exception and that&#8217;s what makes it different from SQLException.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-49331' onclick='return addComment.moveForm( "comment-49331", "49331", "respond", "1961" )' aria-label='Reply to Poulami Biswas'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-57851">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/8d373543c6254a70ce09ee50f735e214?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/8d373543c6254a70ce09ee50f735e214?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Vineet</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-07-04T19:30:35+00:00" itemprop="datePublished"><a href="index.html#comment-57851" class="comment-time-link" itemprop="url">July 4, 2016 at 7:30 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Excellent explanations and Examples used, in few seconds got everything. Great job.<br />
+Thanks</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-57851' onclick='return addComment.moveForm( "comment-57851", "57851", "respond", "1961" )' aria-label='Reply to Vineet'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-58807">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/5295b766fcc40886c3f885ea774747b2?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/5295b766fcc40886c3f885ea774747b2?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Gopal Panwar</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-07-30T05:50:43+00:00" itemprop="datePublished"><a href="index.html#comment-58807" class="comment-time-link" itemprop="url">July 30, 2016 at 5:50 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Fantastic Explanations and perfect examples used.</p>
+<p>I also want to ask is Can we handle the unchecked exceptions only via try-catch block?</p>
+<p>Is there any other way&#8230;</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-58807' onclick='return addComment.moveForm( "comment-58807", "58807", "respond", "1961" )' aria-label='Reply to Gopal Panwar'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-58868">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/a111636fecb867d458aac06e7823d351?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/a111636fecb867d458aac06e7823d351?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Gourav</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-08-01T07:46:11+00:00" itemprop="datePublished"><a href="index.html#comment-58868" class="comment-time-link" itemprop="url">August 1, 2016 at 7:46 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>what will happen if we only add throws for checked exception and do not handle it ?will it still give compile error?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-58868' onclick='return addComment.moveForm( "comment-58868", "58868", "respond", "1961" )' aria-label='Reply to Gourav'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment even depth-2" id="comment-71552">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/ea46293678d16b6d64564bd84fc463f3?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/ea46293678d16b6d64564bd84fc463f3?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Rajiv</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2017-06-20T23:13:17+00:00" itemprop="datePublished"><a href="index.html#comment-71552" class="comment-time-link" itemprop="url">June 20, 2017 at 11:13 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>It handles it automatically on writing &#8220;throws IOException&#8221;.  No error will come at compile time. Then, you may get Unchecked Exception at run time if there is any logical error</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-71552' onclick='return addComment.moveForm( "comment-71552", "71552", "respond", "1961" )' aria-label='Reply to Rajiv'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-even depth-1" id="comment-72597">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/5e7ce0a8ba9e56ad5c79e49fd939267d?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/5e7ce0a8ba9e56ad5c79e49fd939267d?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Arjun</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2017-07-25T23:45:33+00:00" itemprop="datePublished"><a href="index.html#comment-72597" class="comment-time-link" itemprop="url">July 25, 2017 at 11:45 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>When We should handle the exception and when should We throws the exception ? Please try to give explanation in a simple way. Your help is much appreciated.<br />
+Thanks in advance :)</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-72597' onclick='return addComment.moveForm( "comment-72597", "72597", "respond", "1961" )' aria-label='Reply to Arjun'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment byuser comment-author-cpsingh bypostauthor even depth-2" id="comment-74407">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/6589689a49b9fc28b4ab1aee34ba1acb?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Chaitanya Singh</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2017-09-06T16:48:19+00:00" itemprop="datePublished"><a href="index.html#comment-74407" class="comment-time-link" itemprop="url">September 6, 2017 at 4:48 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hey Arjun, refer <a href="../java-throws/index.html">this guide</a>, this will answer your question.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-74407' onclick='return addComment.moveForm( "comment-74407", "74407", "respond", "1961" )' aria-label='Reply to Chaitanya Singh'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='1961' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="25928e4b16" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="61"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="custom_html-17" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h4 class="widget-title widgettitle">Exception Handling</h4>
+<div class="textwidget custom-html-widget"><ul>
+<li><a href="../java-exception-handling/index.html">Exception handling</a></li> 
+<li><a href="../try-catch-in-java/index.html">try-catch block</a></li>
+<li><a href="../../05/catch-multiple-exceptions/index.html">Multiple catch blocks</a></li>
+<li><a href="../nested-try-catch/index.html">nested try-catch</a></li> 
+<li><a href="../java-finally-block/index.html">finally block</a></li> 
+<li><a href="../../05/flow-in-try-catch-finally/index.html">Flow Control in try-catch-finally</a></li>
+<li><a href="../throw-in-java/index.html">throw keyword</a></li> 
+<li><a href="../java-throws/index.html">throws clause</a></li> 
+<li><a href="../difference-between-throw-and-throws-in-java/index.html">throw vs throws</a></li>  
+ <li><a href="../user-defined-exception-in-java/index.html">Custom Exception</a></li> 
+<li><a href="index.html">Checked and Unchecked Exceptions</a></li> 
+<li><a href="../exception-handling-examples/index.html">Exception Examples</a></li> 
+</ul>
+<h4 class="widget-title">MORE ...</h4>
+<ul>
+<li><a href="../../../java-tutorial-for-beginners-with-examples/index.html">Java Tutorial</a></li>
+<li><a href="../oops-concepts/index.html">OOPs Concepts</a></li>
+ 	<li><a href="../../12/java-strings/index.html">Java String</a></li>
+ 	<li><a href="../../03/multithreading-in-java/index.html">Java Multithreading</a></li>
+ 	<li><a href="../../../java-io-tutorial-with-examples/index.html">Java I/O</a></li>
+ 	<li><a href="../../../2014/07/java-serialization/index.html">Java Serialization</a></li>
+	<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regex</a></li>
+	<li><a href="../../../2015/06/java-awt-tutorial/index.html">Java AWT</a></li>
+	<li><a href="../../../2015/07/java-swing-tutorial/index.html">Java Swing</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations</a></li>
+</ul></div></div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/04/java-checked-unchecked-exceptions-with-examples/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:35:39 GMT -->
+</html>

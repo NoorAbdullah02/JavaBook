@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/jsp-tutorial-for-beginners/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 10:39:41 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JSP tutorial for beginners with examples - Java Server Pages</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Java Server Pages (JSP) is a server side technology for developing dynamic web pages. This is mainly used for implementing presentation layer (GUI Part) of an application. A complete JSP code is more like a HTML with bits of java code in it. JSP is an extension of servlets and every JSP page first gets converted into"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="JSP tutorial for beginners with examples - Java Server Pages" />
+<meta property="og:description" content="Java Server Pages (JSP) is a server side technology for developing dynamic web pages. This is mainly used for implementing presentation layer (GUI Part) of an application. A complete JSP code is more like a HTML with bits of java code in it. JSP is an extension of servlets and every JSP page first gets converted into" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="Java Server Pages (JSP) is a server side technology for developing dynamic web pages. This is mainly used for implementing presentation layer (GUI Part) of an application. A complete JSP code is more like a HTML with bits of java code in it. JSP is an extension of servlets and every JSP page first gets converted into" />
+<meta name="twitter:title" content="JSP tutorial for beginners with examples - Java Server Pages" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; JSP tutorial for beginners with examples &#8211; Java Server Pages Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../index2993.html?p=4141' />
+<link rel="alternate" type="application/json+oembed" href="../wp-json/oembed/1.0/embed84cc.json?url=https%3A%2F%2Fbeginnersbook.com%2Fjsp-tutorial-for-beginners%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../wp-json/oembed/1.0/embed53f5?url=https%3A%2F%2Fbeginnersbook.com%2Fjsp-tutorial-for-beginners%2F&amp;format=xml" />
+<script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="page-template-default page page-id-4141 custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../2013/04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-4141 current_page_item menu-item-5679"><a href="index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../2013/05/servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-4141 page type-page status-publish entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">JSP tutorial for beginners with examples &#8211; Java Server Pages</h1>
+<style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p>Java Server Pages (JSP) is a server side technology for developing dynamic web pages. This is mainly used for implementing presentation layer (GUI Part) of an application. A complete JSP code is more like a HTML with bits of java code in it. JSP is an extension of servlets and every JSP page first gets converted into servlet by JSP container before processing the client&#8217;s request.</p>
+<p>Below are the links of tutorial shared on JSP. If you are beginner then read them in the given sequence to understand the technology in a better way.</p>
+<h4>Overview</h4>
+<ul>
+<li><a title="JSP introduction" href="../2013/05/jsp-tutorial-introduction/index.html" target="_blank">Introduction to JSP</a></li>
+<li><a title="Life cycle of JSP" href="../2013/05/jsp-tutorial-life-cycle/index.html" target="_blank">JSP life cycle</a></li>
+</ul>
+<h4>Elements of JSP</h4>
+<h4>Directives</h4>
+<p>JSP directives are used for controlling the processing of a JSP page. Directives provide information to the server on how the page should be processed.</p>
+<ul>
+<li><a title="JSP directives" href="../2013/05/jsp-tutorial-directives/index.html" target="_blank">Page and Taglib directive</a> &#8211; Page directive and it&#8217;s attributes in detail along with the introduction of taglib directive.</li>
+<li><a title="Include Directive" href="../2013/11/jsp-include-directive/index.html" target="_blank">Include Directive</a> &#8211; Includes the page to the current page during JSP to servlet translation.</li>
+<li><a href="../2013/12/jsp-include-directive-with-parameters-example/index.html" target="_blank">Include directive with parameters</a> &#8211; This guide will help you learn how to pass parameters and their values to another page while using include directive.</li>
+</ul>
+<h4>Scriptlets</h4>
+<p>We can use java code in JSP using scriptlets. The JSP container moves the scipetlet content into the _jspService() method which is available to the server during processing of the request.</p>
+<p><a title="JSP scriptlet" href="../2013/05/jsp-tutorial-scriptlets/index.html" target="_blank">Scriptlet tutorial</a> &#8211; It will help you learn how to use scriptlet in JSP.</p>
+<h4>Action Tags</h4>
+<p>They are used for performing an action during request processing phase of JSP life cycle.</p>
+<ul>
+<li><a title="Action tags in JSP" href="../2013/06/jsp-tutorial-actions/index.html" target="_blank">Action tags introduction</a> &#8211; An introduction to all the available action tags in JSP</li>
+<li><a title="include action tag" href="../2013/11/jsp-include-action-tag/index.html" target="_blank">Include action tag</a> &#8211; This tag is used for including a file to the current JSP during request processing (dynamically).</li>
+<li><a href="../2013/12/jsp-include-with-parameter-example/index.html" target="_blank">Include action tag with parameters</a> &#8211; &lt;jsp:include&gt; and &lt;jsp:param&gt; example for passing parameters while including another page to the current page.</li>
+<li><a title="forward action tag" href="../2013/11/jsp-forward-action-tag/index.html" target="_blank">forward action tag</a> &#8211; It is used for redirecting the request to another page.</li>
+<li><a title="Bean action tags" href="../2013/11/jsp-usebean-setproperty-getproperty-action-tags/index.html" target="_blank">useBean, setProperty and getProperty action tags</a> &#8211; Learn how to use bean class in JSP.</li>
+</ul>
+<h4>Expressions</h4>
+<p><a title="Expression tag in JSP" href="../2013/11/jsp-expression-tag/index.html" target="_blank">Expression tag</a> &#8211; Mainly used for displaying the content on the browser by sending back the result to client through response object.</p>
+<h4>Declarations</h4>
+<p><a title="Declaration" href="../2013/11/jsp-declaration-tag/index.html" target="_blank">Declaration tag</a> &#8211; Learn how to declare variables and methods in JSP.</p>
+<h4>JSP Implicit Objects</h4>
+<p>These objects are created by JSP container while translating the JSP page to Servlet. These objects are present inside service methods so we can directly use them without declaration.</p>
+<ul>
+<li><a title="implicit object" href="../2013/11/jsp-implicit-objects/index.html" target="_blank">Introduction to implicit objects</a></li>
+<li><a title="out" href="../2013/11/jsp-implicit-object-out-with-examples/index.html" target="_blank">out implicit object</a></li>
+<li><a title="request" href="../2013/11/jsp-implicit-object-request-with-examples/index.html" target="_blank">request implicit object</a></li>
+<li><a title="response" href="../2013/11/jsp-implicit-object-response-with-examples/index.html" target="_blank">response implicit object</a></li>
+<li><a title="session" href="../2013/11/jsp-implicit-object-session-with-examples/index.html" target="_blank">session implicit object</a></li>
+<li><a title="application" href="../2013/11/jsp-implicit-object-application-with-examples/index.html" target="_blank">application implicit object</a></li>
+<li><a title="exception" href="../2013/11/jsp-implicit-object-exception-with-examples/index.html" target="_blank">exception implicit object</a></li>
+<li><a title="pageContext" href="../2013/11/jsp-implicit-object-pagecontext-with-examples/index.html" target="_blank">pageContext implicit object</a></li>
+<li><a title="config" href="../2013/11/jsp-implicit-object-config-with-examples/index.html" target="_blank">config implicit object</a></li>
+</ul>
+<h4>Expression language(EL) in JSP</h4>
+<p><a title="expression language" href="../2013/11/jsp-expression-language-el/index.html" target="_blank">Expression language(EL)</a> &#8211; We can easily access the data of variables, bean components and expressions using Expression language. Must read tutorial for JSP beginners.</p>
+<h4>Exception handling</h4>
+<p><a title="exception handling " href="../2013/11/jsp-exception-handling/index.html" target="_blank">Exception handling in JSP</a> &#8211;  A complete tutorial to learn exception handling in JSP. We have shared two methods to handle exceptions.</p>
+<h4>Custom Tags</h4>
+<ul>
+<li><a href="../2014/01/jsp-custom-tags-with-example-jsp-tutorial/index.html" target="_blank">Custom tags in JSP</a></li>
+<li><a href="../2014/01/how-to-access-body-of-custom-tags-in-jsp-tutorial/index.html" target="_blank">How to access the body of custom tags</a></li>
+</ul>
+<p>To find out <strong>more tutorials on JSP</strong> refer the <a title="archive of JSP tutorials" href="../category/jsp-tutorial/index.html" target="_blank">archive here</a>.</p>
+<h4>More tutorials <strong>»</strong></h4>
+<p><a title="JSTL Tutorial" href="../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" target="_blank">JSTL tutorial</a></p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-8272">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/d0266ddf62498ba8ee9afbe7898c6fc4?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/d0266ddf62498ba8ee9afbe7898c6fc4?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Md. Rashedul Hasan</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2014-10-12T08:20:27+00:00" itemprop="datePublished"><a href="index.html#comment-8272" class="comment-time-link" itemprop="url">October 12, 2014 at 8:20 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>For learning JSP.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-8272' onclick='return addComment.moveForm( "comment-8272", "8272", "respond", "4141" )' aria-label='Reply to Md. Rashedul Hasan'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-35315">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/cf6a99ae3e407029311475e0d3236317?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/cf6a99ae3e407029311475e0d3236317?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Saikiran</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-09-11T13:03:44+00:00" itemprop="datePublished"><a href="index.html#comment-35315" class="comment-time-link" itemprop="url">September 11, 2015 at 1:03 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>I really liked this tutorial very much .It helped me to understand JSP clearly thank you so much</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-35315' onclick='return addComment.moveForm( "comment-35315", "35315", "respond", "4141" )' aria-label='Reply to Saikiran'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-36472">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/0c21733cb2318e814e1901a5f9c09567?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/0c21733cb2318e814e1901a5f9c09567?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">V.Pavithra</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-09-21T10:53:04+00:00" itemprop="datePublished"><a href="index.html#comment-36472" class="comment-time-link" itemprop="url">September 21, 2015 at 10:53 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Its very useful please keep on serving others</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-36472' onclick='return addComment.moveForm( "comment-36472", "36472", "respond", "4141" )' aria-label='Reply to V.Pavithra'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="comment-45736">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/93de23f11b52bce229ad238ca9743b47?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/93de23f11b52bce229ad238ca9743b47?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Sindhu</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-12-10T14:12:14+00:00" itemprop="datePublished"><a href="index.html#comment-45736" class="comment-time-link" itemprop="url">December 10, 2015 at 2:12 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Very useful tutorial&#8230;. Extensive coverage of topics&#8230; Thank you so much&#8230; U r a great author&#8230; Keep up the good work&#8230;</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-45736' onclick='return addComment.moveForm( "comment-45736", "45736", "respond", "4141" )' aria-label='Reply to Sindhu'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+
+	<li class="comment even thread-even depth-1" id="comment-54582">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/7ed9f629087167f5d2f1a73d1f1d1620?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/7ed9f629087167f5d2f1a73d1f1d1620?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Peter</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-05-03T08:01:40+00:00" itemprop="datePublished"><a href="index.html#comment-54582" class="comment-time-link" itemprop="url">May 3, 2016 at 8:01 AM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>It has really helped me start understanding Java. Do you have a tutorial on Java destructors?</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-54582' onclick='return addComment.moveForm( "comment-54582", "54582", "respond", "4141" )' aria-label='Reply to Peter'>Reply</a></div>
+		
+	</article>
+	<ul class="children">
+
+	<li class="comment odd alt depth-2" id="comment-55873">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/3662a83f7fb28ce1df4427672859311c?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/3662a83f7fb28ce1df4427672859311c?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">A Nony Mouse</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-05-28T14:47:48+00:00" itemprop="datePublished"><a href="index.html#comment-55873" class="comment-time-link" itemprop="url">May 28, 2016 at 2:47 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>You mean Constructors? There is no such thing as a Destructor in Java.</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-55873' onclick='return addComment.moveForm( "comment-55873", "55873", "respond", "4141" )' aria-label='Reply to A Nony Mouse'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+	<li class="comment even thread-odd thread-alt depth-1" id="comment-56563">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/3afad55b6d569aa1f2ea3e8a3e2c42ab?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/3afad55b6d569aa1f2ea3e8a3e2c42ab?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">kiranmayee</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2016-06-09T16:48:44+00:00" itemprop="datePublished"><a href="index.html#comment-56563" class="comment-time-link" itemprop="url">June 9, 2016 at 4:48 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>Hi Sir,</p>
+<p>Thanks for all your tutorials&#8230; But please write some tutorials on Hibernate.</p>
+<p>Regards.<br />
+Kiran</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-56563' onclick='return addComment.moveForm( "comment-56563", "56563", "respond", "4141" )' aria-label='Reply to kiranmayee'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='4141' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="251197816c" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="93"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/jsp-tutorial-for-beginners/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 10:39:47 GMT -->
+</html>

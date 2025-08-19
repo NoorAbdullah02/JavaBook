@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+
+<!-- Mirrored from beginnersbook.com/2013/05/jsp-tutorial-scriptlets/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:01:34 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JSP Scriptlets</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v7.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="« Previous Tutorial: JSP Directives Next Tutorial: JSP Actions » Scriptlets are nothing but java code enclosed within &lt;% and %&gt; tags. JSP container moves the statements enclosed in it to _jspService() method while generating servlet from JSP. The reason of copying this code to service method is: For each"/>
+<link rel="canonical" href="index.html" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="JSP Scriptlets" />
+<meta property="og:description" content="« Previous Tutorial: JSP Directives Next Tutorial: JSP Actions » Scriptlets are nothing but java code enclosed within &lt;% and %&gt; tags. JSP container moves the statements enclosed in it to _jspService() method while generating servlet from JSP. The reason of copying this code to service method is: For each" />
+<meta property="og:url" content="index.html" />
+<meta property="og:site_name" content="beginnersbook.com" />
+<meta property="article:tag" content="if" />
+<meta property="article:tag" content="JSP" />
+<meta property="article:tag" content="scriptlet" />
+<meta property="article:tag" content="statement" />
+<meta property="article:tag" content="syntax" />
+<meta property="article:section" content="JSP tutorial" />
+<meta property="article:published_time" content="2013-05-26T15:51:35+00:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="« Previous Tutorial: JSP Directives Next Tutorial: JSP Actions » Scriptlets are nothing but java code enclosed within &lt;% and %&gt; tags. JSP container moves the statements enclosed in it to _jspService() method while generating servlet from JSP. The reason of copying this code to service method is: For each" />
+<meta name="twitter:title" content="JSP Scriptlets" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='../../../index.html' />
+<link rel='dns-prefetch' href='http://fonts.googleapis.com/' />
+<link rel='dns-prefetch' href='http://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Feed" href="https://feeds.feedburner.com/BeginnersBookFeed" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; Comments Feed" href="../../../comments/feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="beginnersbook.com &raquo; JSP Scriptlets Comments Feed" href="feed/index.html" />
+<link rel='stylesheet' id='news-pro-theme-css'  href='../../../wp-content/themes/news-pro/style3c43.css?ver=3.0.31' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Sans:400,700' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<script type='text/javascript' src='https://beginnersbook.com/wp-content/themes/genesis/lib/js/html5shiv.min.js?ver=3.7.3'></script>
+<![endif]-->
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jqueryb8ff.js?ver=1.12.4'></script>
+<script type='text/javascript' src='../../../wp-includes/js/jquery/jquery-migrate.min330a.js?ver=1.4.1'></script>
+<script type='text/javascript' src='../../../wp-content/themes/news-pro/js/responsive-menu8a54.js?ver=1.0.0'></script>
+<link rel='https://api.w.org/' href='../../../wp-json/index.html' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../../xmlrpc0db0.html?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.6" />
+<link rel='shortlink' href='../../../indexab4d.html?p=2767' />
+<link rel="alternate" type="application/json+oembed" href="../../../wp-json/oembed/1.0/embedae45.json?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F05%2Fjsp-tutorial-scriptlets%2F" />
+<link rel="alternate" type="text/xml+oembed" href="../../../wp-json/oembed/1.0/embed261a?url=https%3A%2F%2Fbeginnersbook.com%2F2013%2F05%2Fjsp-tutorial-scriptlets%2F&amp;format=xml" />
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-1952308982289269",
+    enable_page_level_ads: true
+  });
+</script><style type="text/css">.site-title a { background: url(../../../wp-content/uploads/2017/02/cropped-bbook_logo_17.png) no-repeat !important; }</style>
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="32x32" />
+<link rel="icon" href="../../../wp-content/uploads/2016/03/favicon2.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="../../../wp-content/uploads/2016/03/favicon2.png" />
+<meta name="msapplication-TileImage" content="https://beginnersbook.com/wp-content/uploads/2016/03/favicon2.png" />
+</head>
+<body class="post-template-default single single-post postid-2767 single-format-standard custom-header header-image header-full-width sidebar-content-sidebar news-pro-green" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"></div></header><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement"><div class="wrap"><ul id="menu-main-menu" class="menu genesis-nav-menu menu-primary"><li id="menu-item-6105" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6105"><a href="../../../index.html" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-5678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5678"><a href="../../../java-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">Core Java</span></a></li>
+<li id="menu-item-5682" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5682"><a href="../../04/oops-concepts/index.html" itemprop="url"><span itemprop="name">OOPs</span></a></li>
+<li id="menu-item-6236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6236"><a href="../../../java-collections-tutorials/index.html" itemprop="url"><span itemprop="name">Collections</span></a></li>
+<li id="menu-item-6237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6237"><a href="../../../java-io-tutorial-with-examples/index.html" itemprop="url"><span itemprop="name">Java I/O</span></a></li>
+<li id="menu-item-6242" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6242"><a href="../../../2015/04/json-tutorial/index.html" itemprop="url"><span itemprop="name">JSON</span></a></li>
+<li id="menu-item-5679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5679"><a href="../../../jsp-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">JSP</span></a></li>
+<li id="menu-item-6235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6235"><a href="../../../jsp-jstl-tutorial-jstl-functions-and-core-tags/index.html" itemprop="url"><span itemprop="name">JSTL</span></a></li>
+<li id="menu-item-7076" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-7076"><a href="../servlet-tutorial/index.html" itemprop="url"><span itemprop="name">Servlet</span></a></li>
+<li id="menu-item-6239" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6239"><a href="../../../2014/01/c-tutorial-for-beginners-with-examples/index.html" itemprop="url"><span itemprop="name">C Tutorial</span></a></li>
+<li id="menu-item-6241" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6241"><a href="../../../2015/04/dbms-tutorial/index.html" itemprop="url"><span itemprop="name">DBMS</span></a></li>
+<li id="menu-item-6243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6243"><a href="../../../2017/02/perl-tutorial-for-beginners/index.html" itemprop="url"><span itemprop="name">Perl</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content"><article class="post-2767 post type-post status-publish format-standard category-jsp-tutorial tag-if tag-jsp tag-scriptlet tag-statement tag-syntax entry" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">JSP Scriptlets</h1>
+<p class="entry-meta">By <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="entry-author-name" itemprop="name">Chaitanya Singh</span></span> | <span class="entry-categories">Filed Under: <a href="../../../category/jsp-tutorial/index.html" rel="category tag">JSP tutorial</a></span> </p><style type="text/css">
+.bbook_responsive_top { display: block; width: 320px; height: 100px; margin: 15px auto; }
+@media(min-width: 500px) { .bbook_responsive_top {  width: 300px; height: 250px; margin: 15px auto; } }
+@media(min-width: 800px) { .bbook_responsive_top { margin: 15px auto; width: 728px; height: 90px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_top_center -->
+<ins class="adsbygoogle bbook_responsive_top"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="3105487525"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</header><div class="entry-content" itemprop="text"><p style="text-align: left;"><a href="../jsp-tutorial-directives/index.html" target="_blank"><strong>« Previous Tutorial: JSP Directives</strong></a></p>
+<p style="text-align: right;"><a href="../../06/jsp-tutorial-actions/index.html" target="_blank"><strong>Next Tutorial: JSP Actions »</strong></a></p>
+<p><strong>Scriptlets are nothing but java code</strong> enclosed within <strong>&lt;% and %&gt; tags</strong>. JSP container moves the statements enclosed in it to <strong>_jspService()</strong> method while generating servlet from JSP. The reason of copying this code to service method is: For each client&#8217;s request the _jspService() method gets invoked, hence the code inside it executes for every request made by client.</p>
+<p><strong>Syntax of Scriptlet:</strong></p><div class="googlead"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-format="fluid"
+     data-ad-layout="in-article"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="7043774673"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+<p>[code language=&#8221;java&#8221;]&lt;% Executable java code%&gt;[/code]</p>
+<h3><span style="color: #008000;">JSP to Servlet transition for Scriptlet &#8211;</span></h3>
+<p>As I stated in my previous tutorials that JSP doesn&#8217;t get executed directly, it first gets converted into a Servlet and then Servlet execution happens as normal. Also, I explained in first para that while translation from JSP to servlet, the java code is copied from scriptlet to _jspService() method. Lets see how that happens.</p>
+<p><strong>Sample JSP code:</strong></p>
+<p>[code language=&#8221;html&#8221;]<br />
+&lt;H3&gt; Sample JSP &lt;/H3&gt;<br />
+&lt;% myMethod();%&gt;<br />
+[/code]</p>
+<p><strong>Note:</strong> Semicolon at the end of scriptlet.</p>
+<p><strong>Corresponding translated Servlet code for above JSP code:</strong></p>
+<p>[code language=&#8221;java&#8221;]<br />
+public void _jspService(HttpServletRequest request,<br />
+HttpServletResponse response)<br />
+throws ServletException, IOException {<br />
+   response.setContentType(&quot;text/html&quot;);<br />
+   HttpSession session = request.getSession();<br />
+   JspWriter out = response.getWriter();<br />
+   out.println(&quot;&lt;H2&gt;Sample JSP&lt;/H2&gt;&quot;);<br />
+   myMethod();<br />
+}[/code]</p>
+<h3><span style="color: #008000;"><strong>An example to learn about Scripting elements:</strong></span></h3>
+<p>[code language=&#8221;java&#8221;]<br />
+&lt;%&#8211; A jsp example to learn the JSP scripting elements&#8211;%&gt;<br />
+&lt;%String string1 =&quot;JSP scriptlet&quot;;%&gt;<br />
+&lt;%!String string2 =&quot;&quot;;%&gt;<br />
+&lt;html&gt;<br />
+   &lt;head&gt;<br />
+       &lt;title&gt; JSP page: Welcome &lt;/title&gt;<br />
+   &lt;/head&gt;<br />
+   &lt;body&gt;<br />
+       &lt;h1&gt;<br />
+        &lt;%&#8211;This is an Expression statement&#8211;%&gt;<br />
+        Welcome to &lt;%=string1%&gt;<br />
+       &lt;/h1&gt;</p>
+<p>       &lt;%&#8211;sciptlet example&#8211;%&gt;<br />
+       &lt;%if(localstring.equals(&quot;JSP scriptlet&quot;)){%&gt;<br />
+           Hi<br />
+       &lt;%}</p>
+<p>       else {%&gt;<br />
+           hello<br />
+       &lt;%} %&gt;</p>
+<p>       &lt;%&#8211;same thing can be done in this way also&#8211;%&gt;<br />
+       &lt;%if(localstring.equals(&quot;JSP scriptlet&quot;))<br />
+           out.println(&quot;Hi&quot;+string2);<br />
+       else<br />
+           out.println(&quot;hello&quot;);<br />
+       %&gt;<br />
+    &lt;/body&gt;<br />
+&lt;/html&gt;[/code]</p>
+<p>In the above example there are many type of JSP elements present such as Expression, JSP comment, Declaration element etc. We will see each one of them in upcoming JSP tutorials but as of now you can only focus on Scriptlets. The below are the scriptlets statements used in above example &#8211;</p>
+<p>[code language=&#8221;java&#8221;]<br />
+&lt;%if(localstring.equals(&quot;JSP scriptlet&quot;))<br />
+ out.println(&quot;Hi&quot;+string2);<br />
+ else<br />
+ out.println(&quot;hello&quot;);<br />
+ %&gt;[/code]</p>
+<p>The above code is a JSP scriptlet (notice starting &lt;% and ending %&gt; tags). If you analyze above piece of code then you would find that the code inside tags is a pure java code so in order to execute java code in JSP we use scriptlets.</p>
+<p>[code language=&#8221;java&#8221;]&lt;%String string1 =&quot;JSP scriptlet&quot;;%&gt;[/code]</p>
+<p>Like above set of statements this statement is a java initialization code which is enclosed within tags.</p>
+<p>Apart from above two set of scriptlets there are many other scriptlet tags present in above example (notice if-else control flow logic). To use the if-else control flow statements of java, we have used scriptlet in above example. As this is the main advantage of using scriptlet so lets make it more clear with the help of an example &#8211; You must be aware how important are our If &#8211; else control statements.</p>
+<p><strong>An example to show use of if -else using scriptlet &#8211;</strong><br />
+Suppose there is a variable num and you want to display &#8220;hi&#8221; on your webpage if it is greater than 5 otherwise you wanna display a message. Consider the below code for this scenario &#8211;<br />
+<strong>If you wanna write a code in java for above situation then it would look like this &#8211;</strong></p>
+<p>[code language=&#8221;java&#8221;]<br />
+if (num &gt; 5)<br />
+{<br />
+    out.println(&quot;hi&quot;);<br />
+}<br />
+else<br />
+{<br />
+    out.println(&quot;num value should not be less than 6&quot;);<br />
+}[/code]</p>
+<p><strong>To write the similar code in JSP we need to use JSP scriptlets &#8211; Code would be like this &#8211;</strong></p>
+<p>[code language=&#8221;html&#8221;]<br />
+&lt;! DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML4.0 translation //EN&quot;&gt;<br />
+&lt;HTML&gt;<br />
+     &lt;HEAD&gt;<br />
+         &lt;TITLE&gt; MY JSP PAGE &lt;/TITLE&gt;<br />
+     &lt;/HEAD&gt;<br />
+     &lt;BODY&gt;<br />
+         &lt;% if (num &gt; 5) { %&gt;<br />
+         &lt;H3&gt; hi &lt;/H3&gt;<br />
+         &lt;%} else {%&gt;<br />
+         &lt;h3&gt; num value should not be less than 6 &lt;/h3&gt;<br />
+         &lt;% } %&gt;<br />
+     &lt;/BODY&gt;<br />
+&lt;/HTML&gt;<br />
+[/code]</p>
+<p><span style="color: #008000;"><strong>Important Point to remember:</strong></span><strong> </strong>Since the code inside it is a java code it <strong>must end with a semicolon(;). </strong>Now notice all the statements &#8211; you may find that <del datetime="2013-05-27T13:40:32+00:00">all</del> few scriptlet where we give semicolon in java, needs it here too and ends with a semicolon.</p>
+<p style="text-align: left;"><a href="../jsp-tutorial-directives/index.html" target="_blank"><strong>« Previous Tutorial: JSP Directives</strong></a></p>
+<p style="text-align: right;"><a href="../../06/jsp-tutorial-actions/index.html" target="_blank"><strong>Next Tutorial: JSP Actions »</strong></a></p>
+</div><style>
+.bbook_responsive_bottom { display: block; width: 300px; height: 250px; margin: 15px auto; }
+@media(min-width: 800px) { .bbook_responsive_bottom { margin: 15px auto; width: 336px; height: 280px; margin-left: 0; } }
+</style>
+<script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_bottom_center -->
+<ins class="adsbygoogle bbook_responsive_bottom"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="6278445773"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<div class="related-posts"><h3 class="related-title">Enjoyed this post? Try these related posts</h3><ol style="margin-left: 20px;"><li><a href="../../11/jsp-implicit-object-exception-with-examples/index.html" rel="bookmark" title="Link to Exception Implicit Object in JSP with examples">Exception Implicit Object in JSP with examples</a></li><li><a href="../../12/jsp-include-with-parameter-example/index.html" rel="bookmark" title="Link to JSP include action with parameter example">JSP include action with parameter example</a></li><li><a href="../jsp-tutorial-life-cycle/index.html" rel="bookmark" title="Link to Java Server Pages (JSP) Life Cycle">Java Server Pages (JSP) Life Cycle</a></li><li><a href="../../11/jsp-exception-handling/index.html" rel="bookmark" title="Link to Exception handling in JSP">Exception handling in JSP</a></li><li><a href="../../11/jsp-implicit-objects/index.html" rel="bookmark" title="Link to Jsp Implicit Objects">Jsp Implicit Objects</a></li><li><a href="../../../2017/06/how-to-fix-dynamic-web-project-missing-in-eclipse-issue/index.html" rel="bookmark" title="Link to How to fix Dynamic Web Project missing in Eclipse issue">How to fix Dynamic Web Project missing in Eclipse issue</a></li></ol></div><footer class="entry-footer"></footer></article><div class="entry-comments" id="comments"><h3>Comments</h3><ol class="comment-list">
+	<li class="comment even thread-even depth-1" id="comment-36954">
+	<article itemprop="comment" itemscope itemtype="https://schema.org/Comment">
+
+		
+		<header class="comment-header">
+			<p class="comment-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+				<img alt='' src='https://secure.gravatar.com/avatar/81a1b77204b575ef8ab777e4fcd4484b?s=48&amp;d=monsterid&amp;r=g' srcset='https://secure.gravatar.com/avatar/81a1b77204b575ef8ab777e4fcd4484b?s=96&#038;d=monsterid&#038;r=g 2x' class='avatar avatar-48 photo' height='48' width='48' /><span itemprop="name">Theodora</span> <span class="says">says</span>			</p>
+
+			<p class="comment-meta"><time class="comment-time" datetime="2015-09-26T16:37:24+00:00" itemprop="datePublished"><a href="index.html#comment-36954" class="comment-time-link" itemprop="url">September 26, 2015 at 4:37 PM</a></time></p>		</header>
+
+		<div class="comment-content" itemprop="text">
+			
+			<p>how can i write a scriplet to to execute a loop 10 times</p>
+		</div>
+
+		<div class="comment-reply"><a rel='nofollow' class='comment-reply-link' href='#comment-36954' onclick='return addComment.moveForm( "comment-36954", "36954", "respond", "2767" )' aria-label='Reply to Theodora'>Reply</a></div>
+		
+	</article>
+	</li><!-- #comment-## -->
+</ol></div>	<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="index.html#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://beginnersbook.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='2767' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="d85e3c2509" /></p><p style="display: none;"><input type="hidden" id="ak_js" name="ak_js" value="63"/></p>			</form>
+			</div><!-- #respond -->
+	</main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="search-2" class="widget widget_search"><div class="widget-wrap"><form class="search-form" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" method="get" action="https://beginnersbook.com/" role="search"><meta itemprop="target" content="../../../index1f8a.html?s={s}"/><input itemprop="query-input" type="search" name="s" placeholder="Search this website &#x2026;" /><input type="submit" value="Search"  /></form></div></section>
+<section id="custom_html-2" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- BB_Top_Responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="1008192093"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><script async src="../../../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
+<!-- bbook_right_sidebar_responsive -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1952308982289269"
+     data-ad-slot="5732385980"
+     data-ad-format="auto"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div></div></section>
+<section id="custom_html-31" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+<section id="custom_html-29" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget"><div data-type="ad" data-publisher="Beginnersbook.com" data-format="160x600" data-zone="ros" ></div></div></div></section>
+</aside></div><aside class="sidebar sidebar-secondary widget-area" role="complementary" aria-label="Secondary Sidebar" itemscope itemtype="https://schema.org/WPSideBar"><section id="text-12" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">JSP Tutorial</h4>
+			<div class="textwidget"><ul>
+<li><a href="../jsp-tutorial-introduction/index.html">Basics of JSP</a></li>
+<li><a href="../jsp-tutorial-life-cycle/index.html">Life cycle of JSP</a></li>
+<li><a href="../../../2017/06/jsp-in-eclipse-ide-apache-tomcat-server/index.html">JSP in Eclipse IDE</a></li>
+<li><a href="../../11/jsp-declaration-tag/index.html">Declaration tag</a></li>
+<li><a href="../../11/jsp-expression-tag/index.html">Expression tag</a></li>
+<li><a href="index.html">Scriptlets</a></li>
+<li><a href="../jsp-tutorial-directives/index.html">Directives</a></li>
+<li><a href="../../11/jsp-include-directive/index.html">Include Directive</a></li>
+<li><a href="../../12/jsp-include-directive-with-parameters-example/index.html">Param Directive</a></li>
+<li><a href="../../11/jsp-exception-handling/index.html">Exception handling</a></li>
+<li><a href="../../06/jsp-tutorial-actions/index.html">Action tags</a></li>
+<li><a href="../../11/jsp-include-action-tag/index.html">Include action </a></li>
+<li><a href="../../11/jsp-forward-action-tag/index.html">Forward action</a></li>
+<li><a href="../../11/jsp-usebean-setproperty-getproperty-action-tags/index.html">useBean, setProperty & getProperty</a></li>
+<li><a href="../../11/jsp-implicit-objects/index.html">Implicit Objects</a></li>
+<li><a href="../../11/jsp-implicit-object-session-with-examples/index.html">Session implicit object</a></li>
+<li><a href="../../12/how-to-validate-and-invalidate-session-in-jsp/index.html">Validate session</a></li>
+<li><a href="../../11/jsp-implicit-object-request-with-examples/index.html">Request implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-response-with-examples/index.html">Response implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-out-with-examples/index.html">Out implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-application-with-examples/index.html">Application implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-config-with-examples/index.html">Config implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-pagecontext-with-examples/index.html">pageContext implicit object</a></li>
+<li><a href="../../11/jsp-implicit-object-exception-with-examples/index.html">Exception implicit object</a></li>
+<li><a href="../../11/jsp-expression-language-el/index.html">Expression language</a></li>
+<li><a href="../../../2014/01/jsp-custom-tags-with-example-jsp-tutorial/index.html">Custom Tags</a></li>
+<li><a href="../../../2014/01/how-to-access-body-of-custom-tags-in-jsp-tutorial/index.html">Custom tag example</a></li>
+<li><a href="../../../2015/03/jsp-interview-questions-and-answers/index.html">JSP Interview Q</a></li>
+</ul></div>
+		</div></section>
+<section id="text-63" class="widget widget_text"><div class="widget-wrap"><h4 class="widget-title widgettitle">Recently Added..</h4>
+			<div class="textwidget"><ul>
+<li><a href="../../../2015/04/json-tutorial/index.html">JSON Tutorial</a></li>
+<li><a href="../../../2014/08/java-regex-tutorial/index.html">Java Regular Expressions Tutorial</a></li>
+<li><a href="../../../2014/09/java-enum-examples/index.html">Java Enum Tutorial</a></li>
+<li><a href="../../../2014/09/java-annotations/index.html">Java Annotations Tutorial</a></li>
+</ul>
+</div>
+		</div></section>
+</aside></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>Copyright © 2012 – 2018 BeginnersBook - All Rights Reserved || <a href="../../../sitemap_index.xml" title="Sitemap">Sitemap</a></p></div></footer></div><script type="text/javascript" src="../../../highlighter/prettify.js"></script>
+<script type="text/javascript" charset="utf-8">
+jQuery(document).ready(function($) {
+       $('pre').addClass("prettyprint");
+       prettyPrint();
+});
+</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','../../../../www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-35249844-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type='text/javascript'>
+function _dmBootstrap(file) {
+    var _dma = document.createElement('script');
+    _dma.type = 'text/javascript';
+    _dma.async = true;
+    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
+}
+function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.html'); }
+(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.html'); setTimeout(_dmFollowup, 2000); })();
+</script><script type='text/javascript' src='../../../wp-includes/js/comment-reply.min1845.js?ver=4.9.6'></script>
+<script type='text/javascript' src='../../../wp-includes/js/wp-embed.min1845.js?ver=4.9.6'></script>
+<script async="async" type='text/javascript' src='../../../wp-content/plugins/akismet/_inc/formfa0c.js?ver=4.0.3'></script>
+</body>
+<!-- Mirrored from beginnersbook.com/2013/05/jsp-tutorial-scriptlets/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 05 Jun 2018 11:01:37 GMT -->
+</html>
